@@ -1,0 +1,72 @@
+{%- if page.lang == 'en' -%}
+  {%- assign t_name = 'Name' -%}
+  {%- assign t_email = 'Email' -%}
+  {%- assign t_message = 'Message' -%}
+  {%- assign t_submit = 'Send message' -%}
+  {%- assign t_sending = 'Sending...' -%}
+  {%- assign t_success = 'Message sent successfully!' -%}
+  {%- assign t_error = 'Could not send. Please reach me on LinkedIn.' -%}
+{%- else -%}
+  {%- assign t_name = 'Nome' -%}
+  {%- assign t_email = 'E-mail' -%}
+  {%- assign t_message = 'Mensagem' -%}
+  {%- assign t_submit = 'Enviar mensagem' -%}
+  {%- assign t_sending = 'Enviando...' -%}
+  {%- assign t_success = 'Mensagem enviada com sucesso!' -%}
+  {%- assign t_error = 'Não foi possível enviar. Fale comigo pelo LinkedIn.' -%}
+{%- endif -%}
+<form id="contact-form" class="exec-contact-form">
+  <input class="exec-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div class="form-row">
+    <label>{{ t_name }}<input type="text" name="name" autocomplete="name" required></label>
+    <label>{{ t_email }}<input type="email" name="email" autocomplete="email" required></label>
+  </div>
+  <label>{{ t_message }}<textarea name="message" rows="4" maxlength="1500" required></textarea></label>
+  <button type="submit" class="btn btn-primary">{{ t_submit }}</button>
+  <div id="contact-status" class="exec-contact-status" role="status" aria-live="polite"></div>
+</form>
+
+<script>
+(function() {
+  const form = document.getElementById('contact-form');
+  const status = document.getElementById('contact-status');
+  // Injected at build time from the WORKER_ENDPOINT_URL GitHub Actions variable.
+  const WORKER_URL = '{{ site.worker_endpoint_url }}';
+  const linkedin = 'https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}';
+
+  function show(kind, text) {
+    status.className = 'exec-contact-status ' + kind;
+    status.textContent = text;
+    if (kind === 'error') {
+      status.append(' ');
+      const a = document.createElement('a');
+      a.href = linkedin; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = 'LinkedIn →';
+      status.append(a);
+    }
+  }
+
+  form.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const btn = form.querySelector('button[type="submit"]');
+    const data = Object.fromEntries(new FormData(form).entries());
+    if (!WORKER_URL.trim()) { show('error', {{ t_error | jsonify }}); return; }
+
+    btn.disabled = true;
+    show('', {{ t_sending | jsonify }});
+    try {
+      const res = await fetch(WORKER_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      });
+      if (!res.ok) throw new Error(res.status);
+      show('success', {{ t_success | jsonify }});
+      form.reset();
+    } catch (err) {
+      show('error', {{ t_error | jsonify }});
+    } finally {
+      btn.disabled = false;
+    }
+  });
+})();
+</script>
