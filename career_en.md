@@ -95,4 +95,4 @@ Portuguese (native) · English (fluent, IELTS).
 
 ---
 
-[View projects](/en/projects/) · [Back to homepage](/en/) · [LinkedIn](https://www.linkedin.com/in/ricardo-squassina-lee)
+[View projects](/en/projects/) · [LinkedIn](https://www.linkedin.com/in/ricardo-squassina-lee)

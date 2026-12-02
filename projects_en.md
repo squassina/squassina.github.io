@@ -85,7 +85,3 @@ A quality pipeline for technical documentation, combining Markdown standards, li
 A collaborative collection of AI and machine learning accelerators and guidance, including Responsible AI, GenAI application security, MLOps, and Azure deployment patterns. This is a collaborative repository derived from a Microsoft Customer Engineers and Architects community initiative; it is not presented as an exclusively individual-authored project.
 
 - [Repository and materials](https://github.com/squassina/AI-in-a-Box)
-
----
-
-[Back to home](/en/)

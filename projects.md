@@ -85,7 +85,3 @@ Pipeline de qualidade para documentação técnica, combinando padronização Ma
 Coleção colaborativa de aceleradores e orientações para soluções de IA e machine learning, incluindo Responsible AI, segurança de aplicações GenAI, MLOps e padrões de implantação no Azure. Este é um repositório colaborativo derivado de uma iniciativa da comunidade Microsoft Customer Engineers and Architects; não representa autoria individual exclusiva.
 
 - [Repositório e materiais](https://github.com/squassina/AI-in-a-Box)
-
----
-
-[Voltar à página inicial](/)
