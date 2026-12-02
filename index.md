@@ -14,7 +14,7 @@ description: "Ricardo Squassina Lee — executivo e estrategista de tecnologia c
     <p class="exec-lead">Consultoria e liderança prática para IA enterprise, cloud e transformação de engenharia.</p>
     <p>Mais de duas décadas conectando liderança executiva, arquitetura e execução em ambientes enterprise — com experiência em Microsoft e IBM.</p>
     <div class="exec-actions">
-      <a class="btn btn-primary" href="#contato">Discutir um projeto</a>
+      <a class="btn btn-primary" href="/contact/">Discutir um projeto</a>
       <a class="btn btn-outline-primary" href="/career/">Experiência profissional</a>
     </div>
   </div>
@@ -58,17 +58,6 @@ description: "Ricardo Squassina Lee — executivo e estrategista de tecnologia c
   <div class="exec-company"><strong>MICROSOFT</strong><span>Account Technology Strategist · Senior Software Engineer · Business Programs & Operations</span></div>
   <div class="exec-company"><strong>IBM</strong><span>Services Solutions Manager · Watson Latin America · Technical Solution Manager</span></div>
   <p><a href="/career/">Ver experiência profissional completa e resultados →</a></p>
-</div>
-
-<div class="exec-section" id="contato">
-  <div class="exec-section-heading">
-    <div>
-      <p class="exec-eyebrow">CONTATO DIRETO</p>
-      <h2>Vamos conversar?</h2>
-    </div>
-  </div>
-  <p>Para projetos, aconselhamento em tecnologia, IA enterprise ou liderança técnica:</p>
-  {% include contact-form.liquid %}
 </div>
 
 <div class="exec-footer-cta">

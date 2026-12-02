@@ -14,7 +14,7 @@ description: "Ricardo Squassina Lee — enterprise technology executive and stra
     <p class="exec-lead">Advisory and hands-on leadership for enterprise AI, cloud, and engineering transformation.</p>
     <p>More than two decades connecting executive leadership, architecture, and execution in enterprise environments — with experience at Microsoft and IBM.</p>
     <div class="exec-actions">
-      <a class="btn btn-primary" href="#contact">Discuss a project</a>
+      <a class="btn btn-primary" href="/en/contact/">Discuss a project</a>
       <a class="btn btn-outline-primary" href="/en/career/">Professional experience</a>
     </div>
   </div>
@@ -58,17 +58,6 @@ description: "Ricardo Squassina Lee — enterprise technology executive and stra
   <div class="exec-company"><strong>MICROSOFT</strong><span>Account Technology Strategist · Senior Software Engineer · Business Programs & Operations</span></div>
   <div class="exec-company"><strong>IBM</strong><span>Services Solutions Manager · Watson Latin America · Technical Solution Manager</span></div>
   <p><a href="/en/career/">View full professional experience and outcomes →</a></p>
-</div>
-
-<div class="exec-section" id="contact">
-  <div class="exec-section-heading">
-    <div>
-      <p class="exec-eyebrow">DIRECT CONTACT</p>
-      <h2>Let's talk?</h2>
-    </div>
-  </div>
-  <p>For strategic technology advisory, enterprise AI initiatives, or technical leadership:</p>
-  {% include contact-form.liquid %}
 </div>
 
 <div class="exec-footer-cta">
