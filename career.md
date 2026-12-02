@@ -8,8 +8,6 @@ nav_order: 1
 description: "Trajetória profissional de Ricardo Squassina Lee em estratégia de tecnologia, engenharia de software, IA, cloud e liderança de soluções enterprise."
 ---
 
-# Trajetória profissional
-
 Mais de duas décadas conectando estratégia, arquitetura e execução em empresas globais de tecnologia. Minha experiência combina aconselhamento executivo, engenharia de software, soluções de IA, operações e liderança comercial consultiva.
 
 ## Microsoft

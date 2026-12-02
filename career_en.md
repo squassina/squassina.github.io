@@ -1,14 +1,12 @@
 ---
 layout: page
-title: Career
+title: Experience
 permalink: /en/career/
 lang: en
 nav: true
 nav_order: 1
 description: "Ricardo Squassina Lee's professional experience in technology strategy, software engineering, AI, cloud, and enterprise solution leadership."
 ---
-
-# Professional experience
 
 More than two decades connecting strategy, architecture, and execution in global technology companies. My background combines executive advisory, software engineering, AI solutions, business operations, and consultative commercial leadership.
 

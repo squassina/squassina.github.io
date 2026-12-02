@@ -23,12 +23,18 @@ The generated website is written to `_site/`.
 
 ## Languages
 
-- Portuguese (Brazil): `/`
-- English: `/en/`
+- Portuguese (Brazil): `/`, `/career/`, `/projects/`, `/contact/`
+- English: the same paths under `/en/`
+
+Every page sets `lang` in its front matter; `_includes/lang-urls.liquid` derives the paired URL for the language switch and `hreflang` tags.
+
+`_includes/metadata.liquid` and `_includes/footer.liquid` override the `al_folio_core` 1.0.15 versions; re-check them when upgrading the theme gem.
 
 ## Deployment
 
-The `feat/al-folio-theme` branch runs a build-only GitHub Actions workflow and uploads the generated site as an artifact. It intentionally does **not** publish to the production GitHub Pages branch. Production remains on `master` until the migration is reviewed and explicitly approved.
+Pushes to `master` build and deploy the site via `.github/workflows/pages.yml` (GitHub Pages source must be set to "GitHub Actions"). `master` is protected: changes go through a pull request, where `.github/workflows/al-folio-preview.yml` runs the required `build` check.
+
+The contact form posts to a Cloudflare Worker whose URL comes from the `WORKER_ENDPOINT_URL` repository variable, injected into `_config.yml` at build time.
 
 ## Theme
 
