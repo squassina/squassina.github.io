@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: default
 title: Estratégia de Tecnologia, IA & Transformação de Negócios para Líderes Empresariais
 permalink: /
 lang: pt-BR
@@ -9,7 +9,7 @@ description: "Ricardo Squassina Lee — executivo e estrategista de tecnologia c
 
 <div class="exec-hero">
   <div class="exec-hero-content">
-    <p class="exec-eyebrow">TECHNOLOGY STRATEGY · AI · CLOUD · ENGINEERING TRANSFORMATION</p>
+    <p class="exec-eyebrow">ESTRATÉGIA DE TECNOLOGIA · IA · CLOUD · TRANSFORMAÇÃO DE ENGENHARIA</p>
     <h1>Estratégia de Tecnologia, IA &amp; Transformação de Negócios para Líderes Empresariais</h1>
     <p class="exec-lead">Consultoria e liderança prática para IA enterprise, cloud e transformação de engenharia.</p>
     <p>Mais de duas décadas conectando liderança executiva, arquitetura e execução em ambientes enterprise — com experiência em Microsoft e IBM.</p>
@@ -29,16 +29,6 @@ description: "Ricardo Squassina Lee — executivo e estrategista de tecnologia c
     <div><h3>Estratégia & IA</h3><p>Roadmaps de IA, adoção empresarial, operating models e governança orientada a valor.</p></div>
     <div><h3>Cloud & arquitetura</h3><p>Modernização de plataformas, dados, arquitetura de soluções, segurança e FinOps.</p></div>
     <div><h3>Engenharia & liderança</h3><p>Transformação de engenharia, desenvolvimento aumentado por IA, produtividade e mudança organizacional.</p></div>
-  </div>
-</div>
-
-<div class="exec-section">
-  <p class="exec-eyebrow">CERTIFICADOS</p>
-  <div class="exec-credentials">
-    <span>GitHub Copilot</span>
-    <span>GitHub Foundations</span>
-    <span>Azure AI Engineer</span>
-    <span>Azure Data Engineer</span>
   </div>
 </div>
 
@@ -78,64 +68,8 @@ description: "Ricardo Squassina Lee — executivo e estrategista de tecnologia c
     </div>
   </div>
   <p>Para projetos, aconselhamento em tecnologia, IA enterprise ou liderança técnica:</p>
-  <form id="contact-form" class="exec-contact-form">
-    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-    <div class="form-row">
-      <input type="text" name="name" placeholder="Seu nome" required>
-      <input type="email" name="email" placeholder="Seu e-mail" required>
-    </div>
-    <textarea name="message" rows="4" maxlength="1500" placeholder="Sua mensagem..." required></textarea>
-    <button type="submit" class="btn btn-primary" style="justify-self: start;">Enviar mensagem</button>
-    <div id="contact-status" class="exec-contact-status" style="display:none;"></div>
-  </form>
+  {% include contact-form.liquid %}
 </div>
-
-<script>
-(function() {
-  const form = document.getElementById('contact-form');
-  const status = document.getElementById('contact-status');
-  if (!form) return;
-  // shortcut: substitui via _config.yml / GitHub Actions variable, ou fallback mailto
-  const WORKER_URL = '{{ site.worker_endpoint_url }}';
-
-  form.addEventListener('submit', async function(e) {
-    e.preventDefault();
-    const btn = form.querySelector('button[type="submit"]');
-    const formData = new FormData(form);
-    const data = Object.fromEntries(formData.entries());
-
-    if (!WORKER_URL || WORKER_URL.trim() === '') {
-      window.location.href = 'mailto:ricardoslee@gmail.com?subject=Contato via squassina.github.io&body=' + encodeURIComponent('Nome: ' + data.name + '\nEmail: ' + data.email + '\n\n' + data.message);
-      return;
-    }
-
-    btn.disabled = true;
-    status.style.display = 'block';
-    status.className = 'exec-contact-status';
-    status.textContent = 'Enviando...';
-
-    try {
-      const res = await fetch(WORKER_URL, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data)
-      });
-      if (res.ok) {
-        status.className = 'exec-contact-status success';
-        status.textContent = 'Mensagem enviada com sucesso!';
-        form.reset();
-      } else {
-        throw new Error();
-      }
-    } catch (err) {
-      status.className = 'exec-contact-status error';
-      status.textContent = 'Erro ao enviar. Tente por email direto: ricardoslee@gmail.com';
-    } finally {
-      btn.disabled = false;
-    }
-  });
-})();
-</script>
 
 <div class="exec-footer-cta">
   <div>
@@ -159,10 +93,3 @@ description: "Ricardo Squassina Lee — executivo e estrategista de tecnologia c
   </div>
 </div>
 
-<div class="exec-footer-links">
-  <span style="color: var(--global-text-color-light);">Ricardo Squassina Lee</span>
-  <div>
-    <a href="https://www.linkedin.com/in/ricardo-squassina-lee" target="_blank" rel="noopener noreferrer">LinkedIn</a> · 
-    <a href="https://github.com/squassina" target="_blank" rel="noopener noreferrer">GitHub</a>
-  </div>
-</div>

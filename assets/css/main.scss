@@ -55,6 +55,7 @@
   --global-tip-block-bg: #ecfdf5;
   --global-tip-block-text: #14532d;
   --global-tip-block-title: #047857;
+  --global-danger-block: #b91c1c;
 }
 
 html[data-theme="dark"] {
@@ -74,6 +75,7 @@ html[data-theme="dark"] {
   --global-tip-block-bg: #1f3a2f;
   --global-tip-block-text: #d1fae5;
   --global-tip-block-title: #a7f3d0;
+  --global-danger-block: #fca5a5;
 }
 
 /* Consistent green accents across navigation and interactive elements. */
@@ -118,17 +120,12 @@ html[data-theme="dark"] {
 }
 
 ::selection {
-  color: #ffffff;
-  background: #0d5c3a;
-}
-
-html[data-theme="dark"] ::selection {
-  color: #061c14;
-  background: #7fcdaa;
+  color: var(--global-hover-text-color);
+  background: var(--global-theme-color);
 }
 
 
-/* Keep the theme switch visible even when the icon font is unavailable. */
+/* Theme switch: inline SVG icons, shown per data-theme-setting by the theme CSS. */
 .navbar-menu-list > .toggle-container {
   display: inline-flex !important;
   align-items: center;
@@ -147,28 +144,6 @@ html[data-theme="dark"] ::selection {
   border-radius: 999px;
   color: var(--global-theme-color);
   background: var(--global-card-bg-color);
-  font-size: 1.15rem;
-  line-height: 1;
-}
-
-#light-toggle i {
-  display: none !important;
-}
-
-#light-toggle::before {
-  content: "◐";
-  display: block;
-  font-family: system-ui, sans-serif;
-  font-size: 1.25rem;
-  line-height: 1;
-}
-
-html[data-theme-setting="light"] #light-toggle::before {
-  content: "☀";
-}
-
-html[data-theme-setting="dark"] #light-toggle::before {
-  content: "☾";
 }
 
 #light-toggle:hover {
@@ -231,8 +206,6 @@ html[data-theme-setting="dark"] #light-toggle::before {
 .exec-pillars > div { padding: 1rem 1.1rem; border-left: 3px solid var(--global-theme-color); background: var(--global-card-bg-color); }
 .exec-pillars h3 { margin: 0 0 0.45rem; font-size: 1.08rem; }
 .exec-pillars p { margin: 0; color: var(--global-text-color-light); font-size: 0.92rem; }
-.exec-selected-credentials { display: flex; flex-wrap: wrap; gap: 0.65rem; }
-.exec-selected-credentials span { padding: 0.55rem 0.75rem; border: 1px solid var(--global-divider-color); border-radius: 999px; background: var(--global-card-bg-color); font-size: 0.88rem; }
 .exec-company { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.75rem; padding: 0.7rem 0; border-bottom: 1px solid var(--global-divider-color); }
 .exec-company strong { min-width: 7rem; letter-spacing: 0.06em; }
 .exec-company span { color: var(--global-text-color-light); }
@@ -248,7 +221,6 @@ html[data-theme-setting="dark"] #light-toggle::before {
 .exec-credentials-list { list-style: none; padding: 0; margin: 0.5rem 0 0; }
 .exec-credentials-list li { position: relative; padding-left: 1rem; margin-bottom: 0.35rem; font-size: 0.88rem; line-height: 1.4; color: var(--global-text-color); }
 .exec-credentials-list li::before { content: "•"; position: absolute; left: 0; color: var(--global-theme-color); font-weight: bold; }
-.exec-footer-links { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--global-divider-color); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; font-size: 0.9rem; }
 
 /* Contact section & form */
 .exec-contact-form {
@@ -256,12 +228,16 @@ html[data-theme-setting="dark"] #light-toggle::before {
   gap: 0.85rem;
   width: 100%;
   margin-top: 1rem;
+  position: relative;
 }
 .exec-contact-form .form-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 0.85rem;
 }
+.exec-contact-form label { display: grid; gap: 0.3rem; font-size: 0.85rem; font-weight: 600; }
+.exec-contact-form .exec-honeypot { position: absolute; left: -9999px; }
+.exec-contact-form button { justify-self: start; }
 .exec-contact-form input,
 .exec-contact-form textarea {
   width: 100%;
@@ -282,16 +258,19 @@ html[data-theme-setting="dark"] #light-toggle::before {
   font-size: 0.9rem;
   margin-top: 0.5rem;
 }
-.exec-contact-status.success { color: #059669; }
-.exec-contact-status.error { color: #dc2626; }
+.exec-contact-status:empty { display: none; }
+.exec-contact-status.success { color: var(--global-highlight-color); }
+.exec-contact-status.error { color: var(--global-danger-block); }
 
 @media (max-width: 767.98px) {
   .exec-hero { flex-direction: column-reverse; align-items: flex-start; gap: 1.25rem; }
   .exec-hero-photo img { width: 110px; height: 110px; }
-  .exec-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .exec-metrics { grid-template-columns: 1fr; }
   .exec-pillars { grid-template-columns: 1fr; gap: 0.65rem; }
   .exec-section-heading { align-items: start; flex-direction: column; }
   .exec-projects { grid-template-columns: 1fr; }
   .exec-footer-cta { grid-template-columns: 1fr; }
   .exec-contact-form .form-row { grid-template-columns: 1fr; }
 }
+
+.site-footer-social { margin-left: 0.5rem; }

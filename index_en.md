@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: default
 title: Technology Strategy, AI & Business Transformation for Enterprise Leaders
 permalink: /en/
 lang: en
@@ -29,16 +29,6 @@ description: "Ricardo Squassina Lee — enterprise technology executive and stra
     <div><h3>Strategy & AI</h3><p>AI roadmaps, enterprise adoption, operating models, and value-driven governance.</p></div>
     <div><h3>Cloud & architecture</h3><p>Platform modernization, data, solution architecture, security, and FinOps.</p></div>
     <div><h3>Engineering & leadership</h3><p>Engineering transformation, AI-assisted development, engineering productivity, and organizational change.</p></div>
-  </div>
-</div>
-
-<div class="exec-section">
-  <p class="exec-eyebrow">CREDENTIALS</p>
-  <div class="exec-credentials">
-    <span>GitHub Copilot</span>
-    <span>GitHub Foundations</span>
-    <span>Azure AI Engineer</span>
-    <span>Azure Data Engineer</span>
   </div>
 </div>
 
@@ -78,64 +68,8 @@ description: "Ricardo Squassina Lee — enterprise technology executive and stra
     </div>
   </div>
   <p>For strategic technology advisory, enterprise AI initiatives, or technical leadership:</p>
-  <form id="contact-form" class="exec-contact-form">
-    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-    <div class="form-row">
-      <input type="text" name="name" placeholder="Your name" required>
-      <input type="email" name="email" placeholder="Your email" required>
-    </div>
-    <textarea name="message" rows="4" maxlength="1500" placeholder="Your message..." required></textarea>
-    <button type="submit" class="btn btn-primary" style="justify-self: start;">Send message</button>
-    <div id="contact-status" class="exec-contact-status" style="display:none;"></div>
-  </form>
+  {% include contact-form.liquid %}
 </div>
-
-<script>
-(function() {
-  const form = document.getElementById('contact-form');
-  const status = document.getElementById('contact-status');
-  if (!form) return;
-  // shortcut: injected via _config.yml / GitHub Actions variable, or mailto fallback
-  const WORKER_URL = '{{ site.worker_endpoint_url }}';
-
-  form.addEventListener('submit', async function(e) {
-    e.preventDefault();
-    const btn = form.querySelector('button[type="submit"]');
-    const formData = new FormData(form);
-    const data = Object.fromEntries(formData.entries());
-
-    if (!WORKER_URL || WORKER_URL.trim() === '') {
-      window.location.href = 'mailto:ricardoslee@gmail.com?subject=Contact via squassina.github.io&body=' + encodeURIComponent('Name: ' + data.name + '\nEmail: ' + data.email + '\n\n' + data.message);
-      return;
-    }
-
-    btn.disabled = true;
-    status.style.display = 'block';
-    status.className = 'exec-contact-status';
-    status.textContent = 'Sending...';
-
-    try {
-      const res = await fetch(WORKER_URL, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data)
-      });
-      if (res.ok) {
-        status.className = 'exec-contact-status success';
-        status.textContent = 'Message sent successfully!';
-        form.reset();
-      } else {
-        throw new Error();
-      }
-    } catch (err) {
-      status.className = 'exec-contact-status error';
-      status.textContent = 'Failed to send. Please reach out via email: ricardoslee@gmail.com';
-    } finally {
-      btn.disabled = false;
-    }
-  });
-})();
-</script>
 
 <div class="exec-footer-cta">
   <div>
@@ -159,10 +93,3 @@ description: "Ricardo Squassina Lee — enterprise technology executive and stra
   </div>
 </div>
 
-<div class="exec-footer-links">
-  <span style="color: var(--global-text-color-light);">Ricardo Squassina Lee</span>
-  <div>
-    <a href="https://www.linkedin.com/in/ricardo-squassina-lee" target="_blank" rel="noopener noreferrer">LinkedIn</a> · 
-    <a href="https://github.com/squassina" target="_blank" rel="noopener noreferrer">GitHub</a>
-  </div>
-</div>
