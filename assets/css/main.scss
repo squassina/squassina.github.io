@@ -273,4 +273,8 @@ html[data-theme="dark"] {
   .exec-contact-form .form-row { grid-template-columns: 1fr; }
 }
 
+/* Articles */
+article img { max-width: 100%; height: auto; }
+article strong { font-weight: 700; }
+
 .site-footer-social { margin-left: 0.5rem; }

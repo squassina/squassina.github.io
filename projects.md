@@ -8,7 +8,7 @@ nav_order: 2
 description: "Projetos open source de IA, engenharia de software, ferramentas web e transformação digital de Ricardo Squassina Lee."
 ---
 
-Uma seleção de projetos autorais, ferramentas práticas e contribuições técnicas. Os projetos estão agrupados por tema; cada item direciona ao código-fonte e, quando disponível, à aplicação publicada.
+Uma seleção de projetos autorais, ferramentas práticas e contribuições técnicas. Os projetos estão agrupados por tema; cada item direciona ao código-fonte e, quando disponível, à aplicação publicada. Outros projetos são descritos nos [artigos, em inglês](/en/articles/).
 
 ## IA e sistemas inteligentes
 

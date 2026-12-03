@@ -8,7 +8,7 @@ nav_order: 2
 description: "Open-source projects in AI, software engineering, web tools, and digital transformation by Ricardo Squassina Lee."
 ---
 
-A selection of original projects, practical tools, and technical contributions. Projects are grouped by theme; each entry links to its source code and, when available, its live application.
+A selection of original projects, practical tools, and technical contributions. Projects are grouped by theme; each entry links to its source code and, when available, its live application. Other projects are described in the [articles](/en/articles/).
 
 ## AI and intelligent systems
 

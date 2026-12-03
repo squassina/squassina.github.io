@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 600" width="1320" height="600" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif">
+<title id="t">One scan, two ways to run it</title><desc id="d">Company job boards are fetched by one scan core. The command line and a worker both call it. The worker takes runs from a PostgreSQL queue filled by the API and the React app.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 10 5 0 9.2z" fill="#7d8898"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 10 5 0 9.2z" fill="#d9541a"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 10 5 0 9.2z" fill="#1f6fd6"/></marker></defs>
+<rect x="0.5" y="0.5" width="1319" height="599" rx="14" fill="#fff" stroke="#d5dbe3"/>
+<text x="32" y="46" font-size="22" font-weight="700" fill="#17202e" text-anchor="start">One scan, two ways to run it</text>
+<rect x="32" y="206" width="200" height="120" rx="9" fill="#ffffff" stroke="#aab4c1" stroke-width="1.5"/>
+<text x="132.0" y="244.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Public job boards</text>
+<text x="132.0" y="263.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">Greenhouse, Ashby, Lever</text>
+<text x="132.0" y="281.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">and four more when</text>
+<text x="132.0" y="299.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">run locally</text>
+<rect x="300" y="92" width="420" height="348" rx="12" fill="#f4f6f9" stroke="#d5dbe3"/>
+<text x="318" y="119" font-size="14" font-weight="650" fill="#56606f" text-anchor="start">Scan core: Python, no files, no printing</text>
+<rect x="324" y="140" width="172" height="84" rx="9" fill="#eef0f2" stroke="#5f6368" stroke-width="1.5"/>
+<text x="410.0" y="178.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Fetch</text>
+<text x="410.0" y="197.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">one module per board type</text>
+<rect x="524" y="140" width="172" height="84" rx="9" fill="#eef0f2" stroke="#5f6368" stroke-width="1.5"/>
+<text x="610.0" y="178.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Filter</text>
+<text x="610.0" y="197.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">location, relevance</text>
+<rect x="524" y="272" width="172" height="84" rx="9" fill="#e4f6f1" stroke="#0b8067" stroke-width="1.5"/>
+<text x="610.0" y="310.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Score</text>
+<text x="610.0" y="329.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">0 to 100, explained</text>
+<rect x="324" y="272" width="172" height="84" rx="9" fill="#e8f1fd" stroke="#1f6fd6" stroke-width="1.5"/>
+<text x="410.0" y="310.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">AI re-score</text>
+<text x="410.0" y="329.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">optional, top 20 at most</text>
+<text x="510" y="410" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">returns ranked postings and board results</text>
+<path d="M232 266 C280 266 270 182 322 182" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<path d="M496 182 H522" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<path d="M610 224 V270" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<path d="M524 314 H498" fill="none" stroke="#1f6fd6" stroke-width="2" marker-end="url(#b)"/>
+<rect x="800" y="104" width="200" height="84" rx="9" fill="#ffffff" stroke="#aab4c1" stroke-width="1.5"/>
+<text x="900.0" y="142.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Command line</text>
+<text x="900.0" y="161.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">config.json in a folder</text>
+<path d="M800 146 H722" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<text x="762" y="136" font-size="12.5" font-weight="550" fill="#17202e" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">calls</text>
+<rect x="800" y="296" width="200" height="84" rx="9" fill="#ffffff" stroke="#aab4c1" stroke-width="1.5"/>
+<text x="900.0" y="334.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Worker</text>
+<text x="900.0" y="353.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">one run at a time</text>
+<path d="M800 338 H722" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<text x="762" y="328" font-size="12.5" font-weight="550" fill="#17202e" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">calls</text>
+<rect x="1080" y="104" width="208" height="84" rx="9" fill="#e4f6f1" stroke="#0b8067" stroke-width="1.5"/>
+<text x="1184.0" y="142.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Report and SQLite</text>
+<text x="1184.0" y="161.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">jobs.md, jobs.json, state.db</text>
+<path d="M1000 146 H1078" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="1080" y="272" width="208" height="132" rx="9" fill="#e4f6f1" stroke="#0b8067" stroke-width="1.5"/>
+<text x="1184.0" y="316.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">PostgreSQL</text>
+<text x="1184.0" y="335.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">queue, postings, profile,</text>
+<text x="1184.0" y="353.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">encrypted keys,</text>
+<text x="1184.0" y="371.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">row-level security</text>
+<path d="M1000 326 H1078" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<text x="1040" y="316" font-size="12.5" font-weight="550" fill="#17202e" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">saves</text>
+<path d="M1080 360 H1002" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<text x="1040" y="382" font-size="12.5" font-weight="550" fill="#17202e" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">takes a run</text>
+<rect x="1080" y="472" width="208" height="72" rx="9" fill="#eef0f2" stroke="#5f6368" stroke-width="1.5"/>
+<text x="1184.0" y="504.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">FastAPI</text>
+<text x="1184.0" y="523.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">also serves the React app</text>
+<path d="M1184 472 V406" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<text x="1184" y="443" font-size="12.5" font-weight="550" fill="#17202e" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">queues a run</text>
+<rect x="800" y="472" width="200" height="72" rx="9" fill="#e8f1fd" stroke="#1f6fd6" stroke-width="1.5"/>
+<text x="900.0" y="504.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">React app</text>
+<text x="900.0" y="523.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">local or hosted</text>
+<path d="M1000 508 H1078" fill="none" stroke="#1f6fd6" stroke-width="2" marker-end="url(#b)"/>
+<text x="32" y="572" font-size="13" font-weight="400" fill="#56606f" text-anchor="start">The browser shows scores and never calculates them.</text>
+</svg>

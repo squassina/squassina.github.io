@@ -26,6 +26,8 @@ The generated website is written to `_site/`.
 - Portuguese (Brazil): `/`, `/career/`, `/projects/`, `/contact/`
 - English: the same paths under `/en/`
 
+Articles are in English only: `/en/articles/`, with sources in `articles/` and images in `assets/img/articles/`. They set `en_only: true`, so the language switch goes to the Portuguese home page.
+
 Every page sets `lang` in its front matter; `_includes/lang-urls.liquid` derives the paired URL for the language switch and `hreflang` tags.
 
 `_includes/metadata.liquid` and `_includes/footer.liquid` override the `al_folio_core` 1.0.15 versions; re-check them when upgrading the theme gem.

@@ -1,7 +1,10 @@
-{%- comment -%}PT pages live at /x/, EN pages at /en/x/. Sets pt_url and en_url for the current page.{%- endcomment -%}
+{%- comment -%}PT pages live at /x/, EN pages at /en/x/. Sets pt_url and en_url for the current page. Pages with en_only have no PT pair, so pt_url is the PT home.{%- endcomment -%}
 {%- if page.lang == 'en' -%}
   {%- assign pt_url = page.url | remove_first: '/en' -%}
 {%- else -%}
   {%- assign pt_url = page.url -%}
 {%- endif -%}
 {%- assign en_url = pt_url | prepend: '/en' -%}
+{%- if page.en_only -%}
+  {%- assign pt_url = '/' -%}
+{%- endif -%}

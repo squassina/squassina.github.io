@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 430" width="1240" height="430" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif">
+<title id="t">Why this posting scored 100</title><desc id="d">Stacked bar of a score: base 25, seniority 25, title 15, CV vocabulary 35, location 0.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 10 5 0 9.2z" fill="#7d8898"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 10 5 0 9.2z" fill="#d9541a"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 10 5 0 9.2z" fill="#1f6fd6"/></marker></defs>
+<rect x="0.5" y="0.5" width="1239" height="429" rx="14" fill="#fff" stroke="#d5dbe3"/>
+<text x="32" y="46" font-size="22" font-weight="700" fill="#17202e" text-anchor="start">Why this posting scored 100</text>
+<text x="32" y="82" font-size="13" font-weight="400" fill="#56606f" text-anchor="start">Staff Site Reliability Engineer, GitLab, Bangalore. Read from the public board on 3 December 2026 and ranked for a fictional platform engineer.</text>
+<rect x="32.0" y="112" width="290.0" height="92" rx="6" fill="#eef0f2" stroke="#5f6368" stroke-width="1.5"/>
+<text x="177.0" y="168" font-size="26" font-weight="700" fill="#17202e" text-anchor="middle">+25</text>
+<text x="177.0" y="234" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Base</text>
+<text x="177.0" y="254" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">every posting</text>
+<text x="177.0" y="272" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">starts here</text>
+<rect x="326.0" y="112" width="290.0" height="92" rx="6" fill="#e8f1fd" stroke="#1f6fd6" stroke-width="1.5"/>
+<text x="471.0" y="168" font-size="26" font-weight="700" fill="#17202e" text-anchor="middle">+25</text>
+<text x="471.0" y="234" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Seniority</text>
+<text x="471.0" y="254" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">senior role,</text>
+<text x="471.0" y="272" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">senior candidate</text>
+<rect x="620.0" y="112" width="172.4" height="92" rx="6" fill="#fdeee6" stroke="#d9541a" stroke-width="1.5"/>
+<text x="706.2" y="168" font-size="26" font-weight="700" fill="#17202e" text-anchor="middle">+15</text>
+<text x="706.2" y="234" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Title</text>
+<text x="706.2" y="254" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">matches the target</text>
+<text x="706.2" y="272" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">job title</text>
+<rect x="796.4" y="112" width="407.6" height="92" rx="6" fill="#e4f6f1" stroke="#0b8067" stroke-width="1.5"/>
+<text x="1000.2" y="168" font-size="26" font-weight="700" fill="#17202e" text-anchor="middle">+35</text>
+<text x="1000.2" y="234" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">CV vocabulary</text>
+<text x="1000.2" y="254" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">platform, infrastructure, observability,</text>
+<text x="1000.2" y="272" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">reliability, engineer and 16 more</text>
+<rect x="32" y="306" width="1172" height="64" rx="9" fill="#ffffff" stroke="#aab4c1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="52" y="344" font-size="15" font-weight="650" fill="#17202e" text-anchor="start">Location: +0</text>
+<text x="160" y="344" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="start">The posting is not marked remote and is not in a region that earns points. A remote posting would get +15, and the total would still stop at 100.</text>
+<text x="32" y="404" font-size="13" font-weight="400" fill="#56606f" text-anchor="start">The same lines appear on the job screen and in jobs.json.</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 620" width="1320" height="620" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif">
+<title id="t">One place for signals, one gate for actions</title><desc id="d">Network services send events to the OpenShield server through adapters. A fixed-rule correlator groups them into incidents. A person starts an action, the policy gate limits it, and a temporary rule goes to the DNS blocker or router. AI only explains incidents.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 10 5 0 9.2z" fill="#7d8898"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 10 5 0 9.2z" fill="#d9541a"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 10 5 0 9.2z" fill="#1f6fd6"/></marker></defs>
+<rect x="0.5" y="0.5" width="1319" height="619" rx="14" fill="#fff" stroke="#d5dbe3"/>
+<text x="32" y="46" font-size="22" font-weight="700" fill="#17202e" text-anchor="start">One place for signals, one gate for actions</text>
+<rect x="310" y="92" width="560" height="440" rx="12" fill="#f4f6f9" stroke="#d5dbe3"/>
+<text x="328" y="119" font-size="14" font-weight="650" fill="#56606f" text-anchor="start">OpenShield server: Node.js, Express, SQLite</text>
+<rect x="32" y="92" width="226" height="70" rx="9" fill="#ffffff" stroke="#aab4c1" stroke-width="1.5"/>
+<text x="145.0" y="123.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">DNS blockers</text>
+<text x="145.0" y="142.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">Pi-hole, AdGuard, Technitium</text>
+<path d="M258 127 C294 127 294 258 332 258" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="32" y="190" width="226" height="70" rx="9" fill="#ffffff" stroke="#aab4c1" stroke-width="1.5"/>
+<text x="145.0" y="221.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Routers and firewalls</text>
+<text x="145.0" y="240.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">OpenWrt, OPNsense</text>
+<path d="M258 225 C294 225 294 258 332 258" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="32" y="288" width="226" height="70" rx="9" fill="#ffffff" stroke="#aab4c1" stroke-width="1.5"/>
+<text x="145.0" y="319.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Detection</text>
+<text x="145.0" y="338.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">Suricata, Zeek, Wazuh, CrowdSec</text>
+<path d="M258 323 C294 323 294 258 332 258" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="32" y="386" width="226" height="70" rx="9" fill="#ffffff" stroke="#aab4c1" stroke-width="1.5"/>
+<text x="145.0" y="417.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Home and monitoring</text>
+<text x="145.0" y="436.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">Home Assistant, Uptime Kuma</text>
+<path d="M258 421 C294 421 294 258 332 258" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="334" y="206" width="150" height="104" rx="9" fill="#eef0f2" stroke="#5f6368" stroke-width="1.5"/>
+<text x="409.0" y="245.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Adapters</text>
+<text x="409.0" y="264.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">one event format,</text>
+<text x="409.0" y="282.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">known sources only</text>
+<rect x="524" y="206" width="150" height="104" rx="9" fill="#e4f6f1" stroke="#0b8067" stroke-width="1.5"/>
+<text x="599.0" y="245.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Correlator</text>
+<text x="599.0" y="264.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">fixed rules,</text>
+<text x="599.0" y="282.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">no AI</text>
+<rect x="714" y="206" width="132" height="104" rx="9" fill="#e4f6f1" stroke="#0b8067" stroke-width="1.5"/>
+<text x="780.0" y="245.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Incidents</text>
+<text x="780.0" y="264.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">score and</text>
+<text x="780.0" y="282.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">timeline</text>
+<path d="M484 258 H522" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<path d="M674 258 H712" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="524" y="396" width="322" height="104" rx="9" fill="#fdeee6" stroke="#d9541a" stroke-width="1.5"/>
+<text x="685.0" y="435.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Policy gate</text>
+<text x="685.0" y="454.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">autonomy ceiling, time limit,</text>
+<text x="685.0" y="472.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">rollback, emergency stop</text>
+<path d="M780 310 V394" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<text x="780" y="357" font-size="12.5" font-weight="550" fill="#17202e" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">a person starts an action</text>
+<path d="M524 448 H296 V225 H260" fill="none" stroke="#d9541a" stroke-width="2" marker-end="url(#r)"/>
+<text x="410" y="438" font-size="12.5" font-weight="550" fill="#d9541a" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">temporary rule</text>
+<path d="M296 225 V140 H260" fill="none" stroke="#d9541a" stroke-width="2" marker-end="url(#r)"/>
+<rect x="940" y="206" width="160" height="104" rx="9" fill="#eef0f2" stroke="#5f6368" stroke-width="1.5"/>
+<text x="1020.0" y="245.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">AI model</text>
+<text x="1020.0" y="264.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">local Ollama, or</text>
+<text x="1020.0" y="282.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">Gemini by opt-in</text>
+<path d="M846 240 H938" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<text x="898" y="230" font-size="12.5" font-weight="550" fill="#17202e" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">evidence</text>
+<path d="M940 280 H848" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<text x="898" y="300" font-size="12.5" font-weight="550" fill="#17202e" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">explanation</text>
+<rect x="940" y="396" width="160" height="104" rx="9" fill="#e8f1fd" stroke="#1f6fd6" stroke-width="1.5"/>
+<text x="1020.0" y="435.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">React screens</text>
+<text x="1020.0" y="454.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">Portuguese and</text>
+<text x="1020.0" y="472.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">English</text>
+<path d="M940 448 H848" fill="none" stroke="#1f6fd6" stroke-width="2" marker-end="url(#b)"/>
+<text x="897" y="438" font-size="12.5" font-weight="550" fill="#1f6fd6" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">requests</text>
+<rect x="1150" y="396" width="138" height="104" rx="9" fill="#ffffff" stroke="#aab4c1" stroke-width="1.5"/>
+<text x="1219.0" y="435.0" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Person</text>
+<text x="1219.0" y="454.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">reads, decides,</text>
+<text x="1219.0" y="472.0" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">approves</text>
+<path d="M1150 448 H1102" fill="none" stroke="#1f6fd6" stroke-width="2" marker-end="url(#b)"/>
+<text x="32" y="584" font-size="13" font-weight="400" fill="#56606f" text-anchor="start">The AI model has no arrow to the policy gate. It explains an incident and cannot change the network.</text>
+</svg>

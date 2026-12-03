@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 500" width="1240" height="500" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif">
+<title id="t">How it was built: rules first, then code</title><desc id="d">Constitution, specification, plan with spikes, tasks and implementation, followed by a timeline of commits on 2 and 3 December 2026.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 10 5 0 9.2z" fill="#7d8898"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 10 5 0 9.2z" fill="#d9541a"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 10 5 0 9.2z" fill="#1f6fd6"/></marker></defs>
+<rect x="0.5" y="0.5" width="1239" height="499" rx="14" fill="#fff" stroke="#d5dbe3"/>
+<text x="32" y="46" font-size="22" font-weight="700" fill="#17202e" text-anchor="start">How it was built: rules first, then code</text>
+<rect x="32" y="84" width="208" height="96" rx="9" fill="#fdeee6" stroke="#d9541a" stroke-width="1.5"/>
+<text x="136.0" y="119.5" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Constitution</text>
+<text x="136.0" y="138.5" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">7 principles; the first</text>
+<text x="136.0" y="156.5" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">four allow no exception</text>
+<rect x="274" y="84" width="208" height="96" rx="9" fill="#e8f1fd" stroke="#1f6fd6" stroke-width="1.5"/>
+<text x="378.0" y="119.5" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Specification</text>
+<text x="378.0" y="138.5" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">user stories and</text>
+<text x="378.0" y="156.5" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">measurable criteria</text>
+<path d="M240 132 H 272" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="516" y="84" width="208" height="96" rx="9" fill="#e8f1fd" stroke="#1f6fd6" stroke-width="1.5"/>
+<text x="620.0" y="119.5" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Plan and spikes</text>
+<text x="620.0" y="138.5" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">real sources and</text>
+<text x="620.0" y="156.5" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">PuppyGraph tested first</text>
+<path d="M482 132 H 514" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="758" y="84" width="208" height="96" rx="9" fill="#e8f1fd" stroke="#1f6fd6" stroke-width="1.5"/>
+<text x="862.0" y="119.5" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Tasks</text>
+<text x="862.0" y="138.5" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">small, ordered,</text>
+<text x="862.0" y="156.5" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">traceable to files</text>
+<path d="M724 132 H 756" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="1000" y="84" width="208" height="96" rx="9" fill="#e4f6f1" stroke="#0b8067" stroke-width="1.5"/>
+<text x="1104.0" y="119.5" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Code and tests</text>
+<text x="1104.0" y="138.5" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">real PostGIS and</text>
+<text x="1104.0" y="156.5" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">PuppyGraph containers</text>
+<path d="M966 132 H 998" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1104 180 V 214 H 620 V 182" fill="none" stroke="#7d8898" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="862" y="208" font-size="12.5" font-weight="550" fill="#17202e" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">findings correct the documents</text>
+<text x="32" y="268" font-size="14" font-weight="650" fill="#56606f" text-anchor="start">Commits, 2 to 3 December 2026 (not to scale)</text>
+<path d="M60 312 H 1180" stroke="#d5dbe3" stroke-width="4" stroke-linecap="round"/>
+<circle cx="94" cy="312" r="9" fill="#1f6fd6" stroke="#fff" stroke-width="3"/>
+<text x="94" y="350" font-size="16" font-weight="700" fill="#17202e" text-anchor="middle">12:11</text>
+<text x="94" y="374" font-size="13" font-weight="400" fill="#56606f" text-anchor="middle">Constitution</text>
+<text x="94" y="392" font-size="13" font-weight="400" fill="#56606f" text-anchor="middle">and spec</text>
+<circle cx="244" cy="312" r="9" fill="#1f6fd6" stroke="#fff" stroke-width="3"/>
+<text x="244" y="350" font-size="16" font-weight="700" fill="#17202e" text-anchor="middle">14:27</text>
+<text x="244" y="374" font-size="13" font-weight="400" fill="#56606f" text-anchor="middle">Dashboard with</text>
+<text x="244" y="392" font-size="13" font-weight="400" fill="#56606f" text-anchor="middle">all five sources</text>
+<circle cx="394" cy="312" r="9" fill="#1f6fd6" stroke="#fff" stroke-width="3"/>
+<text x="394" y="350" font-size="16" font-weight="700" fill="#17202e" text-anchor="middle">14:46</text>
+<text x="394" y="374" font-size="13" font-weight="400" fill="#56606f" text-anchor="middle">Raw-first loading</text>
+<text x="394" y="392" font-size="13" font-weight="400" fill="#56606f" text-anchor="middle">complete</text>
+<circle cx="544" cy="312" r="9" fill="#1f6fd6" stroke="#fff" stroke-width="3"/>
+<text x="544" y="350" font-size="16" font-weight="700" fill="#17202e" text-anchor="middle">15:04</text>
+<text x="544" y="374" font-size="13" font-weight="400" fill="#56606f" text-anchor="middle">On-demand</text>
+<text x="544" y="392" font-size="13" font-weight="400" fill="#56606f" text-anchor="middle">collection</text>
+<circle cx="694" cy="312" r="9" fill="#1f6fd6" stroke="#fff" stroke-width="3"/>
+<text x="694" y="350" font-size="16" font-weight="700" fill="#17202e" text-anchor="middle">16:13</text>
+<text x="694" y="374" font-size="13" font-weight="400" fill="#56606f" text-anchor="middle">Disaster wave</text>
+<text x="694" y="392" font-size="13" font-weight="400" fill="#56606f" text-anchor="middle">and Ask</text>
+<circle cx="844" cy="312" r="9" fill="#1f6fd6" stroke="#fff" stroke-width="3"/>
+<text x="844" y="350" font-size="16" font-weight="700" fill="#17202e" text-anchor="middle">17:03</text>
+<text x="844" y="374" font-size="13" font-weight="400" fill="#56606f" text-anchor="middle">Start and</text>
+<text x="844" y="392" font-size="13" font-weight="400" fill="#56606f" text-anchor="middle">load scripts</text>
+<circle cx="994" cy="312" r="9" fill="#1f6fd6" stroke="#fff" stroke-width="3"/>
+<text x="994" y="350" font-size="16" font-weight="700" fill="#17202e" text-anchor="middle">20:47</text>
+<text x="994" y="374" font-size="13" font-weight="400" fill="#56606f" text-anchor="middle">Claude, OpenAI</text>
+<text x="994" y="392" font-size="13" font-weight="400" fill="#56606f" text-anchor="middle">and Gemini</text>
+<circle cx="1144" cy="312" r="9" fill="#1f6fd6" stroke="#fff" stroke-width="3"/>
+<text x="1144" y="350" font-size="16" font-weight="700" fill="#17202e" text-anchor="middle">08:08</text>
+<text x="1144" y="374" font-size="13" font-weight="400" fill="#56606f" text-anchor="middle">Test script</text>
+<text x="1144" y="392" font-size="13" font-weight="400" fill="#56606f" text-anchor="middle">(3 December)</text>
+<text x="32" y="462" font-size="13" font-weight="400" fill="#56606f" text-anchor="start">A technical proposal already existed before the first commit. The specification was derived from it.</text>
+</svg>

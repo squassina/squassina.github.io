@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 600" width="1240" height="600" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif">
+<title id="t">One spreadsheet row becomes a small graph</title><desc id="d">Row 63051 of the Atlas holds the São Sebastião disaster. SQL turns its filled cells into one Disaster, five Damage and two EconomicLoss nodes, each keeping its cell address.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 10 5 0 9.2z" fill="#7d8898"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 10 5 0 9.2z" fill="#d9541a"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 10 5 0 9.2z" fill="#1f6fd6"/></marker></defs>
+<rect x="0.5" y="0.5" width="1239" height="599" rx="14" fill="#fff" stroke="#d5dbe3"/>
+<text x="32" y="46" font-size="22" font-weight="700" fill="#17202e" text-anchor="start">One spreadsheet row becomes a small graph</text>
+<text x="32" y="72" font-size="14" font-weight="400" fill="#56606f" text-anchor="start">Atlas Valores Originais, row 63051: São Sebastião, 18 February 2023</text>
+<rect x="32" y="92" width="360" height="440" rx="12" fill="#f4f6f9" stroke="#d5dbe3"/>
+<rect x="48" y="108" width="72" height="40" fill="#e6eaf0" stroke="#d5dbe3"/><rect x="120" y="108" width="256" height="40" fill="#fff" stroke="#d5dbe3"/>
+<text x="84" y="133" font-size="12.5" font-weight="600" fill="#56606f" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">A63051</text>
+<text x="132" y="133" font-size="13" font-weight="400" fill="#17202e" text-anchor="start" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">SP-F-3550704-13214-20230218</text>
+<path d="M376 128 H 548" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="550" y="108" width="390" height="40" rx="8" fill="#fdeee6" stroke="#d9541a" stroke-width="1.5"/>
+<text x="564" y="133" font-size="13.5" font-weight="700" fill="#d9541a" text-anchor="start">Disaster</text>
+<text x="678" y="133" font-size="13" font-weight="400" fill="#17202e" text-anchor="start">Intense rain, officially recognized</text>
+<rect x="48" y="160" width="72" height="40" fill="#e6eaf0" stroke="#d5dbe3"/><rect x="120" y="160" width="256" height="40" fill="#fff" stroke="#d5dbe3"/>
+<text x="84" y="185" font-size="12.5" font-weight="600" fill="#56606f" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">O63051</text>
+<text x="132" y="185" font-size="13" font-weight="400" fill="#17202e" text-anchor="start" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">56</text>
+<path d="M376 180 H 548" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="550" y="160" width="390" height="40" rx="8" fill="#e4f6f1" stroke="#0b8067" stroke-width="1.5"/>
+<text x="564" y="185" font-size="13.5" font-weight="700" fill="#0b8067" text-anchor="start">Damage</text>
+<text x="678" y="185" font-size="13" font-weight="400" fill="#17202e" text-anchor="start">deaths: 56 people</text>
+<rect x="48" y="212" width="72" height="40" fill="#e6eaf0" stroke="#d5dbe3"/><rect x="120" y="212" width="256" height="40" fill="#fff" stroke="#d5dbe3"/>
+<text x="84" y="237" font-size="12.5" font-weight="600" fill="#56606f" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">W63051</text>
+<text x="132" y="237" font-size="13" font-weight="400" fill="#17202e" text-anchor="start" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">73833</text>
+<path d="M376 232 H 548" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="550" y="212" width="390" height="40" rx="8" fill="#e4f6f1" stroke="#0b8067" stroke-width="1.5"/>
+<text x="564" y="237" font-size="13.5" font-weight="700" fill="#0b8067" text-anchor="start">Damage</text>
+<text x="678" y="237" font-size="13" font-weight="400" fill="#17202e" text-anchor="start">other affected: 73,833 people</text>
+<rect x="48" y="264" width="72" height="40" fill="#e6eaf0" stroke="#d5dbe3"/><rect x="120" y="264" width="256" height="40" fill="#fff" stroke="#d5dbe3"/>
+<text x="84" y="289" font-size="12.5" font-weight="600" fill="#56606f" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">AO63051</text>
+<text x="132" y="289" font-size="13" font-weight="400" fill="#17202e" text-anchor="start" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">5</text>
+<path d="M376 284 H 548" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="550" y="264" width="390" height="40" rx="8" fill="#e4f6f1" stroke="#0b8067" stroke-width="1.5"/>
+<text x="564" y="289" font-size="13.5" font-weight="700" fill="#0b8067" text-anchor="start">Damage</text>
+<text x="678" y="289" font-size="13" font-weight="400" fill="#17202e" text-anchor="start">infrastructure destroyed: 5 works</text>
+<rect x="48" y="316" width="72" height="40" fill="#e6eaf0" stroke="#d5dbe3"/><rect x="120" y="316" width="256" height="40" fill="#fff" stroke="#d5dbe3"/>
+<text x="84" y="341" font-size="12.5" font-weight="600" fill="#56606f" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">AP63051</text>
+<text x="132" y="341" font-size="13" font-weight="400" fill="#17202e" text-anchor="start" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">600000</text>
+<path d="M376 336 H 548" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="550" y="316" width="390" height="40" rx="8" fill="#e4f6f1" stroke="#0b8067" stroke-width="1.5"/>
+<text x="564" y="341" font-size="13.5" font-weight="700" fill="#0b8067" text-anchor="start">Damage</text>
+<text x="678" y="341" font-size="13" font-weight="400" fill="#17202e" text-anchor="start">infrastructure value: R$ 600,000</text>
+<rect x="48" y="368" width="72" height="40" fill="#e6eaf0" stroke="#d5dbe3"/><rect x="120" y="368" width="256" height="40" fill="#fff" stroke="#d5dbe3"/>
+<text x="84" y="393" font-size="12.5" font-weight="600" fill="#56606f" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">AS63051</text>
+<text x="132" y="393" font-size="13" font-weight="400" fill="#17202e" text-anchor="start" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">MAIS DE 20% DA …</text>
+<path d="M376 388 H 548" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="550" y="368" width="390" height="40" rx="8" fill="#e4f6f1" stroke="#0b8067" stroke-width="1.5"/>
+<text x="564" y="393" font-size="13.5" font-weight="700" fill="#0b8067" text-anchor="start">Damage</text>
+<text x="678" y="393" font-size="13" font-weight="400" fill="#17202e" text-anchor="start">water pollution: over 20% of population</text>
+<rect x="48" y="420" width="72" height="40" fill="#e6eaf0" stroke="#d5dbe3"/><rect x="120" y="420" width="256" height="40" fill="#fff" stroke="#d5dbe3"/>
+<text x="84" y="445" font-size="12.5" font-weight="600" fill="#56606f" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">BB63051</text>
+<text x="132" y="445" font-size="13" font-weight="400" fill="#17202e" text-anchor="start" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">50000</text>
+<path d="M376 440 H 548" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="550" y="420" width="390" height="40" rx="8" fill="#e4f6f1" stroke="#0b8067" stroke-width="1.5"/>
+<text x="564" y="445" font-size="13.5" font-weight="700" fill="#0b8067" text-anchor="start">EconomicLoss</text>
+<text x="678" y="445" font-size="13" font-weight="400" fill="#17202e" text-anchor="start">public, urban cleaning: R$ 50,000</text>
+<rect x="48" y="472" width="72" height="40" fill="#e6eaf0" stroke="#d5dbe3"/><rect x="120" y="472" width="256" height="40" fill="#fff" stroke="#d5dbe3"/>
+<text x="84" y="497" font-size="12.5" font-weight="600" fill="#56606f" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">BO63051</text>
+<text x="132" y="497" font-size="13" font-weight="400" fill="#17202e" text-anchor="start" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">50000</text>
+<path d="M376 492 H 548" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<rect x="550" y="472" width="390" height="40" rx="8" fill="#e4f6f1" stroke="#0b8067" stroke-width="1.5"/>
+<text x="564" y="497" font-size="13.5" font-weight="700" fill="#0b8067" text-anchor="start">EconomicLoss</text>
+<text x="678" y="497" font-size="13" font-weight="400" fill="#17202e" text-anchor="start">private, commerce: R$ 50,000</text>
+<text x="471" y="92" font-size="13" font-weight="600" fill="#56606f" text-anchor="middle">SQL on the raw copy</text>
+<path d="M940 138 H 980 V 492" fill="none" stroke="#7d8898" stroke-width="2"/>
+<path d="M980 180 H 942" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<path d="M980 232 H 942" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<path d="M980 284 H 942" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<path d="M980 336 H 942" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<path d="M980 388 H 942" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<path d="M980 440 H 942" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<path d="M980 492 H 942" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<text x="994" y="262" font-size="12.5" font-weight="550" fill="#17202e" text-anchor="start">HAS_DAMAGE, five times</text>
+<text x="994" y="470" font-size="12.5" font-weight="550" fill="#17202e" text-anchor="start">HAS_LOSS, twice</text>
+<rect x="1064" y="92" width="144" height="56" rx="9" fill="#e8f1fd" stroke="#1f6fd6" stroke-width="1.5"/>
+<text x="1136.0" y="116.5" font-size="15" font-weight="650" fill="#17202e" text-anchor="middle">Territory</text>
+<text x="1136.0" y="135.5" font-size="12.5" font-weight="400" fill="#56606f" text-anchor="middle">São Sebastião</text>
+<path d="M940 118 H 1062" fill="none" stroke="#7d8898" stroke-width="2" marker-end="url(#a)"/>
+<text x="1001" y="108" font-size="12.5" font-weight="550" fill="#17202e" text-anchor="middle" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">OCCURRED_IN</text>
+<text x="32" y="572" font-size="13" font-weight="400" fill="#56606f" text-anchor="start">Empty and zero cells create no node: in this source, zero can mean “not reported”. Every node keeps the cell address it came from.</text>
+</svg>
