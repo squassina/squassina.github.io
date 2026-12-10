@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Articles
+title: Artigos
 permalink: /en/articles/
 lang: pt-BR
 nav: true
