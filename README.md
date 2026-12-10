@@ -26,7 +26,7 @@ The generated website is written to `_site/`.
 - Portuguese (Brazil): `/`, `/career/`, `/projects/`, `/contact/`
 - English: the same paths under `/en/`
 
-Articles are in English only: `/en/articles/`, with sources in `articles/` and images in `assets/img/articles/`. They set `en_only: true`, so the language switch goes to the Portuguese home page.
+Articles are in English only: `/en/articles/`, with sources in `articles/` and images in `assets/img/articles/`. With `en_only: false`, the language switch uses the standard paired URL instead of sending visitors to the Portuguese home page. Since there are no Portuguese article pages, make sure that paired URL is appropriate.
 
 Every page sets `lang` in its front matter; `_includes/lang-urls.liquid` derives the paired URL for the language switch and `hreflang` tags.
 

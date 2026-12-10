@@ -3,7 +3,7 @@ layout: page
 title: "MapaTempo: turning five public data sources into a graph you can question"
 permalink: /en/articles/mapatempo/
 lang: en
-en_only: true
+en_only: false
 nav: false
 description: "How five public data sources on weather, disasters and the economy became one graph with a traceable origin for every fact."
 ---

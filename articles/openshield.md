@@ -3,7 +3,7 @@ layout: page
 title: "OpenShield: turning scattered network alerts into actions you can undo"
 permalink: /en/articles/openshield/
 lang: en
-en_only: true
+en_only: false
 nav: false
 description: "How a self-hosted dashboard groups network alerts into incidents and applies temporary blocks with a time limit and a way back."
 ---

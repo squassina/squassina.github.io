@@ -3,7 +3,7 @@ layout: page
 title: "TechJobScout: a job search that shows its arithmetic"
 permalink: /en/articles/techjobscout/
 lang: en
-en_only: true
+en_only: false
 nav: false
 description: "How a job scanner reads company job boards, ranks openings against a CV and shows every point of the score."
 ---

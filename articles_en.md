@@ -3,7 +3,7 @@ layout: page
 title: Articles
 permalink: /en/articles/
 lang: en
-en_only: true
+en_only: false
 nav: true
 nav_order: 2.5
 description: "Articles by Ricardo Squassina Lee on how his software projects were built, what they do, and what is still open."
