@@ -9,7 +9,7 @@ description: "Como cinco fontes públicas sobre clima, desastres e economia vira
 
 Em 18 de fevereiro de 2023, chuvas extremas atingiram São Sebastião, no litoral de São Paulo. O registro oficial lista 56 mortes e 73.833 pessoas afetadas. Estimativas de chuva, tamanho da economia local e registros dos municípios vizinhos também existem, mas cada dado está em uma fonte pública diferente, com formato e lacunas próprias.
 
-O MapaTempo conecta essas informações. É um painel interno e não comercial que cobre os 645 municípios paulistas. Ele relaciona clima, desastres, danos declarados e exposição econômica, e permite rastrear cada fato até o arquivo de origem. Mostra associações possíveis. Nunca afirma que uma coisa causou outra.
+O MapaTempo conecta essas informações. É um painel pessoal e não comercial que cobre os 645 municípios paulistas. Ele relaciona clima, desastres, danos declarados e exposição econômica, e permite rastrear cada fato até o arquivo de origem. Mostra associações possíveis. Nunca afirma que uma coisa causou outra.
 
 Este artigo explica a construção, a integração das fontes e o que o banco de grafos acrescenta.
 
@@ -138,7 +138,7 @@ Com 4,7 milhões de observações meteorológicas sintéticas e uma requisição
 
 - **Cobertura meteorológica.** Apenas um município e um mês estão carregados. Estações meteorológicas devem ser a próxima fonte, pois reanálise subestima chuva extrema.
 - **Produção.** Login e restauração de backup foram testados com provedor de identidade de teste, mas ainda não com domínio e provedor reais.
-- **Licenças.** Dados do Open-Meteo usam CC BY 4.0, e o plano gratuito permite apenas uso não comercial. IBGE/SIDRA e INMET são fontes públicas, mas os documentos consultados não identificam uma licença nominal anexada às bases utilizadas. A página institucional do Atlas Digital permite reprodução mediante citação da fonte. Os dados Open-Meteo são CC BY 4.0 e a API gratuita é restrita a uso não comercial. O MapaTempo é um projeto pessoal e não comercial; o README reúne os termos específicos e os links oficiais.
+- **Licenças.** IBGE/SIDRA e INMET são fontes públicas, mas os documentos consultados não identificam uma licença nominal anexada às bases utilizadas. A página institucional do Atlas Digital permite reprodução mediante citação da fonte. Os dados Open-Meteo são CC BY 4.0 e a API gratuita é restrita a uso não comercial. O MapaTempo é um projeto pessoal e não comercial; o README reúne os termos específicos e os links oficiais.
 - **Usuários.** Nenhum analista foi medido fazendo trabalho real com o sistema.
 
 ## O que aprendemos
