@@ -65,7 +65,7 @@ A malha territorial de referência contém os 645 municípios paulistas, mas iss
 
 - IBGE/SIDRA e INMET: dados de acesso público; os documentos consultados não identificam uma licença nominal geral anexada às tabelas e bases utilizadas. O projeto mantém atribuição à fonte e referência de origem.
 - Atlas Digital de Desastres: a página institucional permite reprodução total ou parcial dos dados desde que a fonte seja citada.
-- Open-Meteo: dados sob CC BY 4.0, com atribuição. O plano gratuito da API é para uso não comercial. O MapaTempo permanece um projeto pessoal e não comercial; qualquer incorporação em produto pago, serviço para clientes, operação comercial, site com publicidade ou promoção comercial exige nova avaliação e um plano/permite adequado.
+- Open-Meteo: dados sob CC BY 4.0, com atribuição. O plano gratuito da API é para uso não comercial. O MapaTempo permanece um projeto pessoal e não comercial; qualquer incorporação em produto pago, serviço para clientes, operação comercial, site com publicidade ou promoção comercial exige nova avaliação e um plano ou permissão adequada.
 
 <a id="agent-flow"></a>
 ### Agent Flow — LLM Agent & Workflow Orchestration
@@ -103,7 +103,7 @@ Aplicação estática para descoberta de vagas, comparação explicável entre c
 
 <figure class="project-screenshot">
   <img src="/assets/img/projects/techjobscout-lite/candidate-profile.png" alt="Tela real da etapa Candidate do TechJobScout Lite, com importação de currículo e perfil profissional estruturado." loading="lazy">
-  <figcaption>Captura da etapa Candidate da aplicação publicada. Recorte 4:3 da captura fornecida, sem redesenho ou alteração dos elementos da interface.</figcaption>
+  <figcaption>Captura da etapa Candidate da aplicação publicada. A etapa Candidate importa o currículo e organiza as informações profissionais em um perfil estruturado, que serve de base para a comparação com vagas.</figcaption>
 </figure>
 
 **Decisões de arquitetura**

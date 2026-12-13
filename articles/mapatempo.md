@@ -10,7 +10,7 @@ description: "How five public data sources on weather, disasters and the economy
 
 On 18 February 2023, extreme rain hit São Sebastião, on the coast of São Paulo state, Brazil. The official record lists 56 deaths and 73,833 other people affected. The rain estimates, the size of the local economy and the records of neighbouring towns also exist, but each sits in a different public source with its own format and gaps.
 
-MapaTempo connects them. It is an internal, non-commercial dashboard covering the 645 municipalities of São Paulo. It relates weather, disasters, declared damage and economic exposure, and it can trace every fact back to the file it came from. It shows possible associations. It never claims that one thing caused another.
+MapaTempo connects them. It is a personal, non-commercial dashboard covering the 645 municipalities of São Paulo. It relates weather, disasters, declared damage and economic exposure, and it can trace every fact back to the file it came from. It shows possible associations. It never claims that one thing caused another.
 
 This article explains how it was built, how the sources fit together, and what the graph database adds.
 
@@ -139,7 +139,7 @@ With 4.7 million synthetic weather observations and one request at a time, 95% o
 
 - **Weather coverage.** Only one municipality and one month are loaded. Weather stations should be the next source, since reanalysis underestimates extreme rain.
 - **Production.** Login and backup restore were tested with a test identity provider, but not yet with the real domain and provider.
-- **Licences.** Open-Meteo data is CC BY 4.0, and its free plan allows only non-commercial use. IBGE/SIDRA and INMET are publicly accessible sources, but the reviewed documents do not identify a named license attached to the datasets used. The Atlas Digital institutional page explicitly permits reproduction provided the source is cited. Open-Meteo data is CC BY 4.0 and its free API is restricted to non-commercial use. MapaTempo is a personal, non-commercial project; its README documents source-specific terms and official links.
+- **Licences.** IBGE/SIDRA and INMET are publicly accessible sources, but the reviewed documents do not identify a named license attached to the datasets used. The Atlas Digital institutional page explicitly permits reproduction provided the source is cited. Open-Meteo data is CC BY 4.0 and its free API is restricted to non-commercial use. MapaTempo is a personal, non-commercial project; its README documents source-specific terms and official links.
 - **Users.** No analyst has yet been timed doing real work with it.
 
 ## What we learned
