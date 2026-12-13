@@ -19,6 +19,11 @@ A selection of functional systems and independent projects that demonstrate arch
 
 OpenShield brings network visibility, DNS privacy, incident correlation, and bounded response into one interface. It integrates with existing tools rather than replacing a firewall, DNS resolver, IDS, or SIEM. Its design emphasizes local operation, separation between collection and control, and reversible actions.
 
+<figure class="project-screenshot">
+  <img src="/assets/img/projects/openshield/policies-audit.png" alt="Real OpenShield Policies and Audit screen, with L0 Observe selected and the execution simulator using a demo network." loading="lazy">
+  <figcaption>Real Policies &amp; Audit screen. The autonomy ceiling is L0 (Observe), and the displayed execution is simulated with no live gateway.</figcaption>
+</figure>
+
 **Architecture decisions**
 
 - React, Vite, and Tailwind CSS web interface.
@@ -38,6 +43,11 @@ The OpenWrt integration path was checked against OpenWrt 25.12.6 in a disposable
 **[Source code on GitHub](https://github.com/squassina/MapaTempo)** · [Technical article](/en/articles/mapatempo/)
 
 A personal, non-commercial public-data integration dashboard connecting weather, disasters, declared damage, and economic exposure across municipalities in São Paulo state. Every fact retains its source reference. The system identifies possible associations and does not infer causality.
+
+<figure class="project-screenshot">
+  <img src="/assets/img/projects/mapatempo/evidence-chain.png" alt="Real MapaTempo evidence-chain screen relating the São Sebastião disaster to records, damage, local economy, and weather data." loading="lazy">
+  <figcaption>Real evidence-chain screen for São Sebastião. The interface makes clear that sharing a municipality and time window does not demonstrate causality.</figcaption>
+</figure>
 
 **Architecture decisions**
 
