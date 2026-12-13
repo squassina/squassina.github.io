@@ -5,7 +5,7 @@
   {%- assign t_submit = 'Send message' -%}
   {%- assign t_sending = 'Sending...' -%}
   {%- assign t_success = 'Message sent successfully!' -%}
-  {%- assign t_error = 'Could not send. Please reach me on LinkedIn.' -%}
+  {%- assign t_error = 'Could not send your message. Please try again later.' -%}
 {%- else -%}
   {%- assign t_name = 'Nome' -%}
   {%- assign t_email = 'E-mail' -%}
@@ -13,7 +13,7 @@
   {%- assign t_submit = 'Enviar mensagem' -%}
   {%- assign t_sending = 'Enviando...' -%}
   {%- assign t_success = 'Mensagem enviada com sucesso!' -%}
-  {%- assign t_error = 'Não foi possível enviar. Fale comigo pelo LinkedIn.' -%}
+  {%- assign t_error = 'Não foi possível enviar sua mensagem. Tente novamente mais tarde.' -%}
 {%- endif -%}
 <form id="contact-form" class="exec-contact-form">
   <input class="exec-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -32,17 +32,10 @@
   const status = document.getElementById('contact-status');
   // Injected at build time from the WORKER_ENDPOINT_URL GitHub Actions variable.
   const WORKER_URL = '{{ site.worker_endpoint_url }}';
-  const linkedin = 'https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}';
 
   function show(kind, text) {
     status.className = 'exec-contact-status ' + kind;
     status.textContent = text;
-    if (kind === 'error') {
-      status.append(' ');
-      const a = document.createElement('a');
-      a.href = linkedin; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = 'LinkedIn →';
-      status.append(a);
-    }
   }
 
   form.addEventListener('submit', async function(e) {

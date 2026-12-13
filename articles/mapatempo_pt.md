@@ -138,7 +138,7 @@ Com 4,7 milhões de observações meteorológicas sintéticas e uma requisição
 
 - **Cobertura meteorológica.** Apenas um município e um mês estão carregados. Estações meteorológicas devem ser a próxima fonte, pois reanálise subestima chuva extrema.
 - **Produção.** Login e restauração de backup foram testados com provedor de identidade de teste, mas ainda não com domínio e provedor reais.
-- **Licenças.** Dados do Open-Meteo usam CC BY 4.0, e o plano gratuito permite apenas uso não comercial. Licenças de dados IBGE, Atlas e INMET não estão confirmadas.
+- **Licenças.** Dados do Open-Meteo usam CC BY 4.0, e o plano gratuito permite apenas uso não comercial. IBGE/SIDRA e INMET são fontes públicas, mas os documentos consultados não identificam uma licença nominal anexada às bases utilizadas. A página institucional do Atlas Digital permite reprodução mediante citação da fonte. Os dados Open-Meteo são CC BY 4.0 e a API gratuita é restrita a uso não comercial. O MapaTempo é um projeto pessoal e não comercial; o README reúne os termos específicos e os links oficiais.
 - **Usuários.** Nenhum analista foi medido fazendo trabalho real com o sistema.
 
 ## O que aprendemos
@@ -147,6 +147,6 @@ O grafo foi a parte fácil. Maior parte do esforço foi decidir o significado de
 
 ---
 
-O repositório do MapaTempo não é público nesta data.
+O código-fonte do MapaTempo está disponível publicamente em https://github.com/squassina/MapaTempo.
 
-**Dados:** Fonte: IBGE. Atlas Digital de Desastres no Brasil (Sedec/MIDR). Dados meteorológicos por [Open-Meteo.com](https://open-meteo.com/), CC BY 4.0. INMET. Os números refletem dados carregados em 3 de dezembro de 2026.
+**Dados e atribuição:** IBGE/SIDRA; Atlas Digital de Desastres no Brasil — SEDEC/MIDR e CEPED/UFSC; INMET/MAPA; dados meteorológicos por [Open-Meteo.com](https://open-meteo.com/), baseados em Copernicus ERA5 e licenciados sob CC BY 4.0. O projeto é pessoal e não comercial. Os números refletem os dados carregados em 3 de dezembro de 2026.

@@ -3,13 +3,13 @@ first_name: Ricardo
 middle_name: Squassina
 last_name: Lee
 description: >-
-  Estrategista de tecnologia corporativa focado em IA enterprise, cloud,
-  arquitetura de software, transformação de negócios, FinOps e governança.
+  Executive technology leader focused on technology strategy, enterprise AI,
+  cloud and data architecture, engineering transformation, and operations.
 url: https://squassina.github.io
 baseurl:
 lang: pt-BR
 icon: "RL"
-keywords: technology strategy, enterprise AI, cloud architecture, business transformation, systems engineering
+keywords: technology strategy, executive technology leadership, enterprise AI, cloud architecture, engineering transformation, data platforms, strategy and operations
 footer_text: >-
   Built with Jekyll and the al-folio theme. Hosted on GitHub Pages.
 footer_text_pt: >-

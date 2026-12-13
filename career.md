@@ -5,94 +5,169 @@ permalink: /career/
 lang: pt-BR
 nav: true
 nav_order: 1
-description: "Trajetória profissional de Ricardo Squassina Lee em estratégia de tecnologia, engenharia de software, IA, cloud e liderança de soluções enterprise."
+description: "Experiência de Ricardo Squassina Lee em liderança executiva, estratégia de tecnologia, IA corporativa, arquitetura cloud, engenharia e operações."
 ---
 
-Mais de duas décadas conectando estratégia, arquitetura e execução em empresas globais de tecnologia. Minha experiência combina aconselhamento executivo, engenharia de software, soluções de IA, operações e liderança comercial consultiva.
+Mais de 25 anos conectando estratégia, arquitetura e execução em ambientes corporativos complexos. Minha trajetória combina engenharia de software e dados, arquitetura cloud, soluções de IA, aconselhamento executivo, operações e estratégia comercial. Atuei em posições técnicas, estratégicas e de liderança na IBM e na Microsoft. Atualmente, sou Co-founder & Chief Strategy and Operations Officer na Sincro AI.
+
+## Sincro AI
+
+### Co-founder & Chief Strategy and Operations Officer
+*Nov/2026 – atual | São Paulo, Brasil*
+
+Responsável por estratégia corporativa, arquitetura de ofertas, desenho do modelo operacional e governança de delivery para iniciativas de IA aplicada.
+
+- Defino estratégia, proposta de valor e posicionamento go-to-market para soluções de IA enterprise.
+- Desenho modelos operacionais, metodologias de delivery e frameworks de governança que conectam resultados de negócio à execução de engenharia.
+- Estruturo parcerias estratégicas, arquiteturas técnicas e modelos de engajamento.
+- Acompanho desempenho operacional, alocação de recursos e qualidade de execução em iniciativas com clientes e internas.
 
 ## Microsoft
 
-### Account Technology Strategist
-*Out/2022 – Jul/2026*
+### Account Technology Strategist — Enterprise Financial Services
+*Out/2022 – Jul/2026 | São Paulo, Brasil*
 
-Conselheiro tecnológico para contas enterprise estratégicas, conectando prioridades de negócio a roadmaps de Azure, Data & AI, Microsoft Fabric, Power BI, Dynamics 365 e Modern Work. Liderei programas de transformação da engenharia e adoção do GitHub Copilot, além de discussões de arquitetura, FinOps e governança com CIOs, CTOs e líderes de engenharia.
+Conselheiro tecnológico de CIOs e CTOs em contas enterprise de serviços financeiros, conectando prioridades de negócio a estratégias de tecnologia, modernização cloud, dados, IA e transformação da engenharia.
 
-**Resultados**
-- Atingi **245% da cota de vendas** no território de Serviços Financeiros.
-- Governei pipeline consultivo enterprise de **US$ 30M+**.
-- Conduzi iniciativas de capacitação e adoção de GitHub Copilot para mais de **1.000 desenvolvedores**, além de grupos adicionais de engenharia.
+- Atuei como principal interlocutor tecnológico de executivos C-level e lideranças de engenharia.
+- Desenvolvi estratégias de tecnologia e roadmaps de modernização alinhados a objetivos de negócio.
+- Modelei a proposta de valor e apoiei a adoção e o rollout do GitHub Copilot em organizações de engenharia, alcançando mais de **1.000 desenvolvedores**, além de grupos adicionais.
+- Apoiei a proposta de valor, adoção e rollout de Microsoft Fabric e Power BI, alcançando mais de **200 profissionais** em uma frente distinta.
+- Integrei práticas de FinOps e governança de custos cloud às estratégias de modernização.
+- Coordenei especialistas técnicos, equipes de engenharia, áreas de negócio e patrocinadores executivos.
+- Traduzi oportunidades tecnológicas complexas em business cases e modelos de solução.
 
-**Escopo e tecnologias:** Azure, Azure AI, Microsoft Fabric, Power BI, Dynamics 365, Modern Work, GitHub Copilot, FinOps, arquitetura de soluções, governança e strategic account planning.
+**Escopo:** estratégia de tecnologia, aconselhamento executivo, Enterprise AI, GitHub Copilot, Azure, Microsoft Fabric, Power BI, FinOps, arquitetura de soluções e transformação de engenharia.
 
-### Senior Software Engineer
-*Jul/2018 – Out/2022*
+### Senior Software Engineer — Cloud, Data & AI
+*Jul/2018 – Out/2022 | São Paulo, Brasil*
 
-Projetei e co-desenvolvi soluções de software, dados e IA em Azure. Liderei tecnicamente iniciativas de modernização de bancos de dados para Azure Cosmos DB, ingestão e análise de logs em tempo real com Azure Data Explorer, detecção de anomalias aplicada à segurança e automação de infraestrutura com Terraform e CI/CD.
+Arquiteto e engenheiro responsável pelo desenho e implementação de soluções cloud-native, plataformas de dados e aplicações com IA.
 
-**Resultados**
-- Modernizei plataformas relacionais críticas para arquiteturas distribuídas e de alta disponibilidade.
-- Entreguei soluções de IA para segurança corporativa, processamento de imagens e automação documental.
-- Estruturei pipelines de dados e análise operacional em tempo real para detecção proativa de anomalias.
+- Projetei soluções enterprise em Azure utilizando Python, Terraform, Azure DevOps e GitHub Actions.
+- Desenhei arquiteturas de modernização de aplicações e plataformas de dados.
+- Conduzi iniciativas de migração de workloads relacionais legados para arquiteturas distribuídas com Azure Cosmos DB.
+- Desenvolvi pipelines de ingestão de alto volume e análises em tempo real com Azure Data Explorer.
+- Projetei soluções de IA para processamento inteligente de documentos, processamento de imagens e detecção de ameaças de segurança.
+- Trabalhei com equipes multidisciplinares para transformar requisitos de negócio em arquiteturas técnicas implementáveis.
 
-**Escopo e tecnologias:** Microsoft Azure, Azure Cosmos DB, Azure Data Explorer, Python, Terraform, Infrastructure as Code, CI/CD, processamento de dados, IA aplicada e arquitetura distribuída.
+**Escopo e tecnologias:** Microsoft Azure, Azure Cosmos DB, Azure Data Explorer, Python, Terraform, Azure DevOps, GitHub Actions, dados em tempo real, IA aplicada e sistemas distribuídos.
 
-### Senior Business Programs & Operations Manager
-*Set/2017 – Jun/2018*
+### Senior Business Programs & Operations Manager — LATAM
+*Set/2017 – Jun/2018 | São Paulo, Brasil*
 
-Estruturei governança operacional e indicadores executivos para uma organização regional, com dashboards integrando Visual Studio Team Services/Azure DevOps e Power BI.
+Responsável por iniciativas regionais de governança operacional, business performance management e reporting executivo.
 
-**Resultados**
-- Escalei a solução de reporting para divisões operacionais das Américas.
-- Aumentei a visibilidade de investimentos, indicadores e alocação de recursos regionais.
+- Estruturei um framework regional de Business Performance Management.
+- Desenvolvi processos de reporting financeiro e operacional para apoiar visibilidade e tomada de decisão.
+- Automatizei o fluxo de dados entre Azure DevOps (VSTS) e Power BI, substituindo coleta e consolidação manual.
+- Reduzi o ciclo de reporting executivo de aproximadamente **21 dias para tempo real**.
+- Estabeleci uma base escalável para acompanhamento de indicadores e desempenho operacional.
 
-**Escopo e tecnologias:** planejamento e governança operacional, gestão orçamentária, indicadores executivos, Power BI, Visual Studio Team Services e Azure DevOps.
+**Escopo e tecnologias:** governança operacional, planejamento regional, gestão de performance, Power BI, Azure DevOps e automação de dados.
 
 ## IBM
 
-### Services Solutions Manager, Watson Latin America
-*Out/2014 – Ago/2017*
+### Phase 2 — Enterprise Solutions & Cognitive AI
 
-Liderei desenho arquitetural e implantação de soluções pioneiras de computação cognitiva com IBM Watson na América Latina. Traduzi desafios corporativos em arquiteturas de IA, coordenando equipes, recursos e entregas multinacionais no Brasil, México e América do Sul Hispânica, em colaboração com centros globais de engenharia.
+#### Services Solutions Manager — Watson Latin America
+*Out/2014 – Ago/2017 | São Paulo, Brasil*
 
-**Resultados**
-- Pioneirizei a construção e entrega de sistemas empresariais baseados em IBM Watson na região.
-- Estabeleci padrões de arquitetura e governança para evoluir provas de conceito em soluções corporativas.
-- Integrei equipes globais e regionais para acelerar a transferência de conhecimento e as implantações.
+Liderei a introdução, arquitetura e implantação de soluções IBM Watson na América Latina, conectando computação cognitiva, consultoria enterprise, estratégia regional e delivery técnico.
 
-**Escopo e tecnologias:** IBM Watson, computação cognitiva, arquitetura de soluções, integração empresarial, gestão de entregas e coordenação multinacional.
+- Defini abordagens de solução e arquiteturas para iniciativas corporativas de IA.
+- Coordenei equipes técnicas e de consultoria em múltiplos países.
+- Gerenciei coordenação de delivery e recursos regionais.
+- Trabalhei com equipes globais de produto e engenharia para transformar capacidades emergentes de IA em soluções empresariais.
+- Apoiei executivos e organizações na avaliação e adoção de soluções baseadas em computação cognitiva.
 
-### Technical Solution Manager, Application Management Services
-*Out/2012 – Set/2014*
+**Escopo:** IBM Watson, computação cognitiva, arquitetura de soluções, consultoria enterprise e delivery multinacional.
 
-Estruturei propostas técnicas e comerciais para serviços complexos de gestão e modernização de aplicações, incluindo arquitetura, precificação, rentabilidade, conformidade, avaliação de riscos e transição para delivery.
+#### Technical Solutions Manager — Application Management Services
+*Out/2012 – Set/2014 | São Paulo, Brasil*
 
-**Resultados**
-- Estruturei handovers integrados para reduzir desvios entre escopo comercial e capacidade de entrega.
-- Recebi reconhecimentos corporativos: **Sales Eminence Award, Service Excellence Award e Delivery Excellence Award**.
+Responsável por arquitetura de soluções, propostas técnicas e comerciais, modelagem financeira e governança de rentabilidade em contratos complexos de Application Management Services.
 
-**Escopo:** solution architecture, application management, precificação, análise de riscos, conformidade, transição para delivery e propostas enterprise.
+- Estruturei propostas técnicas e comerciais para serviços enterprise de gestão e modernização de aplicações.
+- Desenvolvi modelos financeiros, estruturas de custo e metas de rentabilidade.
+- Coordenei desenho técnico, desenvolvimento de propostas e transição para delivery.
+- Estabeleci práticas de governança técnica e comercial para qualidade, conformidade e consistência das propostas.
+- Recebi reconhecimentos corporativos, incluindo Sales Eminence, Service Excellence, Delivery Excellence e Manager's Choice.
+
+**Escopo:** solution architecture, Application Management Services, modelagem financeira, rentabilidade, gestão de riscos, conformidade e delivery transition.
+
+### Phase 1 — Security Governance & Data Architecture
+*Set/2004 – Out/2012*
+
+Evolução de especialista em arquitetura de dados para liderança nacional de segurança, risco e conformidade, com acúmulo de escopo técnico e de gestão entre 2008 e 2011.
+
+<div class="career-overlap-group" role="group" aria-label="Mandatos simultâneos entre 2008 e 2011">
+  <p class="career-overlap-label">MANDATOS SIMULTÂNEOS · 2008–2011</p>
+  <section class="career-overlap-role">
+    <h4>Security, Compliance &amp; IT Program Manager</h4>
+    <p><em>Abr/2008 – Out/2012 | escopo acumulado com arquitetura de dados até Mar/2011</em></p>
+    <ul>
+      <li>Liderei iniciativas de governança de segurança, conformidade, avaliação de riscos e recuperação de desastres.</li>
+      <li>Conduzi auditorias físicas e de projetos com base nos manuais de segurança da IBM e de clientes, em ambientes norte-americanos e internacionais, sem constatações críticas no escopo auditado.</li>
+      <li>Coordenei stakeholders e equipes de segurança, infraestrutura, operações e negócio.</li>
+      <li>Desenvolvi práticas de governança de TI e gestão de riscos para ambientes corporativos.</li>
+    </ul>
+  </section>
+  <section class="career-overlap-role">
+    <h4>IT Specialist &amp; Data Architect</h4>
+    <p><em>Set/2004 – Mar/2011 | São Paulo, Brasil</em></p>
+    <p>Especialista técnico em arquitetura de dados, administração de bancos de dados mainframe e integração entre aplicações legadas e modernas.</p>
+    <ul>
+      <li>Atuei como único DBA DB2 Mainframe em uma equipe de aproximadamente 20 desenvolvedores.</li>
+      <li>Administrei ambientes DB2 que suportavam aplicações corporativas.</li>
+      <li>Integrei camadas de aplicação COBOL e Java com ambientes DB2.</li>
+      <li>Projetei e otimizei modelos de dados e consultas SQL complexas.</li>
+      <li>Apoiei desempenho, confiabilidade e arquitetura de dados de aplicações enterprise.</li>
+    </ul>
+  </section>
+</div>
+
+## Início de carreira — Systems Administrator & Developer
+*Ago/1998 – Ago/2004 | São Paulo, Brasil*
+
+- Administração de servidores e infraestrutura Windows e Linux.
+- Administração de redes e sistemas corporativos.
+- Desenvolvimento e manutenção de aplicações com Java, Lotus Notes, COBOL e Natural/Adabas.
+- Suporte à integração e modernização de aplicações legadas.
 
 ## Formação acadêmica
 
-- **MBA em Big Data e Analytics** — Fundação Getulio Vargas (FGV)
-- **Pós-graduação em Análise e Projeto de Sistemas de Informação** — FATEC-SP
-- **Tecnólogo em Processamento de Dados** — FATEC-SP
+- **MBA em Big Data e Analytics** — Fundação Getulio Vargas (FGV).
+- **Pós-graduação em Análise e Projeto de Sistemas** — FATEC-SP.
+- **Tecnólogo em Processamento de Dados** — FATEC-SP.
 
 ## Certificações
 
-GitHub Copilot Certification · GitHub Foundations · Microsoft Certified: Azure AI Engineer Associate · Azure Data Engineer Associate · Azure Data Scientist Associate · Azure Cosmos DB Developer Specialty · Security, Compliance and Identity Fundamentals · Advanced Certified Scrum Product Owner (CSPO) · ITIL v3 Foundation · IBM Selling Profession Certification.
+- **GitHub:** GitHub Copilot Certification; GitHub Foundations.
+- **Microsoft Azure & Data:** Azure AI Engineer Associate; Azure Data Engineer Associate; Azure Data Scientist Associate; Azure Cosmos DB Developer Specialty; Azure AI Fundamentals; Azure Data Fundamentals; Azure Fundamentals.
+- **Microsoft Security & Business Platforms:** Security, Compliance, and Identity Fundamentals; Microsoft 365 Fundamentals; Power Platform Fundamentals.
+- **Gestão e serviços:** Advanced Certified Scrum Product Owner (CSPO); ITIL v3 Foundation.
+- **IBM:** IBM Selling Profession Certification.
 
-## Competências e plataformas
+## Competências
 
-- **IA e desenvolvimento:** GitHub Copilot, ferramentas de desenvolvimento assistido por IA, IBM Watson, Python, SDLC e Agile.
-- **Cloud e arquitetura:** Microsoft Azure, Azure AI, Azure Cosmos DB, Azure Data Explorer, Terraform e Infrastructure as Code.
-- **Dados e negócios:** Microsoft Fabric, Power BI, Dynamics 365, Azure DevOps, Data & Analytics, FinOps e governança.
-- **Liderança:** aconselhamento a CIOs e CTOs, strategic account planning, enterprise pre-sales, liderança matricial e gestão de stakeholders.
+### Estratégia e liderança executiva
+
+Estratégia de tecnologia; aconselhamento a CIOs e CTOs; transformação digital; desenho de operating models; estratégia de adoção de IA; governança; estratégia comercial; estruturação de soluções complexas; FinOps; liderança matricial; gestão de stakeholders regionais e globais.
+
+### Arquitetura e domínios de engenharia
+
+Arquitetura de IA enterprise; GenAI e orquestração de agentes; cloud e sistemas distribuídos; modernização de aplicações; arquitetura e engenharia de dados; analytics em tempo real; integração enterprise; engenharia de software; segurança, privacidade, risco e conformidade; DevOps e automação.
+
+### Plataformas e tecnologias
+
+Microsoft Azure; Azure AI; Azure Cosmos DB; Azure Data Explorer; Microsoft Fabric; Power BI; IBM Watson; GitHub Copilot; Python; Java; JavaScript; React; FastAPI; REST APIs; PostgreSQL; PostGIS; PuppyGraph; DB2 Mainframe; COBOL; Natural/Adabas; Terraform; Docker; Docker Compose; Azure DevOps; GitHub Actions; Linux; Windows Server; OpenWrt.
 
 ## Idiomas
 
-Português (nativo) · Inglês (fluente, IELTS).
+- **Português:** nativo.
+- **Inglês:** fluente / proficiência profissional (IELTS).
 
 ---
 
-[Ver projetos](/projects/) · [LinkedIn](https://www.linkedin.com/in/ricardo-squassina-lee)
+[Ver projetos](/projects/) · [Open source](/open-source/) · [LinkedIn](https://www.linkedin.com/in/ricardo-squassina-lee)

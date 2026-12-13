@@ -4,8 +4,8 @@ title: Contato
 permalink: /contact/
 lang: pt-BR
 nav: true
-nav_order: 3
-description: "Para projetos, aconselhamento em tecnologia, IA enterprise ou liderança técnica."
+nav_order: 5
+description: "Formulário de contato profissional com Ricardo Squassina Lee."
 ---
 
 {% include contact-form.liquid %}

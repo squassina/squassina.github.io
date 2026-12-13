@@ -23,7 +23,7 @@ This article explains how it was built, how an alert becomes an incident, and wh
 3. An AI model can explain an incident. It cannot act on it.
 4. A person starts an action, and a policy gate decides how far it may go.
 
-The server is Node.js with Express, the data lives in SQLite, and the screens are React. Docker Compose starts it together with a small optional Python collector.
+The React interface runs on a local Node.js/Express/TypeScript BFF with SQLite persistence. A separate Python/FastAPI ingestion service also maintains SQLite persistence and communicates through a versioned API contract. Docker Compose orchestrates both services.
 
 ## Sixteen templates, three kinds of connection
 
@@ -102,23 +102,23 @@ The project started from a Google AI Studio scaffold and grew in small steps: 38
 
 That order left a useful document. The [roadmap](https://github.com/squassina/OpenShield/blob/master/PLAN.md) lists the weaknesses found after the first real firewall integration: no tests, roles that were only simulated, rules lost when the router restarts, and only the first gateway receiving a block. The next commit addressed all four, although the file still lists them as pending.
 
-There are 25 TypeScript tests and 2 Python tests. They cover address validation, time limits, rollback, roles, login and the repair after a router restart. The router and firewall in those tests are simulated replies, not real devices.
+Validation includes automated tests and integration checks with OpenWrt 25.12.6 in a disposable virtual machine, Pi-hole FTL 6.9, and AdGuard Home containers. These tests cover the stated environments; they are not a certification of physical routers or traffic enforcement in production networks.
 
 | Layer | Technology |
 |---|---|
-| Server | Node.js 22, Express, TypeScript |
-| Data | SQLite, through the module built into Node.js |
-| Screens | React 19, Vite, Tailwind CSS, Recharts |
-| Optional collector | Python, FastAPI, SQLite |
-| AI | Ollama on the local network, Gemini by opt-in |
+| Interface and BFF | React 19, Vite, Node.js 22, Express, TypeScript |
+| Ingestion service | Python, FastAPI, versioned API contract |
+| Persistence | SQLite WAL in the BFF and SQLite in the ingestion service |
+| Integrations | OpenWrt LuCI/ubus, Pi-hole, AdGuard Home, and additional adapters |
+| AI | Ollama on the local network, optional Gemini |
 
-## What is still open
+## Validation and operational boundaries
 
-- **L3 under a lower ceiling.** Because the lower level wins, a policy that normally waits for approval runs without it when the ceiling is L1 or L2. A policy that needs approval should need it at every level above L0.
-- **Blocks are wider than their names.** The policy for smart devices is described as blocking one destination. The rule drops everything the device sends through the router.
-- **Expiry depends on OpenShield.** The timer runs in OpenShield, not in the router. If OpenShield is off when the time ends, the block stays until it returns. If the router does not answer at that moment, the removal is not tried again.
-- **Secure defaults.** Login is optional until an administrator is created, and the token for pushed events is optional too. Saved service passwords never return to the browser, but they are not encrypted in the database file.
-- **Field use.** There is no measured result yet from a real network: no count of false alarms, and no time saved.
+The OpenWrt integration was checked against OpenWrt 25.12.6 in a virtual machine, both with and without UCI persistence. DNS integrations were exercised with Pi-hole FTL 6.9 and AdGuard Home v1.0.1 containers. In AdGuard Home, a change took up to two seconds to propagate to DNS responses.
+
+These results demonstrate the documented test scenarios; they are not equivalent to validation on physical routers or real traffic enforcement in a production network. A real OPNsense deployment is also outside the stated validation scope.
+
+The product targets residential networks and small offices. The Node service is bound to the host by default and must not be exposed directly to the Internet. In the residential profile, administrative authentication is optional; there are no user accounts, tenant isolation, or enterprise RBAC. Corporate deployment requires appropriate access controls, ACLs, and operational validation.
 
 ## What we learned
 
@@ -128,4 +128,4 @@ Connecting the tools was mostly patient work with their APIs. The harder part wa
 
 **Try it:** installation steps are in the [README](https://github.com/squassina/OpenShield#readme), in Portuguese. Start with the demo network in Settings. **Go deeper:** [firewall adapter](https://github.com/squassina/OpenShield/blob/master/server/adapters/firewallAdapter.ts), [correlator](https://github.com/squassina/OpenShield/blob/master/server/correlator.ts) and [roadmap](https://github.com/squassina/OpenShield/blob/master/PLAN.md).
 
-**Data:** the devices, addresses and incidents shown are demo data. The article describes the code as of 17 November 2026, checked on 3 December 2026.
+**Data:** the devices, addresses and incidents shown are demo data. This article reflects the repository and documented tests reviewed on 13 December 2026.

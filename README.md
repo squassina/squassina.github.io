@@ -1,43 +1,31 @@
-# Ricardo Squassina Lee — Personal Website
+# PNG screenshot fix — project pages
 
-Personal portfolio and professional profile built with Jekyll and the [al-folio](https://github.com/alshedivat/al-folio) starter/runtime.
+This bundle fixes the two project-page screenshots that were still stored/referenced as WebP.
 
-## Local development
+## Files
 
-Requirements: Ruby 3.3+ and Bundler.
+- `assets/img/projects/agent-flow/agent-configuration.png` — the latest user-supplied Agent Flow capture, preserved at 1690 × 1381 px.
+- `assets/img/projects/techjobscout-lite/candidate-profile.png` — existing Candidate-step crop, preserved at 720 × 540 px.
+- `apply.sh` — installs both PNG files, updates PT/EN image paths and the screenshot manifest, removes the old WebP assets, and runs `git diff --check`.
 
-```bash
-bundle install
-bundle exec jekyll serve
-```
+## Apply
 
-Open http://localhost:4000.
-
-## Build
+Extract this folder into the repository checkout, then run from anywhere inside that checkout:
 
 ```bash
-JEKYLL_ENV=production bundle exec jekyll build
+bash /path/to/agent-flow-png-fix/apply.sh
 ```
 
-The generated website is written to `_site/`.
+The script only runs on `feat/executive-website-refresh`. It does not commit, push, create a PR, or touch `master`.
 
-## Languages
+After reviewing the changes:
 
-- Portuguese (Brazil): `/`, `/career/`, `/projects/`, `/contact/`
-- English: the same paths under `/en/`
+```bash
+git status --short
+git diff --check
+git add projects.md projects_en.md assets/img/projects
+git commit -m "assets: use PNG project screenshots"
+git push origin feat/executive-website-refresh
+```
 
-Articles are available in Portuguese at `/articles/` and in English at `/en/articles/`. Sources and images live in `articles/` and `assets/img/articles/`. Every article page sets `en_only: false` so the language switch follows the standard paired URL.
-
-Every page sets `lang` in its front matter; `_includes/lang-urls.liquid` derives the paired URL for the language switch and `hreflang` tags.
-
-`_includes/metadata.liquid` and `_includes/footer.liquid` override the `al_folio_core` 1.0.15 versions; re-check them when upgrading the theme gem.
-
-## Deployment
-
-Pushes to `master` build and deploy the site via `.github/workflows/pages.yml` (GitHub Pages source must be set to "GitHub Actions"). `master` is protected: changes go through a pull request, where `.github/workflows/al-folio-preview.yml` runs the required `build` check.
-
-The contact form posts to a Cloudflare Worker whose URL comes from the `WORKER_ENDPOINT_URL` repository variable, injected into `_config.yml` at build time.
-
-## Theme
-
-This site uses the al-folio v1 runtime through the `al_folio_core` and `al_icons` Ruby gems. See the upstream project documentation for setup and customization.
+**Privacy note:** The TechJobScout capture contains the real name and CV-derived profile details already visible in the supplied screenshot. Review or replace those details before making the website public.
