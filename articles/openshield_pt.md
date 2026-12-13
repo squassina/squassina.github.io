@@ -127,4 +127,4 @@ Conectar ferramentas foi, em grande parte, trabalho paciente com suas APIs. A pa
 
 **Experimentar:** os passos de instalação estão no [README](https://github.com/squassina/OpenShield#readme), em português. Comece pela rede demonstrativa em Configurações. **Aprofundar:** [adaptador de firewall](https://github.com/squassina/OpenShield/blob/master/server/adapters/firewallAdapter.ts), [correlacionador](https://github.com/squassina/OpenShield/blob/master/server/correlator.ts) e [roteiro](https://github.com/squassina/OpenShield/blob/master/PLAN.md).
 
-**Dados:** dispositivos, endereços e incidentes são dados demonstrativos. Este artigo descreve o código em 17 de novembro de 2026, verificado em 3 de dezembro de 2026.
+**Dados:** dispositivos, endereços e incidentes são dados demonstrativos. Este artigo reflete o repositório e os testes documentados, revisados em 13 de dezembro de 2026.
