@@ -103,7 +103,7 @@ A static application for job discovery, explainable matching between a resume an
 
 <figure class="project-screenshot">
   <img src="/assets/img/projects/techjobscout-lite/candidate-profile.png" alt="Real TechJobScout Lite Candidate step with CV import and a structured professional profile." loading="lazy">
-  <figcaption>Candidate-step capture from the deployed application. A 4:3 crop of the supplied screenshot, with no UI redesign or alteration of interface elements.</figcaption>
+  <figcaption>Candidate-step capture from the deployed application. The Candidate step imports a resume and organizes its professional information into a structured profile used as the basis for job matching.</figcaption>
 </figure>
 
 **Architecture decisions**
