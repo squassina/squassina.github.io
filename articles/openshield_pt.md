@@ -105,19 +105,19 @@ A validação inclui testes automatizados e verificações de integração com O
 
 | Camada | Tecnologia |
 |---|---|
-| Servidor | Node.js 22, Express, TypeScript |
-| Dados | SQLite, pelo módulo integrado ao Node.js |
-| Telas | React 19, Vite, Tailwind CSS, Recharts |
-| Coletor opcional | Python, FastAPI, SQLite |
-| IA | Ollama na rede local, Gemini por ativação |
+| Interface e BFF | React 19, Vite, Node.js 22, Express, TypeScript |
+| Serviço de ingestão | Python, FastAPI, contrato de API versionado |
+| Persistência | SQLite WAL no BFF e SQLite no serviço de ingestão |
+| Integrações | OpenWrt LuCI/ubus, Pi-hole, AdGuard Home e adaptadores adicionais |
+| IA | Ollama na rede local, Gemini opcional |
 
-## O que ainda está em aberto
+## Validação e limites operacionais
 
-- **L3 abaixo de teto inferior.** Como o nível mais baixo prevalece, uma política que normalmente espera aprovação executa sem ela quando o teto está em L1 ou L2. Uma política que exige aprovação deveria exigí-la em todos os níveis acima de L0.
-- **Bloqueios são mais amplos que seus nomes.** A política de dispositivos inteligentes é descrita como bloqueio de um destino. A regra derruba todo o tráfego desse dispositivo pelo roteador.
-- **Expiração depende do OpenShield.** O cronômetro roda no OpenShield, não no roteador. Se o OpenShield estiver desligado no fim do prazo, o bloqueio permanece até ele voltar. Se o roteador não responder naquele momento, a remoção não é tentada novamente.
-- **Valores seguros padrão.** Login é opcional até criar administrador, e o token para eventos enviados também é opcional. Senhas de serviços nunca voltam ao navegador, mas não são criptografadas no arquivo do banco.
-- **Uso em campo.** Ainda não há resultado medido em rede real: número de falsos alarmes e tempo economizado continuam desconhecidos.
+A integração OpenWrt foi verificada com OpenWrt 25.12.6 em uma máquina virtual, com e sem persistência UCI. As integrações DNS foram exercitadas com Pi-hole FTL 6.9 e AdGuard Home v1.0.1 em contêineres. No AdGuard Home, a propagação de uma alteração levou até dois segundos nas respostas DNS.
+
+Esses resultados demonstram os cenários de teste documentados, mas não equivalem a validação em roteadores físicos ou enforcement de tráfego real em uma rede de produção. OPNsense real também não faz parte da validação descrita.
+
+O produto é direcionado a redes residenciais e pequenos escritórios. O Node fica restrito ao host por padrão; não deve ser exposto diretamente à Internet. No perfil residencial, a autenticação administrativa é opcional e não há contas de usuário, isolamento multi-tenant ou RBAC empresarial. O uso em ambientes corporativos exige controles de acesso, ACLs e validação operacional apropriados.
 
 ## O que aprendemos
 
