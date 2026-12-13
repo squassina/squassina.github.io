@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - feat/al-folio-theme
+      - feat/executive-website-refresh
   pull_request:
     branches:
       - master
