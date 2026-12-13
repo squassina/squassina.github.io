@@ -85,7 +85,7 @@ A platform to register LLM-based agents, chain them into multi-step workflows, e
 - Multi-provider integration through LiteLLM.
 - Configurable agents, chained flows, tools, and multi-step execution.
 - Persistent per-agent memory and shared context across workflow steps.
-- Execution history, token usage, cost, and latency reporting.
+- Execution history, token usage, and estimated model costs.
 
 **Lite — browser demonstration**
 

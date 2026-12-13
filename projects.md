@@ -85,7 +85,7 @@ Plataforma para registrar agentes baseados em LLM, encadeá-los em workflows mul
 - Integração multi-provedor por LiteLLM.
 - Agentes configuráveis, fluxos encadeados, ferramentas e execução multi-etapas.
 - Memória persistente por agente e contexto compartilhado entre etapas do fluxo.
-- Histórico de execução, tokens, custos e latência.
+- Histórico de execução, consumo de tokens e custos estimados por modelo.
 
 **Lite — demonstração no navegador**
 
