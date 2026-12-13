@@ -5,83 +5,121 @@ permalink: /projects/
 lang: pt-BR
 nav: true
 nav_order: 2
-description: "Projetos open source de IA, engenharia de software, ferramentas web e transformação digital de Ricardo Squassina Lee."
+description: "Estudos de caso de Ricardo Squassina Lee em segurança de rede, integração de dados, IA corporativa e engenharia de software."
 ---
 
-Uma seleção de projetos autorais, ferramentas práticas e contribuições técnicas. Os projetos estão agrupados por tema; cada item direciona ao código-fonte e, quando disponível, à aplicação publicada. Outros projetos são descritos nos [artigos, em inglês](/en/articles/).
+Uma seleção de sistemas funcionais e projetos autorais que demonstram decisões de arquitetura, engenharia e produto na prática. O objetivo não é listar todas as tecnologias utilizadas, mas explicar os problemas, as escolhas técnicas, os limites e os resultados implementados.
 
-## IA e sistemas inteligentes
+## Estudos de caso
 
-### [Agent Flow](https://github.com/squassina/agent-flow)
+<a id="openshield"></a>
+### OpenShield — Network Security & Privacy Platform
 
-Ambiente para registrar agentes baseados em LLM, encadeá-los em fluxos e acompanhar execuções e consumo de tokens. O repositório oferece uma versão completa com Docker, FastAPI, Streamlit e SQLite, além de uma versão Lite estática para uso direto no navegador.
+**[Código-fonte no GitHub](https://github.com/squassina/OpenShield)** · Aplicação auto-hospedada para redes residenciais e pequenos escritórios.
 
-- [Abrir versão Lite](https://squassina.github.io/agent-flow/)
-- [Código-fonte no GitHub](https://github.com/squassina/agent-flow)
+O OpenShield reúne visibilidade de rede, privacidade DNS, correlação de incidentes e resposta controlada em uma única interface. Integra ferramentas existentes em vez de substituir firewall, resolvedor DNS, IDS ou SIEM. O desenho prioriza operação local, separação entre coleta e controle e ações reversíveis.
 
-### [auto-model](https://github.com/squassina/auto-model)
+**Decisões de arquitetura**
 
-Roteador de eventos do GitHub que seleciona modelos de IA conforme a tarefa e a relação entre capacidade e custo. Abrange revisão de código, documentação, triagem de issues, comentários rápidos e notas de release, com integração a GitHub Actions.
+- Interface web em React, Vite e Tailwind CSS.
+- BFF local em Node.js, Express e TypeScript, com persistência SQLite em modo WAL.
+- Serviço separado de ingestão em Python/FastAPI, com persistência SQLite e contrato de API versionado.
+- Integração nativa com OpenWrt por LuCI/ubus, além de integrações DNS e segurança como Pi-hole e AdGuard Home.
+- Inferência local-first com Ollama; integração cloud opcional com contexto minimizado e sanitizado.
+- Políticas determinísticas com níveis de autonomia, ações temporárias, TTL, reversão e parada de emergência.
 
-- [Código-fonte no GitHub](https://github.com/squassina/auto-model)
+**Validação e limites**
 
-### [PromptGen](https://github.com/squassina/PromptGen)
+O caminho de integração OpenWrt foi verificado com OpenWrt 25.12.6 em máquina virtual descartável. Integrações DNS foram exercitadas com Pi-hole FTL 6.9 e AdGuard Home em contêineres. Isso comprova os cenários de integração testados, não uma certificação de operação em roteadores físicos ou de enforcement em redes de produção.
 
-Ferramenta web que transforma respostas em linguagem natural em prompts estruturados para escrita, planejamento, pesquisa, análise e programação. Inclui exemplos guiados, indicador de qualidade e edição do prompt gerado.
+<a id="mapatempo"></a>
+### MapaTempo — Public Data & Geospatial Graph Intelligence
 
-- [Abrir aplicação](https://squassina.github.io/PromptGen/)
-- [Código-fonte no GitHub](https://github.com/squassina/PromptGen)
+**[Código-fonte no GitHub](https://github.com/squassina/MapaTempo)** · [Artigo técnico](/articles/mapatempo/)
+
+Projeto pessoal e não comercial: dashboard de integração de dados públicos para relacionar clima, desastres, danos declarados e exposição econômica nos municípios de São Paulo. Cada fato mantém referência à origem. O sistema identifica associações possíveis, sem inferir causalidade.
+
+**Decisões de arquitetura**
+
+- Conectores Python para IBGE, SIDRA, Atlas Digital de Desastres, Open-Meteo (reanálise ERA5) e INMET.
+- PostgreSQL e PostGIS para persistência, consultas geoespaciais, séries temporais e métricas.
+- PuppyGraph mapeia views SQL existentes em nós e arestas; não mantém uma cópia separada dos dados.
+- Backend FastAPI e frontend React, com execução e serviços organizados por Docker Compose.
+- Consultas em linguagem natural convertidas em openCypher, com validação de schema e salvaguardas analíticas.
+
+**Cobertura e interpretação dos dados**
+
+A malha territorial de referência contém os 645 municípios paulistas, mas isso não significa cobertura completa de todas as fontes para todos os municípios e períodos. No snapshot documentado em 3 de dezembro de 2026, a integração Open-Meteo continha 140 valores diários para São Sebastião em fevereiro de 2023; a carga estadual desde 2023 ainda não estava concluída. O INMET disponibiliza avisos vigentes, não um histórico completo anterior à coleta. Indicadores SIDRA variam conforme a última referência publicada para cada variável. Danos e perdas do Atlas são valores declarados e não auditados; categorias que podem representar o mesmo montante não devem ser somadas.
+
+**Fontes, atribuição e uso**
+
+- IBGE/SIDRA e INMET: dados de acesso público; os documentos consultados não identificam uma licença nominal geral anexada às tabelas e bases utilizadas. O projeto mantém atribuição à fonte e referência de origem.
+- Atlas Digital de Desastres: a página institucional permite reprodução total ou parcial dos dados desde que a fonte seja citada.
+- Open-Meteo: dados sob CC BY 4.0, com atribuição. O plano gratuito da API é para uso não comercial. O MapaTempo permanece um projeto pessoal e não comercial; qualquer incorporação em produto pago, serviço para clientes, operação comercial, site com publicidade ou promoção comercial exige nova avaliação e um plano/permite adequado.
+
+<a id="agent-flow"></a>
+### Agent Flow — LLM Agent & Workflow Orchestration
+
+**[Código-fonte no GitHub](https://github.com/squassina/agent-flow)** · [Demonstração Lite](https://squassina.github.io/agent-flow/)
+
+Plataforma para registrar agentes baseados em LLM, encadeá-los em workflows multi-etapas, executar fluxos e acompanhar o histórico e o consumo de modelos. A versão Full é a implementação principal; a versão Lite é uma demonstração estática no navegador.
+
+**Full — implementação principal**
+
+- Docker Compose com backend FastAPI, interface Streamlit e persistência SQLite.
+- Integração multi-provedor por LiteLLM.
+- Agentes configuráveis, fluxos encadeados, ferramentas e execução multi-etapas.
+- Memória persistente por agente e contexto compartilhado entre etapas do fluxo.
+- Histórico de execução, tokens, custos e latência.
+
+**Lite — demonstração no navegador**
+
+- Aplicação estática, sem backend, com chamadas diretas aos provedores.
+- Armazenamento no LocalStorage do navegador.
+- Relatórios de tokens, sem cálculo de custos em USD.
+- Não inclui ferramentas server-side, memória persistente por agente ou contexto compartilhado da versão Full.
+
+<a id="techjobscout-lite"></a>
+### TechJobScout Lite — AI-Assisted Job Discovery & CV Matching
+
+**[Código-fonte no GitHub](https://github.com/squassina/TechJobScout-lite)** · [Abrir aplicação](https://squassina.github.io/TechJobScout-lite/)
+
+Aplicação estática para descoberta de vagas, comparação explicável entre currículo e descrição de vaga e preparação para entrevistas. O projeto não opera backend, banco de dados, sistema de contas ou telemetria.
+
+**Decisões de arquitetura**
+
+- HTML, CSS e JavaScript executados no navegador; dados de sessão permanecem em memória.
+- Integração com APIs públicas de Greenhouse, Ashby, Lever, Workable, SmartRecruiters, Recruitee e Gupy.
+- Fit Score baseado em critérios explícitos, com componentes, evidências e cobertura da avaliação exibidos separadamente. Não é previsão de contratação.
+- Integração direta com provedores de IA. Currículo e conteúdo da vaga só são enviados após consentimento explícito para cada operação; o envio ocorre diretamente do navegador ao provedor escolhido.
+- API keys permanecem em memória por padrão; a persistência em LocalStorage exige opt-in e não é criptografada.
+- Preparação de histórias STAR e exportação de material para ferramentas de desenvolvimento assistido por IA.
+
+## Outros projetos selecionados
 
 ### [CV-JD-Match](https://github.com/squassina/CV-JD-Match)
 
-Ferramenta client-side que compara currículo e descrição de vaga com apoio de LLMs, apresenta uma análise estruturada de compatibilidade e pode gerar currículo e carta de apresentação adaptados. A comunicação com o provedor de IA ocorre diretamente do navegador.
+Ferramenta client-side para comparar currículo e descrição de vaga com apoio de LLM, apresentar pontos de aderência e lacunas e gerar documentos adaptados. A comunicação com o provedor de IA ocorre diretamente do navegador; também pode utilizar um endpoint local compatível.
 
-- [Abrir aplicação](https://squassina.github.io/CV-JD-Match/)
-- [Código-fonte no GitHub](https://github.com/squassina/CV-JD-Match)
+- [Aplicação](https://squassina.github.io/CV-JD-Match/)
 
-## Produtos e ferramentas web
+### [PromptGen](https://github.com/squassina/PromptGen)
 
-### [TechJobScout-lite](https://github.com/squassina/TechJobScout-lite)
+Construtor web de prompts que transforma objetivos descritos em linguagem natural em instruções estruturadas e editáveis. Executa no navegador e mantém o trabalho localmente.
 
-Ferramenta client-side para profissionais de tecnologia explorarem oportunidades, avaliarem aderência a vagas e prepararem histórias STAR para entrevistas, sem backend ou banco de dados.
-
-- [Abrir aplicação](https://squassina.github.io/TechJobScout-lite/)
-- [Código-fonte no GitHub](https://github.com/squassina/TechJobScout-lite)
+- [Aplicação](https://squassina.github.io/PromptGen/)
 
 ### [XadrezMestre](https://github.com/squassina/XadrezMestre)
 
-Aplicação open source de treinamento de xadrez construída com React e TypeScript, utilizando a engine Stockfish para jogar contra o computador.
+Aplicação React/TypeScript de xadrez e treinamento, com integração a engine, análise de movimentos, exercícios táticos e interface em português e inglês.
 
-- [Abrir aplicação](https://squassina.github.io/XadrezMestre/)
-- [Código-fonte no GitHub](https://github.com/squassina/XadrezMestre)
+- [Aplicação](https://squassina.github.io/XadrezMestre/)
 
-### [Simulador Fator R](https://github.com/squassina/simulador-fator-r)
+### [Mapa de Carreira](https://github.com/squassina/mapa-de-carreira)
 
-Simulador web para comparar cenários dos Anexos III e V do Simples Nacional, considerando Fator R, pró-labore, DAS, INSS e IRRF. Os cálculos são executados no navegador.
+Ferramenta exploratória de apoio à reflexão de carreira que combina referências RIASEC, âncoras de carreira de Schein e DISC. É um recurso de reflexão e tomada de decisão, não um instrumento psicométrico ou clínico validado.
 
-- [Abrir aplicação](https://squassina.github.io/simulador-fator-r/)
-- [Código-fonte no GitHub](https://github.com/squassina/simulador-fator-r)
+### [auto-model](https://github.com/squassina/auto-model)
 
-<blockquote>
-**Nota:** o Simulador Fator R é uma ferramenta educacional e de planejamento. Os resultados são estimativas, os parâmetros fiscais precisam ser conferidos conforme a legislação vigente e as decisões devem ser validadas com profissional tributário.
-</blockquote>
+Ferramenta leve de roteamento de eventos GitHub para selecionar modelos conforme a tarefa e as capacidades necessárias. O foco é separar decisão de roteamento da execução do provedor.
 
-## Engenharia, entrega e colaboração
-
-### [TPM Toolbox](https://github.com/squassina/tpm-toolbox)
-
-Proposta de processo de entrega de projetos que combina práticas de Shape Up, Microsoft Code With Engineering Playbook e Agile. Explora etapas de planejamento, shaping, priorização, spikes técnicos, ciclos de construção e revisão. O próprio repositório identifica o material como uma proposta em evolução, não como metodologia finalizada.
-
-- [Código-fonte no GitHub](https://github.com/squassina/tpm-toolbox)
-
-### [Documentation CI Pipeline](https://github.com/squassina/doc-pipeline)
-
-Pipeline de qualidade para documentação técnica, combinando padronização Markdown, verificação de links e análise de clareza do texto. É um exemplo de automação de práticas de engenharia e revisão documental.
-
-- [Código-fonte no GitHub](https://github.com/squassina/doc-pipeline)
-
-### [AI-in-a-Box](https://github.com/squassina/AI-in-a-Box)
-
-Coleção colaborativa de aceleradores e orientações para soluções de IA e machine learning, incluindo Responsible AI, segurança de aplicações GenAI, MLOps e padrões de implantação no Azure. Este é um repositório colaborativo derivado de uma iniciativa da comunidade Microsoft Customer Engineers and Architects; não representa autoria individual exclusiva.
-
-- [Repositório e materiais](https://github.com/squassina/AI-in-a-Box)
