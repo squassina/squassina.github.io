@@ -21,14 +21,14 @@ JEKYLL_ENV=production bundle exec jekyll build
 
 The generated website is written to `_site/`.
 
-## Languages
+## Languages and information architecture
 
-- Portuguese (Brazil): `/`, `/career/`, `/projects/`, `/contact/`
+- Portuguese (Brazil): `/`, `/career/`, `/projects/`, `/open-source/`, `/articles/`, `/contact/`
 - English: the same paths under `/en/`
 
-Articles are available in Portuguese at `/articles/` and in English at `/en/articles/`. Sources and images live in `articles/` and `assets/img/articles/`. Every article page sets `en_only: false` so the language switch follows the standard paired URL.
+The site navigation is ordered as Home, Experience, Selected Work, Open Source, Thinking & Methods, and Contact. The Thinking & Methods section uses the existing `/articles/` routes. Sources and article images live in `articles/` and `assets/img/articles/`.
 
-Every page sets `lang` in its front matter; `_includes/lang-urls.liquid` derives the paired URL for the language switch and `hreflang` tags.
+Every page sets `lang` in its front matter; `_includes/lang-urls.liquid` derives the paired URL for the language switch and `hreflang` tags. The new Open Source page has matching PT-BR and EN routes.
 
 `_includes/metadata.liquid` and `_includes/footer.liquid` override the `al_folio_core` 1.0.15 versions; re-check them when upgrading the theme gem.
 
