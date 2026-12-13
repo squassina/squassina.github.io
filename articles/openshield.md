@@ -106,19 +106,19 @@ Validation includes automated tests and integration checks with OpenWrt 25.12.6 
 
 | Layer | Technology |
 |---|---|
-| Server | Node.js 22, Express, TypeScript |
-| Data | SQLite, through the module built into Node.js |
-| Screens | React 19, Vite, Tailwind CSS, Recharts |
-| Optional collector | Python, FastAPI, SQLite |
-| AI | Ollama on the local network, Gemini by opt-in |
+| Interface and BFF | React 19, Vite, Node.js 22, Express, TypeScript |
+| Ingestion service | Python, FastAPI, versioned API contract |
+| Persistence | SQLite WAL in the BFF and SQLite in the ingestion service |
+| Integrations | OpenWrt LuCI/ubus, Pi-hole, AdGuard Home, and additional adapters |
+| AI | Ollama on the local network, optional Gemini |
 
-## What is still open
+## Validation and operational boundaries
 
-- **L3 under a lower ceiling.** Because the lower level wins, a policy that normally waits for approval runs without it when the ceiling is L1 or L2. A policy that needs approval should need it at every level above L0.
-- **Blocks are wider than their names.** The policy for smart devices is described as blocking one destination. The rule drops everything the device sends through the router.
-- **Expiry depends on OpenShield.** The timer runs in OpenShield, not in the router. If OpenShield is off when the time ends, the block stays until it returns. If the router does not answer at that moment, the removal is not tried again.
-- **Secure defaults.** Login is optional until an administrator is created, and the token for pushed events is optional too. Saved service passwords never return to the browser, but they are not encrypted in the database file.
-- **Field use.** There is no measured result yet from a real network: no count of false alarms, and no time saved.
+The OpenWrt integration was checked against OpenWrt 25.12.6 in a virtual machine, both with and without UCI persistence. DNS integrations were exercised with Pi-hole FTL 6.9 and AdGuard Home v1.0.1 containers. In AdGuard Home, a change took up to two seconds to propagate to DNS responses.
+
+These results demonstrate the documented test scenarios; they are not equivalent to validation on physical routers or real traffic enforcement in a production network. A real OPNsense deployment is also outside the stated validation scope.
+
+The product targets residential networks and small offices. The Node service is bound to the host by default and must not be exposed directly to the Internet. In the residential profile, administrative authentication is optional; there are no user accounts, tenant isolation, or enterprise RBAC. Corporate deployment requires appropriate access controls, ACLs, and operational validation.
 
 ## What we learned
 
