@@ -22,7 +22,7 @@ Este artigo explica como foi construído, como um alerta vira incidente e o que 
 3. Um modelo de IA pode explicar um incidente. Ele não pode agir.
 4. Uma pessoa inicia uma ação, e um limitador de políticas decide até onde ela pode ir.
 
-O servidor usa Node.js com Express, os dados ficam no SQLite e as telas usam React. Docker Compose inicia o sistema junto de um pequeno coletor opcional em Python.
+A interface React roda sobre um BFF local em Node.js/Express/TypeScript, com persistência SQLite. Um serviço separado de ingestão em Python/FastAPI também mantém persistência SQLite e se comunica por um contrato de API versionado. Docker Compose orquestra os dois serviços.
 
 ## Dezesseis modelos, três tipos de conexão
 
@@ -101,7 +101,7 @@ O projeto começou em um scaffold do Google AI Studio e cresceu em passos pequen
 
 Essa ordem deixou um documento útil. O [roteiro](https://github.com/squassina/OpenShield/blob/master/PLAN.md) lista fraquezas encontradas após a primeira integração real: ausência de testes, funções apenas simuladas, regras perdidas ao reiniciar o roteador e apenas o primeiro gateway recebendo bloqueio. O próximo commit resolveu os quatro itens, embora o arquivo ainda os liste como pendentes.
 
-Há 25 testes TypeScript e 2 testes Python. Eles cobrem validação de endereço, prazo, reversão, funções, login e recuperação após reinicialização do roteador. O roteador e o firewall nesses testes são respostas simuladas, não dispositivos reais.
+A validação inclui testes automatizados e verificações de integração com OpenWrt 25.12.6 em máquina virtual descartável, Pi-hole FTL 6.9 e AdGuard Home em contêineres. Esses testes cobrem os ambientes indicados; não equivalem a uma certificação de roteadores físicos ou de tráfego em redes de produção.
 
 | Camada | Tecnologia |
 |---|---|
