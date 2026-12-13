@@ -139,7 +139,7 @@ With 4.7 million synthetic weather observations and one request at a time, 95% o
 
 - **Weather coverage.** Only one municipality and one month are loaded. Weather stations should be the next source, since reanalysis underestimates extreme rain.
 - **Production.** Login and backup restore were tested with a test identity provider, but not yet with the real domain and provider.
-- **Licences.** Open-Meteo data is CC BY 4.0, and its free plan allows only non-commercial use. The licences for IBGE, Atlas and INMET data are not confirmed.
+- **Licences.** Open-Meteo data is CC BY 4.0, and its free plan allows only non-commercial use. IBGE/SIDRA and INMET are publicly accessible sources, but the reviewed documents do not identify a named license attached to the datasets used. The Atlas Digital institutional page explicitly permits reproduction provided the source is cited. Open-Meteo data is CC BY 4.0 and its free API is restricted to non-commercial use. MapaTempo is a personal, non-commercial project; its README documents source-specific terms and official links.
 - **Users.** No analyst has yet been timed doing real work with it.
 
 ## What we learned
@@ -148,6 +148,6 @@ The graph was the easy part. Most of the effort went into deciding what each num
 
 ---
 
-The MapaTempo repository is not public at the time of writing.
+The MapaTempo source code is publicly available at https://github.com/squassina/MapaTempo.
 
-**Data:** Fonte: IBGE. Atlas Digital de Desastres no Brasil (Sedec/MIDR). Weather data by [Open-Meteo.com](https://open-meteo.com/), CC BY 4.0. INMET. Figures reflect the data loaded on 3 December 2026.
+**Data and attribution:** IBGE/SIDRA; Digital Atlas of Disasters in Brazil — SEDEC/MIDR and CEPED/UFSC; INMET/MAPA; weather data by [Open-Meteo.com](https://open-meteo.com/), based on Copernicus ERA5 and licensed under CC BY 4.0. This is a personal, non-commercial project. Figures reflect the data loaded on 3 December 2026.
