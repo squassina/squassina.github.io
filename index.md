@@ -12,7 +12,7 @@ description: "Ricardo Squassina Lee — Senior Technology Strategist, com experi
     <p class="exec-name">Ricardo Squassina Lee</p>
     <p class="exec-eyebrow">LIDERANÇA EXECUTIVA · ESTRATÉGIA DE TECNOLOGIA · IA E CLOUD</p>
     <h1 id="home-title">Estratégia de tecnologia com profundidade arquitetural e execução de engenharia.</h1>
-    <p class="exec-lead">Technology Strategy | Enterprise AI &amp; Cloud Architecture | Engineering Transformation</p>
+    <p class="exec-lead">Estratégia de Tecnologia | IA e Arquitetura Cloud | Transformação de Engenharia</p>
     <div class="exec-hero-summary">
       <p>Senior Technology Strategist com mais de 25 anos conectando prioridades de negócio, arquitetura corporativa e execução técnica. Experiência em estratégia, engenharia e aconselhamento executivo na Microsoft e IBM; atualmente Co-founder &amp; Chief Strategy and Operations Officer na <a href="https://sincro-ai.com/">Sincro AI</a>.</p>
       <p>Atuação que combina visão de negócio, profundidade técnica e liderança matricial — mantendo a prática de engenharia por meio de produtos próprios, arquitetura aplicada e contribuições open source.</p>
@@ -121,7 +121,7 @@ description: "Ricardo Squassina Lee — Senior Technology Strategist, com experi
   </div>
   <div class="exec-company">
     <strong>MICROSOFT</strong>
-    <span>Account Technology Strategy · Software Engineering · Business Programs &amp; Operations, LATAM.</span>
+    <span>Account Technology Strategist · Senior Software Engineer · Senior Business Programs &amp; Operations Manager, LATAM.</span>
     <time datetime="2017-09">Set 2017–Jul 2026</time>
   </div>
   <div class="exec-company">
@@ -144,7 +144,7 @@ description: "Ricardo Squassina Lee — Senior Technology Strategist, com experi
     </div>
     <a href="/open-source/">Ver contribuições →</a>
   </div>
-  <p>17 pull requests merged em repositórios públicos de terceiros, cobrindo tooling cloud, engenharia de software, workflows de machine learning e infraestrutura. A seleção e o status de cada contribuição são verificáveis no GitHub.</p>
+  <p>17 pull requests integrados em repositórios públicos mantidos por terceiros, cobrindo tooling cloud, engenharia de software, workflows de machine learning e infraestrutura. A seleção e o status de cada contribuição são verificáveis no GitHub.</p>
   <p><a href="/articles/">Ideias &amp; Métodos</a> — artigos sobre arquitetura, integração de dados, segurança de rede e métodos de entrega.</p>
 </section>
 

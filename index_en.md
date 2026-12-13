@@ -121,7 +121,7 @@ description: "Ricardo Squassina Lee — Senior Technology Strategist with experi
   </div>
   <div class="exec-company">
     <strong>MICROSOFT</strong>
-    <span>Account Technology Strategy · Software Engineering · Business Programs &amp; Operations, LATAM.</span>
+    <span>Account Technology Strategist · Senior Software Engineer · Senior Business Programs &amp; Operations Manager, LATAM.</span>
     <time datetime="2017-09">Sep 2017–Jul 2026</time>
   </div>
   <div class="exec-company">
