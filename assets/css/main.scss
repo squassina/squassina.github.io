@@ -502,6 +502,104 @@ html[data-theme="dark"] {
   .exec-footer-cta { gap: 1.25rem; }
 }
 
+/* Experience timeline: make the IBM concurrent mandates explicit without implying a date regression. */
+.career-overlap-group {
+  position: relative;
+  margin: 1.25rem 0 1.75rem;
+  padding: 1rem 1.15rem 1.1rem 1.35rem;
+  border-left: 3px solid var(--global-theme-color);
+  border-radius: 0 0.55rem 0.55rem 0;
+  background: var(--global-tip-block-bg);
+}
+.career-overlap-label {
+  margin: 0 0 0.9rem;
+  color: var(--global-theme-color);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+.career-overlap-role {
+  position: relative;
+  margin: 0 0 0 0.2rem;
+  padding: 0.1rem 0 1rem 1.15rem;
+  border-left: 1px solid var(--global-divider-color);
+}
+.career-overlap-role::before {
+  position: absolute;
+  top: 0.25rem;
+  left: -0.34rem;
+  width: 0.55rem;
+  height: 0.55rem;
+  border: 2px solid var(--global-card-bg-color);
+  border-radius: 50%;
+  background: var(--global-theme-color);
+  content: "";
+}
+.career-overlap-role + .career-overlap-role {
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--global-divider-color);
+}
+.career-overlap-role h4 {
+  margin: 0 0 0.35rem;
+  font-size: 1.03rem;
+  line-height: 1.35;
+}
+.career-overlap-role p {
+  margin: 0 0 0.7rem;
+  color: var(--global-text-color-light);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+.career-overlap-role ul {
+  margin: 0.55rem 0 0;
+  padding-left: 1.15rem;
+}
+.career-overlap-role li {
+  margin: 0 0 0.35rem;
+  line-height: 1.55;
+}
+
+/* Real project captures: consistent frame, restrained border, readable caption. */
+.project-screenshot {
+  max-width: 100%;
+  margin: 1.35rem 0 1.8rem;
+  padding: clamp(0.45rem, 1.3vw, 0.85rem);
+  overflow: hidden;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.75rem;
+  background: var(--global-card-bg-color);
+}
+.project-screenshot img {
+  display: block;
+  width: 100%;
+  max-height: 560px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 0.4rem;
+  object-fit: contain;
+  object-position: center;
+}
+.project-screenshot figcaption {
+  padding: 0.75rem 0.2rem 0.1rem;
+  color: var(--global-text-color-light);
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+@media (max-width: 640px) {
+  .career-overlap-group {
+    margin-left: 0;
+    padding: 0.9rem 0.85rem 1rem 1rem;
+  }
+  .project-screenshot {
+    margin: 1rem 0 1.35rem;
+    padding: 0.4rem;
+  }
+  .project-screenshot figcaption {
+    padding: 0.6rem 0.2rem 0.1rem;
+    font-size: 0.78rem;
+  }
+}
+
 /* Articles */
 article img { max-width: 100%; height: auto; }
 article strong { font-weight: 700; }

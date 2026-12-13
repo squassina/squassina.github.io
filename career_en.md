@@ -101,24 +101,31 @@ Responsible for solution architecture, technical and commercial proposals, finan
 
 Progression from enterprise data architecture specialist to national security, risk, and compliance program leadership, holding concurrent technical and management mandates between 2008 and 2011.
 
-#### Security, Compliance & IT Program Manager
-*Apr 2008 – Oct 2012 | concurrent with Data Architect scope through Mar 2011*
-
-- Led security governance, compliance, risk assessment, and disaster recovery initiatives.
-- Directed physical security and project audits against IBM and client security manuals across North American and international environments, with no major findings across the audited scope.
-- Coordinated stakeholders and teams across security, infrastructure, operations, and business functions.
-- Developed IT governance and risk management practices for enterprise environments.
-
-#### IT Specialist & Data Architect
-*Sep 2004 – Mar 2011 | São Paulo, Brazil*
-
-Technical specialist in enterprise data architecture, mainframe database administration, and integration between legacy and modern application environments.
-
-- Served as the sole DB2 Mainframe DBA within a team of approximately 20 developers.
-- Managed DB2 environments supporting enterprise applications.
-- Integrated COBOL and Java application layers with DB2 environments.
-- Designed and optimized data models and complex SQL queries.
-- Supported application performance, reliability, and enterprise data architecture.
+<div class="career-overlap-group" role="group" aria-label="Concurrent technical and governance mandates from 2008 to 2011">
+  <p class="career-overlap-label">CONCURRENT MANDATES · 2008–2011</p>
+  <section class="career-overlap-role">
+    <h4>Security, Compliance &amp; IT Program Manager</h4>
+    <p><em>Apr 2008 – Oct 2012 | concurrent with Data Architect scope through Mar 2011</em></p>
+    <ul>
+      <li>Led security governance, compliance, risk assessment, and disaster recovery initiatives.</li>
+      <li>Directed physical security and project audits against IBM and client security manuals across North American and international environments, with no major findings across the audited scope.</li>
+      <li>Coordinated stakeholders and teams across security, infrastructure, operations, and business functions.</li>
+      <li>Developed IT governance and risk management practices for enterprise environments.</li>
+    </ul>
+  </section>
+  <section class="career-overlap-role">
+    <h4>IT Specialist &amp; Data Architect</h4>
+    <p><em>Sep 2004 – Mar 2011 | São Paulo, Brazil</em></p>
+    <p>Technical specialist in enterprise data architecture, mainframe database administration, and integration between legacy and modern application environments.</p>
+    <ul>
+      <li>Served as the sole DB2 Mainframe DBA within a team of approximately 20 developers.</li>
+      <li>Managed DB2 environments supporting enterprise applications.</li>
+      <li>Integrated COBOL and Java application layers with DB2 environments.</li>
+      <li>Designed and optimized data models and complex SQL queries.</li>
+      <li>Supported application performance, reliability, and enterprise data architecture.</li>
+    </ul>
+  </section>
+</div>
 
 ## Early Career — Systems Administrator & Developer
 *Aug 1998 – Aug 2004 | São Paulo, Brazil*

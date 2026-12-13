@@ -101,24 +101,31 @@ Responsável por arquitetura de soluções, propostas técnicas e comerciais, mo
 
 Evolução de especialista em arquitetura de dados para liderança nacional de segurança, risco e conformidade, com acúmulo de escopo técnico e de gestão entre 2008 e 2011.
 
-#### Security, Compliance & IT Program Manager
-*Abr/2008 – Out/2012 | escopo acumulado com arquitetura de dados até Mar/2011*
-
-- Liderei iniciativas de governança de segurança, conformidade, avaliação de riscos e recuperação de desastres.
-- Conduzi auditorias físicas e de projetos com base nos manuais de segurança da IBM e de clientes, em ambientes norte-americanos e internacionais, sem constatações críticas no escopo auditado.
-- Coordenei stakeholders e equipes de segurança, infraestrutura, operações e negócio.
-- Desenvolvi práticas de governança de TI e gestão de riscos para ambientes corporativos.
-
-#### IT Specialist & Data Architect
-*Set/2004 – Mar/2011 | São Paulo, Brasil*
-
-Especialista técnico em arquitetura de dados, administração de bancos de dados mainframe e integração entre aplicações legadas e modernas.
-
-- Atuei como único DBA DB2 Mainframe em uma equipe de aproximadamente 20 desenvolvedores.
-- Administrei ambientes DB2 que suportavam aplicações corporativas.
-- Integrei camadas de aplicação COBOL e Java com ambientes DB2.
-- Projetei e otimizei modelos de dados e consultas SQL complexas.
-- Apoiei desempenho, confiabilidade e arquitetura de dados de aplicações enterprise.
+<div class="career-overlap-group" role="group" aria-label="Mandatos simultâneos entre 2008 e 2011">
+  <p class="career-overlap-label">MANDATOS SIMULTÂNEOS · 2008–2011</p>
+  <section class="career-overlap-role">
+    <h4>Security, Compliance &amp; IT Program Manager</h4>
+    <p><em>Abr/2008 – Out/2012 | escopo acumulado com arquitetura de dados até Mar/2011</em></p>
+    <ul>
+      <li>Liderei iniciativas de governança de segurança, conformidade, avaliação de riscos e recuperação de desastres.</li>
+      <li>Conduzi auditorias físicas e de projetos com base nos manuais de segurança da IBM e de clientes, em ambientes norte-americanos e internacionais, sem constatações críticas no escopo auditado.</li>
+      <li>Coordenei stakeholders e equipes de segurança, infraestrutura, operações e negócio.</li>
+      <li>Desenvolvi práticas de governança de TI e gestão de riscos para ambientes corporativos.</li>
+    </ul>
+  </section>
+  <section class="career-overlap-role">
+    <h4>IT Specialist &amp; Data Architect</h4>
+    <p><em>Set/2004 – Mar/2011 | São Paulo, Brasil</em></p>
+    <p>Especialista técnico em arquitetura de dados, administração de bancos de dados mainframe e integração entre aplicações legadas e modernas.</p>
+    <ul>
+      <li>Atuei como único DBA DB2 Mainframe em uma equipe de aproximadamente 20 desenvolvedores.</li>
+      <li>Administrei ambientes DB2 que suportavam aplicações corporativas.</li>
+      <li>Integrei camadas de aplicação COBOL e Java com ambientes DB2.</li>
+      <li>Projetei e otimizei modelos de dados e consultas SQL complexas.</li>
+      <li>Apoiei desempenho, confiabilidade e arquitetura de dados de aplicações enterprise.</li>
+    </ul>
+  </section>
+</div>
 
 ## Início de carreira — Systems Administrator & Developer
 *Ago/1998 – Ago/2004 | São Paulo, Brasil*

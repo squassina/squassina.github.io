@@ -8,32 +8,25 @@ nav_order: 3
 description: "Contribuições upstream de Ricardo Squassina Lee em Azure, engenharia de software, machine learning, Linux e ferramentas de desenvolvimento."
 ---
 
-Contribuições upstream em projetos públicos de engenharia, cloud, machine learning, infraestrutura Linux e ferramentas de desenvolvimento. A seleção abaixo reúne **17 pull requests merged** em repositórios mantidos por outras organizações e comunidades.
+Contribuições upstream em projetos públicos de engenharia, cloud, machine learning, infraestrutura Linux e ferramentas de desenvolvimento.
 
-## Cloud e ferramentas de desenvolvimento
+## Snapshot auditado
 
-- **[Azure SDK for Python — PR #19342](https://github.com/Azure/azure-sdk-for-python/pull/19342):** verificação adicional no tratamento de itens de recibos.
-- **[Azure DevOps CLI Extension — PR #731](https://github.com/Azure/azure-devops-cli-extension/pull/731):** correção para abertura de arquivos no editor quando não existe editor padrão associado ao tipo de arquivo.
+**28 pull requests** em repositórios públicos mantidos por terceiros, com **17 merged** e **11 encerrados sem merge**, conforme consulta pública do GitHub em **13 de dezembro de 2026**. A contagem considera pull requests atribuídos ao autor e exclui repositórios próprios. É um retrato da consulta na data indicada, não uma afirmação de que todas as submissões foram aceitas.
 
-## Engenharia e práticas de desenvolvimento
+A tabela apresenta **8 exemplos merged selecionados** pela variedade de projetos e pela substância técnica. Todos os oito links foram conferidos individualmente na API do GitHub; cada PR está fechado e possui data de merge.
 
-- **[Microsoft Code with Engineering Playbook — PR #662](https://github.com/microsoft/code-with-engineering-playbook/pull/662):** documentação de testes automatizados para Power Platform/Dataverse com Locust.
-- **[PR #680](https://github.com/microsoft/code-with-engineering-playbook/pull/680):** configuração de verificação de links Markdown.
-- **[PR #693](https://github.com/microsoft/code-with-engineering-playbook/pull/693):** orientação para criar scripts Python a partir de notebooks Jupyter em pipelines.
-- **[PR #718](https://github.com/microsoft/code-with-engineering-playbook/pull/718):** integração de Markdown lint ao CI.
-- **[PR #721](https://github.com/microsoft/code-with-engineering-playbook/pull/721):** correção de links relacionados a Argo CD.
-- **[PR #725](https://github.com/microsoft/code-with-engineering-playbook/pull/725):** correção da URL de download do ShellCheck.
-- **[InclusiveLint — PR #25](https://github.com/inclusivelint/inclusivelint/pull/25):** correção da instalação do utilitário.
-- **[PR #29](https://github.com/inclusivelint/inclusivelint/pull/29):** correção do caminho do arquivo de exclusões.
-- **[PR #31](https://github.com/inclusivelint/inclusivelint/pull/31):** correção no processamento da lista de palavras ignoradas.
-- **[PR #33](https://github.com/inclusivelint/inclusivelint/pull/33):** implementação de processamento paralelo simples.
+## Contribuições selecionadas
 
-## Machine learning e infraestrutura Linux
+| Área | Contribuição | Pull request | Status |
+| --- | --- | --- | --- |
+| SDK cloud | Verificação adicional no tratamento de itens de recibos | [Azure SDK for Python #19342](https://github.com/Azure/azure-sdk-for-python/pull/19342) | Merged |
+| Testes e automação | Documentação de testes automatizados para Power Platform/Dataverse com Locust | [Microsoft Code with Engineering Playbook #662](https://github.com/microsoft/code-with-engineering-playbook/pull/662) | Merged |
+| Dados e pipelines | Orientação para transformar notebooks Jupyter em scripts Python usados em pipelines | [Microsoft Code with Engineering Playbook #693](https://github.com/microsoft/code-with-engineering-playbook/pull/693) | Merged |
+| Machine learning | Seleção de divisões contíguas para dados de treinamento e validação | [Microsoft Seismic Deep Learning #200](https://github.com/microsoft/seismic-deeplearning/pull/200) | Merged |
+| Infraestrutura Linux | Atualização da preparação do host para utilizar ntpsec-ntpdate | [Armbian Build #8177](https://github.com/armbian/build/pull/8177) | Merged |
+| Infraestrutura Linux | Padronização de nomenclatura para atualização de kernel e firmware | [Armbian ConfigNG #574](https://github.com/armbian/configng/pull/574) | Merged |
+| Ferramentas de desenvolvimento | Implementação de processamento paralelo simples | [InclusiveLint #33](https://github.com/inclusivelint/inclusivelint/pull/33) | Merged |
+| Ferramentas de desenvolvimento | Abertura de arquivos no editor padrão quando não há associação por tipo de arquivo | [Azure DevOps CLI Extension #731](https://github.com/Azure/azure-devops-cli-extension/pull/731) | Merged |
 
-- **[Microsoft Seismic Deep Learning — PR #200](https://github.com/microsoft/seismic-deeplearning/pull/200):** seleção de divisões contíguas para dados de treinamento e validação.
-- **[Armbian Build — PR #8177](https://github.com/armbian/build/pull/8177):** atualização da preparação do host para utilizar ntpsec-ntpdate.
-- **[Armbian ConfigNG — PR #574](https://github.com/armbian/configng/pull/574):** padronização de nomenclatura na atualização de kernel e firmware.
-- **[Mango window manager — PR #664](https://github.com/mangowm/mango/pull/664):** compatibilidade com versões do Meson.
-- **[PR #666](https://github.com/mangowm/mango/pull/666):** correção de avisos de build.
-
-As contribuições são pontuais e focadas em correções, documentação, automação e manutenção. Os repositórios e seus mantenedores preservam a autoria e a governança dos projetos originais.
+As contribuições são pontuais e focadas em correções, documentação, automação, testes e manutenção. Os projetos originais e seus mantenedores preservam a autoria e a governança dos repositórios.
