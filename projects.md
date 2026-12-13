@@ -74,6 +74,11 @@ A malha territorial de referência contém os 645 municípios paulistas, mas iss
 
 Plataforma para registrar agentes baseados em LLM, encadeá-los em workflows multi-etapas, executar fluxos e acompanhar o histórico e o consumo de modelos. A versão Full é a implementação principal; a versão Lite é uma demonstração estática no navegador.
 
+<figure class="project-screenshot">
+  <img src="/assets/img/projects/agent-flow/agent-configuration.webp" alt="Tela real de configuração de agente do Agent Flow Full, com lista de modelos Gemini e respostas de autenticação dos provedores." loading="lazy">
+  <figcaption>Captura real do Agent Flow Full. A lista de modelos do Gemini retornou 51 opções na sessão; OpenAI e Anthropic responderam 401 (autenticação recusada) no ambiente da captura. Isso demonstra consultas aos endpoints reais e exposição dos erros de autenticação, não uma execução bem-sucedida de agentes.</figcaption>
+</figure>
+
 **Full — implementação principal**
 
 - Docker Compose com backend FastAPI, interface Streamlit e persistência SQLite.
@@ -95,6 +100,11 @@ Plataforma para registrar agentes baseados em LLM, encadeá-los em workflows mul
 **[Código-fonte no GitHub](https://github.com/squassina/TechJobScout-lite)** · [Abrir aplicação](https://squassina.github.io/TechJobScout-lite/)
 
 Aplicação estática para descoberta de vagas, comparação explicável entre currículo e descrição de vaga e preparação para entrevistas. O projeto não opera backend, banco de dados, sistema de contas ou telemetria.
+
+<figure class="project-screenshot">
+  <img src="/assets/img/projects/techjobscout-lite/candidate-profile.webp" alt="Tela real da etapa Candidate do TechJobScout Lite, com importação de currículo e perfil profissional estruturado." loading="lazy">
+  <figcaption>Captura da etapa Candidate da aplicação publicada. Recorte 4:3 da captura fornecida, sem redesenho ou alteração dos elementos da interface.</figcaption>
+</figure>
 
 **Decisões de arquitetura**
 

@@ -74,6 +74,11 @@ The reference territory contains 645 municipalities, but this does not mean ever
 
 A platform to register LLM-based agents, chain them into multi-step workflows, execute flows, and track history and model usage. The Full edition is the primary implementation; the Lite edition is a static browser demonstration.
 
+<figure class="project-screenshot">
+  <img src="/assets/img/projects/agent-flow/agent-configuration.webp" alt="Real Agent Flow Full agent configuration screen with Gemini's model list and provider authentication responses." loading="lazy">
+  <figcaption>Real Agent Flow Full screen. Gemini's model catalog returned 51 options in this session; OpenAI and Anthropic returned 401 (authentication rejected) in the captured environment. This demonstrates real provider endpoint requests and surfaced authentication failures, not a successful agent run.</figcaption>
+</figure>
+
 **Full — primary implementation**
 
 - Docker Compose with FastAPI backend, Streamlit interface, and SQLite persistence.
@@ -95,6 +100,11 @@ A platform to register LLM-based agents, chain them into multi-step workflows, e
 **[Source code on GitHub](https://github.com/squassina/TechJobScout-lite)** · [Open application](https://squassina.github.io/TechJobScout-lite/)
 
 A static application for job discovery, explainable matching between a resume and a job description, and interview preparation. The project has no application server, database, account system, or telemetry service.
+
+<figure class="project-screenshot">
+  <img src="/assets/img/projects/techjobscout-lite/candidate-profile.webp" alt="Real TechJobScout Lite Candidate step with CV import and a structured professional profile." loading="lazy">
+  <figcaption>Candidate-step capture from the deployed application. A 4:3 crop of the supplied screenshot, with no UI redesign or alteration of interface elements.</figcaption>
+</figure>
 
 **Architecture decisions**
 
