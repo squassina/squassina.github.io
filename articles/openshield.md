@@ -23,7 +23,7 @@ This article explains how it was built, how an alert becomes an incident, and wh
 3. An AI model can explain an incident. It cannot act on it.
 4. A person starts an action, and a policy gate decides how far it may go.
 
-The server is Node.js with Express, the data lives in SQLite, and the screens are React. Docker Compose starts it together with a small optional Python collector.
+The React interface runs on a local Node.js/Express/TypeScript BFF with SQLite persistence. A separate Python/FastAPI ingestion service also maintains SQLite persistence and communicates through a versioned API contract. Docker Compose orchestrates both services.
 
 ## Sixteen templates, three kinds of connection
 
@@ -102,7 +102,7 @@ The project started from a Google AI Studio scaffold and grew in small steps: 38
 
 That order left a useful document. The [roadmap](https://github.com/squassina/OpenShield/blob/master/PLAN.md) lists the weaknesses found after the first real firewall integration: no tests, roles that were only simulated, rules lost when the router restarts, and only the first gateway receiving a block. The next commit addressed all four, although the file still lists them as pending.
 
-There are 25 TypeScript tests and 2 Python tests. They cover address validation, time limits, rollback, roles, login and the repair after a router restart. The router and firewall in those tests are simulated replies, not real devices.
+Validation includes automated tests and integration checks with OpenWrt 25.12.6 in a disposable virtual machine, Pi-hole FTL 6.9, and AdGuard Home containers. These tests cover the stated environments; they are not a certification of physical routers or traffic enforcement in production networks.
 
 | Layer | Technology |
 |---|---|
