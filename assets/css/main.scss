@@ -879,17 +879,39 @@ footer[role="contentinfo"] {
 
 
 /* Responsive layout: use site-owned containers, not Bootstrap's fixed breakpoints. */
-.page-content {
+/* Root and owned containers use definite viewport-relative sizing. */
+html,
+body {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
+*,
+*::before,
+*::after {
   box-sizing: border-box;
-  width: min(100% - 2rem, 1100px);
+}
+
+.page-content {
+  width: calc(100% - 2rem);
+  min-width: 0;
   max-width: 1100px;
   margin-inline: auto;
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.navbar {
+  width: 100%;
+  min-width: 0;
 }
 
 .navbar .navbar-inner {
   display: flex;
   align-items: center;
-  width: min(100% - 2rem, 1100px);
+  width: calc(100% - 2rem);
+  min-width: 0;
   max-width: 1100px;
   margin-inline: auto;
 }
@@ -1085,5 +1107,47 @@ footer[role="contentinfo"] {
 @media (min-width: 576px) {
   .navbar .navbar-toggler-main {
     display: none;
+  }
+}
+
+
+/* Reflow must be measured against the actual viewport, not an intrinsic child width. */
+@media (max-width: 1024px) {
+  html,
+  body,
+  header,
+  nav,
+  main.page-content,
+  .navbar-inner {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  main.page-content {
+    width: calc(100% - 2rem);
+    padding: 4.5rem 0 3rem;
+  }
+
+  main.page-content .exec-hero,
+  main.page-content .exec-section,
+  main.page-content .exec-footer-cta {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  main.page-content .exec-hero-content,
+  main.page-content .exec-section-heading,
+  main.page-content .exec-section-heading > *,
+  main.page-content .exec-pillars,
+  main.page-content .exec-pillars > *,
+  main.page-content .exec-impact-grid,
+  main.page-content .exec-impact-story,
+  main.page-content .exec-projects,
+  main.page-content .exec-projects > * {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
   }
 }
