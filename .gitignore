@@ -1,1 +1,8 @@
 .agents
+
+# Local-only files: never publish
+.dockerignore
+Dockerfile.local
+compose.local.yaml
+apply.sh
+RicardoSquassinaLee-MASTER-CV.md

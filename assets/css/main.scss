@@ -398,7 +398,6 @@ html[data-theme="dark"] {
 }
 .exec-pillars > div {
   min-width: 0;
-  padding: 0.95rem 0 0;
   border-top: 2px solid var(--global-theme-color);
 }
 .exec-pillars h3 { margin: 0 0 0.4rem; }
@@ -445,7 +444,6 @@ html[data-theme="dark"] {
   flex-direction: column;
   align-items: flex-start;
   min-width: 0;
-  padding: 0.95rem 0 0;
   border-top: 2px solid var(--global-divider-color);
   color: var(--global-text-color);
   text-decoration: none;
@@ -1066,9 +1064,16 @@ body {
 /* Compact navigation remains in document flow, so wrapped rows cannot
    cover the page content when zoomed. */
 @media (max-width: 1024px) {
-  #navbar {
+  /* Sticky lives on the header: a sticky #navbar is confined to its
+     same-height <header> parent and would scroll away. */
+  body > header {
     position: sticky;
     top: 0;
+    z-index: 1020;
+  }
+
+  #navbar {
+    position: relative;
   }
 
   main.page-content {
