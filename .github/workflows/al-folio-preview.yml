@@ -1,10 +1,11 @@
-name: Build al-folio preview
+name: Build site preview
 
 on:
   push:
     branches:
       - feat/al-folio-theme
       - feat/executive-website-refresh
+      - redesign/premium-executive
   pull_request:
     branches:
       - master
@@ -25,12 +26,17 @@ jobs:
           ruby-version: "3.3"
       - name: Install Ruby dependencies
         run: bundle install
+      - name: Configure Worker URL
+        env:
+          WORKER_ENDPOINT_URL: ${{ vars.WORKER_ENDPOINT_URL }}
+        run: |
+          ruby -rjson -e 'File.open("_config.yml", "a") { |file| file.puts("worker_endpoint_url: " + JSON.generate(ENV.fetch("WORKER_ENDPOINT_URL", ""))) }'
       - name: Build site
         run: JEKYLL_ENV=production bundle exec jekyll build
       - name: Upload preview artifact
         uses: actions/upload-artifact@v4
         with:
-          name: al-folio-preview
+          name: site-preview
           path: _site/
           if-no-files-found: error
           retention-days: 14

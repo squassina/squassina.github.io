@@ -1,6 +1,6 @@
 # Ricardo Squassina Lee — Personal Website
 
-Personal portfolio and professional profile built with Jekyll and the [al-folio](https://github.com/alshedivat/al-folio) starter/runtime.
+Personal portfolio and professional profile built with Jekyll, using site-owned layouts, includes, styling, and browser behavior.
 
 ## Local development
 
@@ -30,7 +30,7 @@ Articles are available in Portuguese at `/articles/` and in English at `/en/arti
 
 Every page sets `lang` in its front matter; `_includes/lang-urls.liquid` derives the paired URL for the language switch and `hreflang` tags.
 
-`_includes/metadata.liquid` and `_includes/footer.liquid` override the `al_folio_core` 1.0.15 versions; re-check them when upgrading the theme gem.
+`_includes/metadata.liquid` preserves SEO metadata and language alternates. `_includes/header.liquid` and `_includes/footer.liquid` are site-owned.
 
 ## Deployment
 
@@ -40,4 +40,4 @@ The contact form posts to a Cloudflare Worker whose URL comes from the `WORKER_E
 
 ## Theme
 
-This site uses the al-folio v1 runtime through the `al_folio_core` and `al_icons` Ruby gems. See the upstream project documentation for setup and customization.
+The site is standalone Jekyll. Layouts, navigation, metadata, styling, and browser behavior are maintained in this repository; only the feed and sitemap plugins are used.

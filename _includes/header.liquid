@@ -17,7 +17,6 @@
         aria-expanded="false"
         aria-label="Toggle navigation"
       >
-        <span class="sr-only">Toggle navigation</span>
         <span class="icon-bar top-bar"></span>
         <span class="icon-bar middle-bar"></span>
         <span class="icon-bar bottom-bar"></span>
@@ -29,11 +28,8 @@
           {% for p in sorted_pages %}
             {% if p.nav and p.autogen == null and p.lang == page.lang %}
               <li class="nav-item {% if page.url contains p.url %}active{% endif %}">
-                <a class="nav-link" href="{{ p.url | relative_url }}">
+                <a class="nav-link" href="{{ p.url | relative_url }}"{% if page.url == p.url %} aria-current="page"{% endif %}>
                   {{- p.title -}}
-                  {% if page.url contains p.url %}
-                    <span class="sr-only">(current)</span>
-                  {% endif %}
                 </a>
               </li>
             {% endif %}

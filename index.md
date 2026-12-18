@@ -59,22 +59,22 @@ description: "Ricardo Squassina Lee — Senior Technology Strategist, com experi
     <div class="exec-impact-story">
       <p class="exec-impact-kicker">ADOÇÃO DE IA · ENGENHARIA</p>
       <h3>Escala de adoção de IA e engenharia aumentada</h3>
-      <p>Atuação na proposta de valor e no suporte à adoção e ao rollout do GitHub Copilot em organizações de engenharia, alcançando mais de <strong>1.000 desenvolvedores</strong>. Em uma frente distinta, suporte à proposta de valor, adoção e rollout de Microsoft Fabric e Power BI para mais de <strong>200 profissionais</strong>.</p>
+      <p>Apoio à adoção e ao rollout do GitHub Copilot em organizações de engenharia, alcançando mais de <strong>1.000 desenvolvedores</strong>. Em outra frente, adoção de Microsoft Fabric e Power BI por mais de <strong>200 profissionais</strong>.</p>
     </div>
     <div class="exec-impact-story">
       <p class="exec-impact-kicker">DADOS · GOVERNANÇA OPERACIONAL</p>
       <h3>Reporting executivo de ciclos manuais a tempo real</h3>
-      <p>Automação de reporting executivo por meio da integração entre Azure DevOps e Power BI, reduzindo um ciclo de atualização de aproximadamente <strong>21 dias para tempo real</strong>.</p>
+      <p>Integração de Azure DevOps e Power BI para automatizar o reporting executivo, reduzindo o ciclo de atualização de aproximadamente <strong>21 dias para tempo real</strong>.</p>
     </div>
     <div class="exec-impact-story">
       <p class="exec-impact-kicker">IA CORPORATIVA · ENTREGA REGIONAL</p>
       <h3>Arquitetura e implantação de soluções cognitivas</h3>
-      <p>Introdução e implantação de soluções IBM Watson na América Latina, conectando arquitetura cognitiva, consultoria enterprise e coordenação de equipes técnicas multinacionais.</p>
+      <p>Implantação regional de soluções IBM Watson, combinando arquitetura cognitiva e coordenação de equipes técnicas multinacionais.</p>
     </div>
     <div class="exec-impact-story">
       <p class="exec-impact-kicker">SEGURANÇA · RISCO · CONFORMIDADE</p>
       <h3>Governança de segurança com evidência auditável</h3>
-      <p>Liderança em auditorias de segurança e conformidade, em ambientes norte-americanos e internacionais, sem constatações críticas no escopo auditado.</p>
+      <p>Auditorias de segurança e conformidade em ambientes internacionais, sem constatações críticas no escopo auditado.</p>
     </div>
   </div>
 </section>
