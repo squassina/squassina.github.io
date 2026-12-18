@@ -515,3 +515,111 @@ textarea:focus-visible {
     text-align: center;
   }
 }
+
+
+/* Final mobile typography, portrait, and information-density refinement. */
+@media (max-width: 640px) {
+  .exec-hero.exec-hero .exec-hero-photo {
+    grid-row: 1;
+    justify-self: start;
+    width: 124px;
+    height: 156px;
+    overflow: hidden;
+    border: 1px solid var(--exec-line);
+    border-radius: 1rem;
+    box-shadow: var(--exec-shadow);
+  }
+
+  .exec-hero.exec-hero .exec-hero-photo::before {
+    display: none;
+  }
+
+  .exec-hero.exec-hero .exec-hero-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 0;
+    object-fit: cover;
+    object-position: 30% 72%;
+    transform: scale(1.12);
+  }
+
+  .exec-hero.exec-hero h1 {
+    max-width: 17ch;
+    font-size: clamp(2rem, 8.2vw, 2.65rem);
+    line-height: 1.06;
+  }
+
+  .exec-hero-summary p,
+  .exec-section-deck,
+  .exec-pillars p,
+  .exec-impact-story p:last-child,
+  .exec-projects a > span:last-child,
+  .exec-company span,
+  .exec-open-source > p {
+    font-size: 0.91rem;
+    line-height: 1.65;
+  }
+
+  .exec-section {
+    padding: 2.25rem 0;
+  }
+
+  .exec-section h2 {
+    font-size: clamp(1.55rem, 6.2vw, 1.9rem);
+    line-height: 1.12;
+  }
+
+  .exec-pillars,
+  .exec-impact-grid,
+  .exec-projects {
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+  }
+
+  .exec-pillars > div,
+  .exec-impact-story,
+  .exec-projects a {
+    padding: 1.1rem 1.15rem;
+  }
+
+  .exec-impact-story h3 {
+    font-size: 1.04rem;
+    line-height: 1.25;
+  }
+
+  .exec-projects a {
+    min-height: 0;
+  }
+
+  .exec-company {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.25rem 0.75rem;
+    align-items: start;
+    padding: 0.9rem 0;
+  }
+
+  .exec-company strong {
+    grid-column: 1 / -1;
+    font-size: 0.82rem;
+    letter-spacing: 0.06em;
+  }
+
+  .exec-company span {
+    min-width: 0;
+  }
+
+  .exec-company time {
+    color: var(--exec-muted);
+    font-size: 0.76rem;
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .exec-credentials-list {
+    font-size: 0.88rem;
+    line-height: 1.65;
+  }
+}
