@@ -653,3 +653,54 @@ article strong { font-weight: 700; }
   html:focus-within { scroll-behavior: auto; }
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
 }
+
+
+/* Site button system: replace Bootstrap's default blue with the emerald palette. */
+.btn,
+.exec-contact-form button {
+  border-radius: 999px;
+  font-family: inherit;
+  font-weight: 650;
+  transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-primary,
+.exec-contact-form button.btn-primary {
+  border-color: var(--global-theme-color);
+  color: var(--global-hover-text-color);
+  background: var(--global-theme-color);
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.exec-contact-form button.btn-primary:hover {
+  border-color: var(--global-hover-color);
+  color: var(--global-hover-text-color);
+  background: var(--global-hover-color);
+}
+
+.btn-outline-primary {
+  border-color: var(--global-theme-color);
+  color: var(--global-theme-color);
+  background: transparent;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+  border-color: var(--global-theme-color);
+  color: var(--global-hover-text-color);
+  background: var(--global-theme-color);
+}
+
+.btn:focus-visible,
+.exec-contact-form button:focus-visible {
+  outline: 2px solid var(--global-hover-color);
+  outline-offset: 3px;
+  box-shadow: none;
+}
+
+.btn:disabled,
+.exec-contact-form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
