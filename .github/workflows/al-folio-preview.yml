@@ -33,6 +33,13 @@ jobs:
           ruby -rjson -e 'File.open("_config.yml", "a") { |file| file.puts("worker_endpoint_url: " + JSON.generate(ENV.fetch("WORKER_ENDPOINT_URL", ""))) }'
       - name: Build site
         run: JEKYLL_ENV=production bundle exec jekyll build
+      - name: Check internal links and language alternates
+        # Other repos' Pages sites share this domain; they are external to this build.
+        run: |
+          gem install html-proofer -v "~> 5.0" --no-document
+          htmlproofer ./_site --disable-external --allow-missing-href \
+            --swap-urls '^https\://squassina.github.io:' \
+            --ignore-urls '/squassina\.github\.io\/(XadrezMestre|agent-flow|TechJobScout-lite|CV-JD-Match|PromptGen)\//'
       - name: Upload preview artifact
         uses: actions/upload-artifact@v4
         with:

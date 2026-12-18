@@ -1,9 +1,10 @@
 ---
 ---
 @charset "utf-8";
+@use "base";
 @use "executive";
 
-/* Standalone base styles. Bootstrap provides the grid and form control reset. */
+/* Standalone base styles. */
 :root {
   color-scheme: light;
 }
@@ -116,9 +117,8 @@ footer[role="contentinfo"] { position: static; margin: 3rem 0 0; padding: 1.4rem
 .language-switch { white-space: nowrap; }
 .toggle-container { display: inline-flex; align-items: center; }
 #light-toggle { display: inline-flex; align-items: center; justify-content: center; min-width: 2.25rem; min-height: 2.25rem; border: 1px solid var(--global-divider-color); border-radius: 999px; color: var(--global-theme-color); background: var(--global-card-bg-color); }
-#light-toggle-system { display: inline-block; }
-#light-toggle-dark, #light-toggle-light { display: none; }
-html[data-theme="dark"] #light-toggle-system { display: none; }
+/* Icon shows the theme the button switches to. */
+#light-toggle-light, html[data-theme="dark"] #light-toggle-dark { display: none; }
 html[data-theme="dark"] #light-toggle-light { display: inline-block; }
 #back-to-top { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 1030; display: grid; width: 2.75rem; height: 2.75rem; place-items: center; border: 1px solid var(--global-divider-color); border-radius: 50%; color: var(--global-hover-text-color); background: var(--global-theme-color); box-shadow: 0 4px 16px rgba(0,0,0,.16); font-size: 1.35rem; cursor: pointer; }
 #back-to-top[hidden] { display: none; }

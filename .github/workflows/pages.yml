@@ -33,10 +33,10 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Configure Worker URL
+        env:
+          WORKER_ENDPOINT_URL: ${{ vars.WORKER_ENDPOINT_URL }}
         run: |
-          if [ -n "${{ vars.WORKER_ENDPOINT_URL }}" ]; then
-            echo "worker_endpoint_url: ${{ vars.WORKER_ENDPOINT_URL }}" >> _config.yml
-          fi
+          ruby -rjson -e 'File.open("_config.yml", "a") { |file| file.puts("worker_endpoint_url: " + JSON.generate(ENV.fetch("WORKER_ENDPOINT_URL", ""))) }'
 
       - name: Build site
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
