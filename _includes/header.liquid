@@ -23,7 +23,7 @@
       </button>
 
       <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav">
-        <ul class="navbar-nav navbar-menu-list flex-nowrap">
+        <ul class="navbar-nav navbar-menu-list">
           {% assign sorted_pages = site.pages | sort: 'nav_order' %}
           {% for p in sorted_pages %}
             {% if p.nav and p.autogen == null and p.lang == page.lang %}
