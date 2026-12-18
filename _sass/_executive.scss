@@ -407,31 +407,41 @@ textarea:focus-visible {
 @media (min-width: 901px) {
   .exec-hero.exec-hero {
     min-height: 0;
-    grid-template-columns: minmax(0, 1fr) 170px;
+    grid-template-columns: minmax(0, 1fr) 240px;
     align-items: center;
-    gap: clamp(1.25rem, 2vw, 2rem);
+    gap: clamp(1.25rem, 2vw, 1.75rem);
     padding: clamp(2rem, 3vw, 2.75rem) clamp(1.25rem, 2.5vw, 2rem);
   }
 
   .exec-hero.exec-hero h1 {
     max-width: 25ch;
     margin: 0.75rem 0 0.9rem;
-    font-size: clamp(2.35rem, 3.4vw, 3.25rem);
+    font-size: clamp(2.25rem, 3.2vw, 3.1rem);
     line-height: 1.04;
     letter-spacing: -0.055em;
   }
 
-  .exec-hero.exec-hero .exec-hero-photo::before {
-    inset: -0.65rem;
+  .exec-hero.exec-hero .exec-hero-photo {
+    overflow: hidden;
+    width: 240px;
+    height: 300px;
+    border: 1px solid var(--exec-line);
     border-radius: 1.25rem;
+    box-shadow: var(--exec-shadow);
+  }
+
+  .exec-hero.exec-hero .exec-hero-photo::before {
+    display: none;
   }
 
   .exec-hero.exec-hero .exec-hero-photo img {
     display: block;
-    width: 170px;
-    height: 212px;
-    border-radius: 1rem;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 0;
     object-fit: cover;
     object-position: 34% 76%;
+    transform: scale(1.28);
   }
 }
