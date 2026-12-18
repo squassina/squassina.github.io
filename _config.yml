@@ -68,7 +68,6 @@ al_folio:
 plugins:
   - jekyll-feed
   - jekyll-sitemap
-  - jekyll/scholar
   - al_folio_core
 sass:
   style: compressed
