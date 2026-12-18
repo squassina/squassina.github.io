@@ -107,7 +107,7 @@ pre code { padding: 0; background: transparent; font-size: inherit; }
   background: var(--global-text-color);
 }
 .navbar-collapse-main { justify-content: flex-end; }
-#progress { position: fixed; z-index: 1030; top: 3.45rem; left: 0; width: 100%; height: 2px; border: 0; accent-color: var(--global-theme-color); }
+#progress { position: absolute; z-index: 1030; top: auto; bottom: 0; left: 0; width: 100%; height: 2px; border: 0; accent-color: var(--global-theme-color); }
 #progress::-webkit-progress-bar { background: transparent; }
 #progress::-webkit-progress-value { background: var(--global-theme-color); }
 #progress::-moz-progress-bar { background: var(--global-theme-color); }
@@ -878,28 +878,28 @@ footer[role="contentinfo"] {
 
 
 
-/* Responsive layout: use site-owned containers, not Bootstrap's fixed breakpoints. */
-/* Root and owned containers use definite viewport-relative sizing. */
-html,
-body {
-  width: 100%;
-  min-width: 0;
-  max-width: 100%;
-}
 
+
+/* Site-owned fluid containers: auto width respects the containing block and
+   max-width centers the layout on wide screens without viewport-unit overflow. */
 *,
 *::before,
 *::after {
   box-sizing: border-box;
 }
 
-.page-content {
-  width: min(calc(100vw - 2rem), 1100px);
+html,
+body {
   min-width: 0;
+  max-width: 100%;
+}
+
+.page-content {
+  width: auto;
   max-width: 1100px;
+  min-width: 0;
   margin-inline: auto;
-  padding-right: 0;
-  padding-left: 0;
+  padding: 4.5rem 1rem 3rem;
 }
 
 .navbar {
@@ -907,26 +907,32 @@ body {
   min-width: 0;
 }
 
+.navbar .navbar-inner,
+.footer-inner {
+  width: auto;
+  max-width: 1100px;
+  min-width: 0;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
 .navbar .navbar-inner {
   display: flex;
   align-items: center;
-  width: min(calc(100vw - 2rem), 1100px);
-  min-width: 0;
-  max-width: 1100px;
-  margin-inline: auto;
 }
 
 @media (max-width: 1024px) {
   .page-content,
   .page-content *,
   .navbar .navbar-inner,
-  .navbar .navbar-inner * {
-    box-sizing: border-box;
+  .navbar .navbar-inner *,
+  .footer-inner,
+  .footer-inner * {
     min-width: 0;
   }
 
-  .page-content,
-  .page-content > * {
+  .page-content > *,
+  .page-content * {
     max-width: 100%;
   }
 
@@ -1013,8 +1019,6 @@ body {
 
   .navbar .navbar-inner {
     flex-wrap: wrap;
-    width: min(calc(100vw - 2rem), 1100px);
-    max-width: min(calc(100vw - 2rem), 1100px);
   }
 
   .navbar .navbar-brand {
@@ -1108,83 +1112,5 @@ body {
 @media (min-width: 576px) {
   .navbar .navbar-toggler-main {
     display: none;
-  }
-}
-
-
-/* Reflow must be measured against the actual viewport, not an intrinsic child width. */
-@media (max-width: 1024px) {
-  html,
-  body,
-  header,
-  nav,
-  main.page-content,
-  .navbar-inner {
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-  }
-
-  main.page-content {
-    width: min(calc(100vw - 2rem), 1100px);
-    max-width: min(calc(100vw - 2rem), 1100px);
-    padding: 4.5rem 0 3rem;
-  }
-
-  main.page-content .exec-hero,
-  main.page-content .exec-section,
-  main.page-content .exec-footer-cta {
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-  }
-
-  main.page-content .exec-hero-content,
-  main.page-content .exec-section-heading,
-  main.page-content .exec-section-heading > *,
-  main.page-content .exec-pillars,
-  main.page-content .exec-pillars > *,
-  main.page-content .exec-impact-grid,
-  main.page-content .exec-impact-story,
-  main.page-content .exec-projects,
-  main.page-content .exec-projects > * {
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-  }
-}
-
-
-/* Use the browser viewport as the containing block for narrow reflow layouts.
-   This avoids percentage widths resolving against an overflowing ancestor. */
-@media (max-width: 1024px) {
-  main.page-content {
-    width: calc(100vw - 2rem);
-    max-width: calc(100vw - 2rem);
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  main.page-content > .exec-hero,
-  main.page-content > .exec-section,
-  main.page-content > .exec-footer-cta {
-    inline-size: 100%;
-    max-inline-size: 100%;
-  }
-
-  main.page-content .exec-hero-content,
-  main.page-content .exec-section-heading,
-  main.page-content .exec-section-heading > *,
-  main.page-content .exec-pillars > *,
-  main.page-content .exec-impact-story,
-  main.page-content .exec-projects > * {
-    inline-size: 100%;
-    max-inline-size: 100%;
-    min-inline-size: 0;
-  }
-
-  .navbar .navbar-inner {
-    width: calc(100vw - 2rem);
-    max-width: calc(100vw - 2rem);
   }
 }
