@@ -874,3 +874,97 @@ footer[role="contentinfo"] {
   outline: 2px solid var(--global-hover-color);
   outline-offset: 3px;
 }
+
+
+/* Reflow at high zoom: treat tablet-sized CSS viewports as compact layouts. */
+@media (max-width: 1024px) {
+  .exec-hero.exec-hero {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+    margin-right: 0;
+    margin-left: 0;
+    padding: clamp(1.25rem, 3vw, 2rem);
+  }
+
+  .exec-hero.exec-hero .exec-hero-photo {
+    grid-row: 1;
+    justify-self: start;
+  }
+
+  .exec-hero.exec-hero .exec-hero-photo img {
+    width: 112px;
+    height: 112px;
+    transform: none;
+  }
+
+  .exec-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .exec-pillars,
+  .exec-impact-grid,
+  .exec-projects {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Collapse navigation before its labels compete for horizontal space. */
+@media (max-width: 991.98px) {
+  .navbar .container {
+    flex-wrap: wrap;
+  }
+
+  .navbar .navbar-toggler-main {
+    display: flex;
+    margin-left: auto;
+  }
+
+  .navbar-collapse-main {
+    display: none;
+    flex-basis: 100%;
+    width: 100%;
+  }
+
+  .navbar-collapse-main.is-open {
+    display: block;
+  }
+
+  .navbar .navbar-nav {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .navbar .navbar-nav .nav-link {
+    white-space: normal;
+  }
+}
+
+/* Prevent long labels and headings from forcing horizontal overflow. */
+.exec-hero-content,
+.exec-hero h1,
+.exec-eyebrow,
+.exec-lead,
+.exec-section,
+.exec-section-heading,
+.exec-section-deck,
+.exec-pillars > div,
+.exec-impact-story,
+.exec-projects > a {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+  .exec-hero.exec-hero {
+    padding: 1.25rem;
+    border-radius: 1rem;
+  }
+
+  .exec-hero.exec-hero h1 {
+    max-width: 100%;
+  }
+}
