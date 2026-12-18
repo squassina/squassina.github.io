@@ -78,7 +78,7 @@ pre code { padding: 0; background: transparent; font-size: inherit; }
   background: color-mix(in srgb, var(--global-bg-color) 94%, transparent);
   backdrop-filter: saturate(150%) blur(14px);
 }
-.navbar .container { display: flex; align-items: center; }
+.navbar .navbar-inner { display: flex; align-items: center; }
 .navbar .navbar-brand { color: var(--global-text-color); font-weight: 750; white-space: nowrap; }
 .navbar .navbar-nav { align-items: center; gap: 0.15rem; }
 .navbar .nav-link { color: var(--global-text-color); font-size: 0.9rem; }
@@ -143,7 +143,7 @@ html[data-theme="dark"] #light-toggle-light { display: inline-block; }
   .navbar-collapse-main.is-open { display: block; width: 100%; }
   .navbar .navbar-nav { align-items: flex-start; width: 100%; }
   .navbar .navbar-nav .nav-link { padding-left: 0; }
-  .navbar .container { flex-wrap: wrap; }
+  .navbar .navbar-inner { flex-wrap: wrap; }
   .exec-contact-form .form-row { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -876,44 +876,168 @@ footer[role="contentinfo"] {
 }
 
 
-/* Reflow at high zoom: treat tablet-sized CSS viewports as compact layouts. */
+
+
+/* Responsive layout: use site-owned containers, not Bootstrap's fixed breakpoints. */
+.page-content {
+  box-sizing: border-box;
+  width: min(100% - 2rem, 1100px);
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+.navbar .navbar-inner {
+  display: flex;
+  align-items: center;
+  width: min(100% - 2rem, 1100px);
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
 @media (max-width: 1024px) {
-  .exec-hero.exec-hero {
+  .page-content,
+  .page-content *,
+  .navbar .navbar-inner,
+  .navbar .navbar-inner * {
+    box-sizing: border-box;
+    min-width: 0;
+  }
+
+  .page-content,
+  .page-content > * {
+    max-width: 100%;
+  }
+
+  .page-content .exec-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
     width: 100%;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1.25rem;
-    margin-right: 0;
-    margin-left: 0;
-    padding: clamp(1.25rem, 3vw, 2rem);
+    max-width: 100%;
+    margin: 0 0 1.25rem;
+    padding: 1.25rem;
   }
 
-  .exec-hero.exec-hero .exec-hero-photo {
-    grid-row: 1;
-    justify-self: start;
-  }
-
-  .exec-hero.exec-hero .exec-hero-photo img {
+  .page-content .exec-hero-photo {
+    order: -1;
+    align-self: flex-start;
     width: 112px;
     height: 112px;
-    transform: none;
+    margin: 0 0 1.25rem;
   }
 
-  .exec-section-heading {
+  .page-content .exec-hero-photo img {
+    width: 112px;
+    height: 112px;
+  }
+
+  .page-content .exec-hero-content,
+  .page-content .exec-section,
+  .page-content .exec-section-heading,
+  .page-content .exec-section-heading > div,
+  .page-content .exec-footer-cta {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .page-content .exec-pillars,
+  .page-content .exec-impact-grid,
+  .page-content .exec-projects {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .page-content .exec-pillars > *,
+  .page-content .exec-impact-story,
+  .page-content .exec-projects > * {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .page-content h1,
+  .page-content h2,
+  .page-content h3,
+  .page-content p,
+  .page-content a,
+  .page-content strong,
+  .page-content time,
+  .page-content li {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+
+  .page-content .exec-section-heading {
+    display: flex;
     align-items: flex-start;
     flex-direction: column;
     gap: 0.65rem;
   }
 
-  .exec-pillars,
-  .exec-impact-grid,
-  .exec-projects {
+  .page-content .exec-actions {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .page-content .exec-actions .btn {
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .navbar .navbar-inner {
+    flex-wrap: wrap;
+    width: min(100% - 2rem, 1100px);
+  }
+
+  .navbar .navbar-brand {
+    flex: 0 1 auto;
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .navbar .navbar-collapse-main {
+    flex: 1 0 100%;
+    width: 100%;
+    max-width: 100%;
+    justify-content: flex-start;
+  }
+
+  .navbar .navbar-menu-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .navbar .navbar-menu-list > .nav-item {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  .navbar .navbar-menu-list .nav-link {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .exec-company {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .exec-company time {
+    grid-column: auto;
+    white-space: normal;
+    text-align: left;
   }
 }
 
-/* Keep the hamburger limited to the same compact breakpoint as the original navbar. */
 @media (max-width: 575.98px) {
-  .navbar .container {
+  .navbar .navbar-inner {
     flex-wrap: wrap;
   }
 
@@ -939,500 +1063,27 @@ footer[role="contentinfo"] {
   }
 
   .navbar .navbar-nav .nav-link {
-    white-space: normal;
-  }
-}
-
-/* Prevent long labels and headings from forcing horizontal overflow. */
-.exec-hero-content,
-.exec-hero h1,
-.exec-eyebrow,
-.exec-lead,
-.exec-section,
-.exec-section-heading,
-.exec-section-deck,
-.exec-pillars > div,
-.exec-impact-story,
-.exec-projects > a {
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-
-@media (max-width: 640px) {
-  .exec-hero.exec-hero {
-    padding: 1.25rem;
-    border-radius: 1rem;
-  }
-
-  .exec-hero.exec-hero h1 {
-    max-width: 100%;
-  }
-}
-
-
-/* Reflow the expanded desktop navigation instead of forcing one clipped row. */
-@media (max-width: 1024px) {
-  .navbar .container {
-    flex-wrap: wrap;
-    align-items: center;
-  }
-
-  .navbar .navbar-brand {
+    padding-left: 0;
     white-space: normal;
   }
 
-  .navbar-collapse-main {
-    flex: 1 0 100%;
+  .exec-hero .exec-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .exec-hero .exec-actions .btn {
     width: 100%;
-    justify-content: flex-start;
+    text-align: center;
   }
 
-  .navbar .navbar-menu-list {
-    flex-wrap: wrap;
-    align-items: flex-start;
-    width: 100%;
-  }
-
-  .navbar .navbar-menu-list .nav-link {
-    white-space: normal;
-    overflow-wrap: anywhere;
-  }
-}
-
-/* Keep all homepage content within the available reflow width. */
-.exec-hero,
-.exec-hero-content,
-.exec-section,
-.exec-pillars,
-.exec-impact-grid,
-.exec-projects,
-.exec-impact-story,
-.exec-pillars > div,
-.exec-projects > a {
-  box-sizing: border-box;
-  min-width: 0;
-  max-width: 100%;
-}
-
-.exec-impact-story *,
-.exec-pillars *,
-.exec-projects * {
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-
-.exec-actions {
-  min-width: 0;
-  flex-wrap: wrap;
-}
-
-.exec-actions .btn {
-  max-width: 100%;
-  white-space: normal;
-}
-
-
-/* WCAG 1.4.10: Bootstrap's fixed container widths must not survive zoom reflow. */
-@media (max-width: 1024px) {
-  html,
-  body {
-    max-width: 100%;
-  }
-
-  .container,
-  .container-sm,
-  .container-md,
-  .container-lg,
-  .container-xl,
-  .container-xxl {
-    box-sizing: border-box;
-    width: 100%;
-    max-width: 100%;
-    padding-right: 1rem;
-    padding-left: 1rem;
-  }
-
-  .page-content,
-  .page-content > *,
-  .exec-hero,
-  .exec-hero > *,
-  .exec-section,
-  .exec-section > *,
-  .exec-footer-cta,
-  .exec-footer-cta > * {
-    box-sizing: border-box;
-    min-width: 0;
-    max-width: 100%;
-  }
-
-  .exec-hero.exec-hero {
-    margin-right: 0;
-    margin-left: 0;
-  }
-
-  .exec-hero h1,
-  .exec-lead,
-  .exec-eyebrow,
-  .exec-name,
-  .exec-section h2,
-  .exec-section h3,
-  .exec-section p,
-  .exec-company *,
-  .exec-credentials-list,
-  .exec-projects *,
-  .exec-impact-story *,
-  .exec-pillars * {
-    min-width: 0;
-    max-width: 100%;
-    overflow-wrap: anywhere;
-    word-break: normal;
-  }
-
-  .exec-section-heading > a {
-    flex: 1 1 auto;
-    min-width: 0;
-    white-space: normal;
-    overflow-wrap: anywhere;
-  }
-
-  .exec-company {
+  .exec-contact-form .form-row {
     grid-template-columns: minmax(0, 1fr);
   }
-
-  .exec-company time {
-    white-space: normal;
-    text-align: left;
-  }
 }
 
-@media (max-width: 640px) {
-  .exec-actions {
-    width: 100%;
-  }
-
-  .exec-actions .btn {
-    box-sizing: border-box;
-    width: 100%;
-    white-space: normal;
-  }
-
-  .exec-hero.exec-hero {
-    padding-right: 1rem;
-    padding-left: 1rem;
-  }
-}
-
-
-/* Ensure flex/grid text containers can shrink and wrap instead of clipping. */
-@media (max-width: 1024px) {
-  .exec-hero-content,
-  .exec-section-heading,
-  .exec-section-heading > div,
-  .exec-section-deck,
-  .exec-hero-summary,
-  .exec-hero-summary p,
-  .exec-pillars h3,
-  .exec-pillars p,
-  .exec-impact-story h3,
-  .exec-impact-story p,
-  .exec-projects a,
-  .exec-projects a > *,
-  .exec-open-source > p {
-    box-sizing: border-box;
-    display: block;
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-    white-space: normal;
-    overflow-wrap: anywhere;
-  }
-
-  .exec-eyebrow {
-    display: flex;
-    flex-wrap: wrap;
-    width: 100%;
-    min-width: 0;
-    white-space: normal;
-    overflow-wrap: anywhere;
-  }
-
-  .exec-section-heading h2,
-  .exec-hero h1 {
-    display: block;
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-    white-space: normal;
-    overflow-wrap: anywhere;
-  }
-
-  .navbar .navbar-collapse-main,
-  .navbar .navbar-menu-list,
-  .navbar .navbar-menu-list > .nav-item {
-    min-width: 0;
-    max-width: 100%;
-  }
-
-  .navbar .navbar-menu-list > .nav-item {
-    flex: 0 1 auto;
-  }
-
-  .navbar .navbar-menu-list .nav-link {
-    white-space: normal;
-    overflow-wrap: anywhere;
-  }
-}
-
-
-/* Explicitly reset no-wrap rules from inherited theme styles at reflow widths. */
-@media (max-width: 1024px) {
-  .exec-hero h1,
-  .exec-name,
-  .exec-eyebrow,
-  .exec-lead,
-  .exec-hero-summary,
-  .exec-hero-summary p,
-  .exec-section h2,
-  .exec-section h3,
-  .exec-section p,
-  .exec-section-deck,
-  .exec-pillars *,
-  .exec-impact-story *,
-  .exec-projects *,
-  .exec-company *,
-  .navbar .navbar-brand,
-  .navbar .navbar-menu-list .nav-link {
-    white-space: normal !important;
-    overflow-wrap: anywhere;
-    word-break: normal;
-  }
-
-  .exec-section h2,
-  .exec-section h3,
-  .exec-hero h1 {
-    text-wrap: wrap;
-  }
-
-  .exec-hero-content,
-  .exec-section-heading,
-  .exec-section-heading > div,
-  .exec-section-deck,
-  .exec-hero-summary,
-  .exec-pillars > div,
-  .exec-impact-story,
-  .exec-projects > a {
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-  }
-}
-
-
-/* Final reflow fix: remove intrinsic grid sizing from the homepage at compact
-   CSS viewport widths (including desktop browsers at 200% zoom). */
-@media (max-width: 1024px) {
-  main.page-content {
-    box-sizing: border-box;
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-    padding-right: 1rem;
-    padding-left: 1rem;
-  }
-
-  main.page-content .exec-hero {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  main.page-content .exec-section,
-  main.page-content .exec-footer-cta {
-    display: block;
-    box-sizing: border-box;
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-  }
-
-  main.page-content .exec-hero {
-    padding: 1.25rem;
-    margin: 0 0 1.25rem;
-  }
-
-  main.page-content .exec-hero-content,
-  main.page-content .exec-hero-photo,
-  main.page-content .exec-section-heading,
-  main.page-content .exec-section-heading > div,
-  main.page-content .exec-pillars,
-  main.page-content .exec-impact-grid,
-  main.page-content .exec-projects,
-  main.page-content .exec-company {
-    box-sizing: border-box;
-    display: block;
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-  }
-
-  main.page-content .exec-hero-photo {
-    order: -1;
-    align-self: flex-start;
-    width: 112px;
-    height: 112px;
-    margin: 0 0 1.25rem;
-  }
-
-  main.page-content .exec-hero-photo img {
-    width: 112px;
-    height: 112px;
-  }
-
-  main.page-content .exec-hero-content > *,
-  main.page-content .exec-section *,
-  main.page-content .exec-footer-cta *,
-  main.page-content .exec-pillars > div,
-  main.page-content .exec-impact-story,
-  main.page-content .exec-projects > a {
-    box-sizing: border-box;
-    min-width: 0;
-    max-width: 100%;
-    white-space: normal !important;
-    overflow-wrap: anywhere;
-  }
-
-  main.page-content .exec-hero h1,
-  main.page-content .exec-section h2,
-  main.page-content .exec-section h3,
-  main.page-content p,
-  main.page-content a,
-  main.page-content strong,
-  main.page-content time {
-    max-width: 100%;
-    white-space: normal !important;
-    overflow-wrap: anywhere;
-    word-break: normal;
-  }
-
-  main.page-content .exec-pillars > div,
-  main.page-content .exec-impact-story,
-  main.page-content .exec-projects > a {
-    display: block;
-    width: 100%;
-    margin: 0 0 0.85rem;
-  }
-
-  main.page-content .exec-section-heading > a {
-    display: inline-block;
-    max-width: 100%;
-    white-space: normal !important;
-  }
-
-  main.page-content .exec-actions {
-    display: flex;
-    flex-wrap: wrap;
-    width: 100%;
-  }
-
-  main.page-content .exec-actions .btn {
-    max-width: 100%;
-    white-space: normal !important;
-  }
-}
-
-
-/* Root-level intrinsic sizing reset for WCAG reflow.
-   Flex/grid descendants must be allowed to shrink below their min-content width. */
-@media (max-width: 1024px) {
-  main.page-content,
-  main.page-content *,
-  #navbar,
-  #navbar * {
-    box-sizing: border-box;
-    min-width: 0;
-  }
-
-  main.page-content {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main.page-content * {
-    max-width: 100%;
-    white-space: normal !important;
-    overflow-wrap: anywhere;
-  }
-
-  main.page-content .exec-hero,
-  main.page-content .exec-section,
-  main.page-content .exec-footer-cta {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main.page-content .exec-hero {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  main.page-content .exec-hero-content {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  main.page-content .exec-hero-photo {
-    order: -1;
-    align-self: flex-start;
-    width: 112px;
-    height: 112px;
-  }
-
-  main.page-content .exec-hero-photo img {
-    width: 112px;
-    height: 112px;
-  }
-
-  main.page-content .exec-pillars,
-  main.page-content .exec-impact-grid,
-  main.page-content .exec-projects {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    width: 100%;
-  }
-
-  main.page-content .exec-actions {
-    display: flex;
-    flex-wrap: wrap;
-    width: 100%;
-  }
-
-  #navbar .container {
-    display: flex;
-    flex-wrap: wrap;
-    width: 100%;
-    max-width: 100%;
-  }
-
-  #navbar .navbar-brand {
-    flex: 1 1 auto;
-    white-space: normal !important;
-  }
-
-  #navbar .navbar-collapse-main {
-    flex: 1 0 100%;
-    width: 100%;
-    max-width: 100%;
-  }
-
-  #navbar .navbar-menu-list {
-    display: flex;
-    flex-wrap: wrap;
-    width: 100%;
-    max-width: 100%;
-  }
-
-  #navbar .navbar-menu-list > .nav-item {
-    flex: 0 1 auto;
+@media (min-width: 576px) {
+  .navbar .navbar-toggler-main {
+    display: none;
   }
 }
