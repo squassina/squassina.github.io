@@ -65,13 +65,7 @@
 
     const data = Object.fromEntries(new FormData(form).entries());
 
-    // Silently accept honeypot submissions; never forward them to the Worker.
-    if (data._honey) {
-      form.reset();
-      show('success', messages.success);
-      return;
-    }
-
+    // Keep the honeypot in the payload; the Worker must reject filled values.
     btn.disabled = true;
     show('', messages.sending);
 
