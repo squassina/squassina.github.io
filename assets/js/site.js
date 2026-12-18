@@ -24,6 +24,19 @@
         navPanel.classList.remove('is-open');
       }
     });
+
+    document.addEventListener('keydown', (event) => {
+      if (
+        event.key === 'Escape' &&
+        navToggle.getAttribute('aria-expanded') === 'true' &&
+        window.matchMedia('(max-width: 575.98px)').matches
+      ) {
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.classList.add('collapsed');
+        navPanel.classList.remove('is-open');
+        navToggle.focus();
+      }
+    });
   }
 
   if (themeToggle) {
