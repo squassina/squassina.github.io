@@ -67,7 +67,7 @@
     </div>
   </nav>
   {% if site.enable_progressbar %}
-    <progress id="progress" value="0">
+    <progress id="progress" value="0" aria-label="{% if page.lang == 'en' %}Reading progress{% else %}Progresso de leitura{% endif %}">
       <div class="progress-container">
         <span class="progress-bar"></span>
       </div>
