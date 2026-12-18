@@ -83,10 +83,10 @@
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
+          ...data,
           name: data.name.trim(),
           email: data.email.trim(),
-          message: data.message.trim(),
-          _honey: ''
+          message: data.message.trim()
         }),
         signal: controller.signal
       });
