@@ -1,4 +1,4 @@
-name: Build al-folio preview
+name: Build site preview
 
 on:
   push:
@@ -36,7 +36,7 @@ jobs:
       - name: Upload preview artifact
         uses: actions/upload-artifact@v4
         with:
-          name: al-folio-preview
+          name: site-preview
           path: _site/
           if-no-files-found: error
           retention-days: 14
