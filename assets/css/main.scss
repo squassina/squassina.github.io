@@ -704,3 +704,15 @@ article strong { font-weight: 700; }
   cursor: not-allowed;
   opacity: 0.55;
 }
+
+
+/* The navbar is fixed; reserve its full height before page content. */
+.page-content {
+  padding-top: 4.5rem;
+}
+
+/* The footer follows document flow; never overlay long page content. */
+footer[role="contentinfo"] {
+  position: static;
+  margin-top: 3rem;
+}
