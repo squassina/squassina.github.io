@@ -911,8 +911,8 @@ footer[role="contentinfo"] {
   }
 }
 
-/* Collapse navigation before its labels compete for horizontal space. */
-@media (max-width: 991.98px) {
+/* Keep the hamburger limited to the same compact breakpoint as the original navbar. */
+@media (max-width: 575.98px) {
   .navbar .container {
     flex-wrap: wrap;
   }
