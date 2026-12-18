@@ -833,3 +833,11 @@ footer[role="contentinfo"] {
   position: static;
   margin-top: 3rem;
 }
+
+
+/* The navigation is expanded from Bootstrap's sm breakpoint; hide its mobile toggle on desktop. */
+@media (min-width: 576px) {
+  .navbar .navbar-toggler-main {
+    display: none;
+  }
+}
