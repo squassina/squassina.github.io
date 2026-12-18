@@ -5,6 +5,8 @@
   {%- assign t_submit = 'Send message' -%}
   {%- assign t_sending = 'Sending...' -%}
   {%- assign t_success = 'Message sent successfully!' -%}
+  {%- assign t_unavailable = 'The contact form is temporarily unavailable. Please try again later.' -%}
+  {%- assign t_timeout = 'The request timed out. Please try again.' -%}
   {%- assign t_error = 'Could not send your message. Please try again later.' -%}
 {%- else -%}
   {%- assign t_name = 'Nome' -%}
@@ -13,13 +15,15 @@
   {%- assign t_submit = 'Enviar mensagem' -%}
   {%- assign t_sending = 'Enviando...' -%}
   {%- assign t_success = 'Mensagem enviada com sucesso!' -%}
+  {%- assign t_unavailable = 'O formulário está temporariamente indisponível. Tente novamente mais tarde.' -%}
+  {%- assign t_timeout = 'A solicitação demorou demais. Tente novamente.' -%}
   {%- assign t_error = 'Não foi possível enviar sua mensagem. Tente novamente mais tarde.' -%}
 {%- endif -%}
 <form id="contact-form" class="exec-contact-form">
   <input class="exec-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
   <div class="form-row">
-    <label>{{ t_name }}<input type="text" name="name" autocomplete="name" required></label>
-    <label>{{ t_email }}<input type="email" name="email" autocomplete="email" required></label>
+    <label>{{ t_name }}<input type="text" name="name" autocomplete="name" maxlength="120" required></label>
+    <label>{{ t_email }}<input type="email" name="email" autocomplete="email" maxlength="254" required></label>
   </div>
   <label>{{ t_message }}<textarea name="message" rows="4" maxlength="1500" required></textarea></label>
   <button type="submit" class="btn btn-primary">{{ t_submit }}</button>
@@ -30,34 +34,73 @@
 (function() {
   const form = document.getElementById('contact-form');
   const status = document.getElementById('contact-status');
-  // Injected at build time from the WORKER_ENDPOINT_URL GitHub Actions variable.
-  const WORKER_URL = '{{ site.worker_endpoint_url }}';
+  if (!form || !status) return;
 
-  function show(kind, text) {
-    status.className = 'exec-contact-status ' + kind;
-    status.textContent = text;
+  // Injected at build time from the WORKER_ENDPOINT_URL GitHub Actions variable.
+  const WORKER_URL = {{ site.worker_endpoint_url | jsonify }};
+  const btn = form.querySelector('button[type="submit"]');
+  const messages = {
+    sending: {{ t_sending | jsonify }},
+    success: {{ t_success | jsonify }},
+    unavailable: {{ t_unavailable | jsonify }},
+    timeout: {{ t_timeout | jsonify }},
+    error: {{ t_error | jsonify }}
+  };
+
+  function show(kind, message) {
+    status.className = 'exec-contact-status' + (kind ? ' ' + kind : '');
+    status.textContent = message;
   }
 
-  form.addEventListener('submit', async function(e) {
-    e.preventDefault();
-    const btn = form.querySelector('button[type="submit"]');
+  const endpointConfigured = typeof WORKER_URL === 'string' && WORKER_URL.trim().length > 0;
+  if (!endpointConfigured) {
+    btn.disabled = true;
+    show('error', messages.unavailable);
+    return;
+  }
+
+  form.addEventListener('submit', async function(event) {
+    event.preventDefault();
+    if (btn.disabled || !form.reportValidity()) return;
+
     const data = Object.fromEntries(new FormData(form).entries());
-    if (!WORKER_URL.trim()) { show('error', {{ t_error | jsonify }}); return; }
+
+    // Silently accept honeypot submissions; never forward them to the Worker.
+    if (data._honey) {
+      form.reset();
+      show('success', messages.success);
+      return;
+    }
 
     btn.disabled = true;
-    show('', {{ t_sending | jsonify }});
+    show('', messages.sending);
+
+    const controller = new AbortController();
+    const timeoutId = window.setTimeout(() => controller.abort(), 10000);
+
     try {
-      const res = await fetch(WORKER_URL, {
+      const response = await fetch(WORKER_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data)
+        body: JSON.stringify({
+          name: data.name.trim(),
+          email: data.email.trim(),
+          message: data.message.trim(),
+          _honey: ''
+        }),
+        signal: controller.signal
       });
-      if (!res.ok) throw new Error(res.status);
-      show('success', {{ t_success | jsonify }});
+
+      if (!response.ok) {
+        throw new Error('HTTP ' + response.status);
+      }
+
+      show('success', messages.success);
       form.reset();
-    } catch (err) {
-      show('error', {{ t_error | jsonify }});
+    } catch (error) {
+      show('error', error.name === 'AbortError' ? messages.timeout : messages.error);
     } finally {
+      window.clearTimeout(timeoutId);
       btn.disabled = false;
     }
   });
