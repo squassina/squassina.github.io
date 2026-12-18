@@ -1182,3 +1182,47 @@ footer[role="contentinfo"] {
     overflow-wrap: anywhere;
   }
 }
+
+
+/* Explicitly reset no-wrap rules from inherited theme styles at reflow widths. */
+@media (max-width: 1024px) {
+  .exec-hero h1,
+  .exec-name,
+  .exec-eyebrow,
+  .exec-lead,
+  .exec-hero-summary,
+  .exec-hero-summary p,
+  .exec-section h2,
+  .exec-section h3,
+  .exec-section p,
+  .exec-section-deck,
+  .exec-pillars *,
+  .exec-impact-story *,
+  .exec-projects *,
+  .exec-company *,
+  .navbar .navbar-brand,
+  .navbar .navbar-menu-list .nav-link {
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+
+  .exec-section h2,
+  .exec-section h3,
+  .exec-hero h1 {
+    text-wrap: wrap;
+  }
+
+  .exec-hero-content,
+  .exec-section-heading,
+  .exec-section-heading > div,
+  .exec-section-deck,
+  .exec-hero-summary,
+  .exec-pillars > div,
+  .exec-impact-story,
+  .exec-projects > a {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+}
