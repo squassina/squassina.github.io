@@ -1339,3 +1339,100 @@ footer[role="contentinfo"] {
     white-space: normal !important;
   }
 }
+
+
+/* Root-level intrinsic sizing reset for WCAG reflow.
+   Flex/grid descendants must be allowed to shrink below their min-content width. */
+@media (max-width: 1024px) {
+  main.page-content,
+  main.page-content *,
+  #navbar,
+  #navbar * {
+    box-sizing: border-box;
+    min-width: 0;
+  }
+
+  main.page-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  main.page-content * {
+    max-width: 100%;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+  }
+
+  main.page-content .exec-hero,
+  main.page-content .exec-section,
+  main.page-content .exec-footer-cta {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  main.page-content .exec-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  main.page-content .exec-hero-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  main.page-content .exec-hero-photo {
+    order: -1;
+    align-self: flex-start;
+    width: 112px;
+    height: 112px;
+  }
+
+  main.page-content .exec-hero-photo img {
+    width: 112px;
+    height: 112px;
+  }
+
+  main.page-content .exec-pillars,
+  main.page-content .exec-impact-grid,
+  main.page-content .exec-projects {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+  }
+
+  main.page-content .exec-actions {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  #navbar .container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #navbar .navbar-brand {
+    flex: 1 1 auto;
+    white-space: normal !important;
+  }
+
+  #navbar .navbar-collapse-main {
+    flex: 1 0 100%;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #navbar .navbar-menu-list {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #navbar .navbar-menu-list > .nav-item {
+    flex: 0 1 auto;
+  }
+}
