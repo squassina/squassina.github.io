@@ -968,3 +968,65 @@ footer[role="contentinfo"] {
     max-width: 100%;
   }
 }
+
+
+/* Reflow the expanded desktop navigation instead of forcing one clipped row. */
+@media (max-width: 1024px) {
+  .navbar .container {
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .navbar .navbar-brand {
+    white-space: normal;
+  }
+
+  .navbar-collapse-main {
+    flex: 1 0 100%;
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .navbar .navbar-menu-list {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .navbar .navbar-menu-list .nav-link {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Keep all homepage content within the available reflow width. */
+.exec-hero,
+.exec-hero-content,
+.exec-section,
+.exec-pillars,
+.exec-impact-grid,
+.exec-projects,
+.exec-impact-story,
+.exec-pillars > div,
+.exec-projects > a {
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.exec-impact-story *,
+.exec-pillars *,
+.exec-projects * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.exec-actions {
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+.exec-actions .btn {
+  max-width: 100%;
+  white-space: normal;
+}
