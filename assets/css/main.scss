@@ -1037,7 +1037,6 @@ footer[role="contentinfo"] {
   html,
   body {
     max-width: 100%;
-    overflow-x: clip;
   }
 
   .container,
@@ -1120,5 +1119,66 @@ footer[role="contentinfo"] {
   .exec-hero.exec-hero {
     padding-right: 1rem;
     padding-left: 1rem;
+  }
+}
+
+
+/* Ensure flex/grid text containers can shrink and wrap instead of clipping. */
+@media (max-width: 1024px) {
+  .exec-hero-content,
+  .exec-section-heading,
+  .exec-section-heading > div,
+  .exec-section-deck,
+  .exec-hero-summary,
+  .exec-hero-summary p,
+  .exec-pillars h3,
+  .exec-pillars p,
+  .exec-impact-story h3,
+  .exec-impact-story p,
+  .exec-projects a,
+  .exec-projects a > *,
+  .exec-open-source > p {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .exec-eyebrow {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .exec-section-heading h2,
+  .exec-hero h1 {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .navbar .navbar-collapse-main,
+  .navbar .navbar-menu-list,
+  .navbar .navbar-menu-list > .nav-item {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .navbar .navbar-menu-list > .nav-item {
+    flex: 0 1 auto;
+  }
+
+  .navbar .navbar-menu-list .nav-link {
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 }
