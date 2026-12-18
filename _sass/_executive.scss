@@ -445,3 +445,73 @@ textarea:focus-visible {
     transform: scale(1.28);
   }
 }
+
+
+/* Responsive overrides must also win over legacy rules emitted by main.scss. */
+@media (max-width: 900px) {
+  .exec-hero.exec-hero {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr) 160px;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2.5rem 1.75rem;
+  }
+
+  .exec-hero.exec-hero .exec-hero-photo {
+    width: auto;
+    height: auto;
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .exec-hero.exec-hero .exec-hero-photo::before {
+    display: block;
+    inset: -0.5rem;
+    border-radius: 50%;
+  }
+
+  .exec-hero.exec-hero .exec-hero-photo img {
+    width: 144px;
+    height: 144px;
+    border: 4px solid var(--exec-paper);
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 34% 76%;
+    transform: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .exec-hero.exec-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+    padding: 2rem 1.25rem;
+  }
+
+  .exec-hero.exec-hero .exec-hero-photo {
+    grid-row: 1;
+    justify-self: start;
+  }
+
+  .exec-hero.exec-hero .exec-hero-photo img {
+    width: 116px;
+    height: 116px;
+  }
+
+  .exec-hero.exec-hero h1 {
+    max-width: 15ch;
+    font-size: clamp(2.2rem, 9vw, 3rem);
+  }
+
+  .exec-hero.exec-hero .exec-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .exec-hero.exec-hero .exec-actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
