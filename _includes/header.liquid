@@ -1,6 +1,6 @@
 <header>
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
-    <div class="container">
+    <div class="navbar-inner">
       <a class="navbar-brand site-brand" href="{% if page.lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
         {% if site.title == 'blank' %}
           {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}
@@ -23,7 +23,7 @@
       </button>
 
       <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav">
-        <ul class="navbar-nav navbar-menu-list flex-nowrap">
+        <ul class="navbar-nav navbar-menu-list">
           {% assign sorted_pages = site.pages | sort: 'nav_order' %}
           {% for p in sorted_pages %}
             {% if p.nav and p.autogen == null and p.lang == page.lang %}
@@ -65,12 +65,13 @@
         </ul>
       </div>
     </div>
-  </nav>
   {% if site.enable_progressbar %}
-    <progress id="progress" value="0">
+    <progress id="progress" value="0" aria-label="{% if page.lang == 'en' %}Reading progress{% else %}Progresso de leitura{% endif %}">
       <div class="progress-container">
         <span class="progress-bar"></span>
       </div>
     </progress>
   {% endif %}
+  </nav>
+
 </header>

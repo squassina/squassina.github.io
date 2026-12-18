@@ -20,8 +20,9 @@
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">{% if page.lang == 'en' %}Skip to main content{% else %}Pular para o conteúdo principal{% endif %}</a>
   {% include header.liquid %}
-  <main id="main-content" class="container page-content">
+  <main id="main-content" class="page-content" tabindex="-1">
     {{ content }}
   </main>
   {% include footer.liquid %}
