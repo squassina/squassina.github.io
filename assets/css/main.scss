@@ -1063,6 +1063,19 @@ body {
   }
 }
 
+/* Compact navigation remains in document flow, so wrapped rows cannot
+   cover the page content when zoomed. */
+@media (max-width: 1024px) {
+  #navbar {
+    position: sticky;
+    top: 0;
+  }
+
+  main.page-content {
+    padding-top: 2rem;
+  }
+}
+
 @media (max-width: 575.98px) {
   .navbar .navbar-inner {
     flex-wrap: wrap;
