@@ -841,3 +841,22 @@ footer[role="contentinfo"] {
     display: none;
   }
 }
+
+
+/* Keyboard-accessible bypass link: hidden until focused. */
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 1100;
+  padding: 0.65rem 1rem;
+  transform: translateY(-160%);
+  border: 2px solid var(--global-theme-color);
+  border-radius: 0.4rem;
+  color: var(--global-hover-text-color);
+  background: var(--global-theme-color);
+  font-weight: 700;
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
