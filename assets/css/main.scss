@@ -894,7 +894,7 @@ body {
 }
 
 .page-content {
-  width: calc(100% - 2rem);
+  width: min(calc(100vw - 2rem), 1100px);
   min-width: 0;
   max-width: 1100px;
   margin-inline: auto;
@@ -910,7 +910,7 @@ body {
 .navbar .navbar-inner {
   display: flex;
   align-items: center;
-  width: calc(100% - 2rem);
+  width: min(calc(100vw - 2rem), 1100px);
   min-width: 0;
   max-width: 1100px;
   margin-inline: auto;
@@ -1013,7 +1013,8 @@ body {
 
   .navbar .navbar-inner {
     flex-wrap: wrap;
-    width: min(100% - 2rem, 1100px);
+    width: min(calc(100vw - 2rem), 1100px);
+    max-width: min(calc(100vw - 2rem), 1100px);
   }
 
   .navbar .navbar-brand {
@@ -1125,7 +1126,8 @@ body {
   }
 
   main.page-content {
-    width: calc(100% - 2rem);
+    width: min(calc(100vw - 2rem), 1100px);
+    max-width: min(calc(100vw - 2rem), 1100px);
     padding: 4.5rem 0 3rem;
   }
 
@@ -1149,5 +1151,40 @@ body {
     width: 100%;
     min-width: 0;
     max-width: 100%;
+  }
+}
+
+
+/* Use the browser viewport as the containing block for narrow reflow layouts.
+   This avoids percentage widths resolving against an overflowing ancestor. */
+@media (max-width: 1024px) {
+  main.page-content {
+    width: calc(100vw - 2rem);
+    max-width: calc(100vw - 2rem);
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  main.page-content > .exec-hero,
+  main.page-content > .exec-section,
+  main.page-content > .exec-footer-cta {
+    inline-size: 100%;
+    max-inline-size: 100%;
+  }
+
+  main.page-content .exec-hero-content,
+  main.page-content .exec-section-heading,
+  main.page-content .exec-section-heading > *,
+  main.page-content .exec-pillars > *,
+  main.page-content .exec-impact-story,
+  main.page-content .exec-projects > * {
+    inline-size: 100%;
+    max-inline-size: 100%;
+    min-inline-size: 0;
+  }
+
+  .navbar .navbar-inner {
+    width: calc(100vw - 2rem);
+    max-width: calc(100vw - 2rem);
   }
 }
