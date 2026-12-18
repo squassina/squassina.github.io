@@ -26,6 +26,11 @@ jobs:
           ruby-version: "3.3"
       - name: Install Ruby dependencies
         run: bundle install
+      - name: Configure Worker URL
+        env:
+          WORKER_ENDPOINT_URL: ${{ vars.WORKER_ENDPOINT_URL }}
+        run: |
+          ruby -rjson -e 'File.open("_config.yml", "a") { |file| file.puts("worker_endpoint_url: " + JSON.generate(ENV.fetch("WORKER_ENDPOINT_URL", ""))) }'
       - name: Build site
         run: JEKYLL_ENV=production bundle exec jekyll build
       - name: Upload preview artifact
