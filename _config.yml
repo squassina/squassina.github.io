@@ -69,9 +69,6 @@ plugins:
   - jekyll-feed
   - jekyll-sitemap
   - jekyll/scholar
-  - jekyll-socials
   - al_folio_core
-  - al_icons
-  - al_rtl
 sass:
   style: compressed
