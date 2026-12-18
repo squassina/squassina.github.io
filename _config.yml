@@ -11,6 +11,7 @@ lang: pt-BR
 keywords: technology strategy, executive technology leadership, enterprise AI, cloud architecture, engineering transformation, data platforms, strategy and operations
 last_updated: false
 max_width: 1100px
+navbar_fixed: true
 enable_darkmode: true
 enable_progressbar: true
 serve_og_meta: true
@@ -24,6 +25,10 @@ exclude:
   - README.md
   - vendor
   - node_modules
+  - AGENTS.md
+  - docs/agents
+  - skills-lock.json
+  - assets/img/projects/README.md
 markdown: kramdown
 highlighter: rouge
 kramdown:
