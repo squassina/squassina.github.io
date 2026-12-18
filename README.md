@@ -1,6 +1,6 @@
 # Ricardo Squassina Lee — Personal Website
 
-Personal portfolio and professional profile built with Jekyll. The site uses Jekyll with site-owned layouts, includes, styling, and browser behavior.
+Personal portfolio and professional profile built with Jekyll, using site-owned layouts, includes, styling, and browser behavior.
 
 ## Local development
 
