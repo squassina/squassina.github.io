@@ -1030,3 +1030,95 @@ footer[role="contentinfo"] {
   max-width: 100%;
   white-space: normal;
 }
+
+
+/* WCAG 1.4.10: Bootstrap's fixed container widths must not survive zoom reflow. */
+@media (max-width: 1024px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  .container,
+  .container-sm,
+  .container-md,
+  .container-lg,
+  .container-xl,
+  .container-xxl {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    padding-right: 1rem;
+    padding-left: 1rem;
+  }
+
+  .page-content,
+  .page-content > *,
+  .exec-hero,
+  .exec-hero > *,
+  .exec-section,
+  .exec-section > *,
+  .exec-footer-cta,
+  .exec-footer-cta > * {
+    box-sizing: border-box;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .exec-hero.exec-hero {
+    margin-right: 0;
+    margin-left: 0;
+  }
+
+  .exec-hero h1,
+  .exec-lead,
+  .exec-eyebrow,
+  .exec-name,
+  .exec-section h2,
+  .exec-section h3,
+  .exec-section p,
+  .exec-company *,
+  .exec-credentials-list,
+  .exec-projects *,
+  .exec-impact-story *,
+  .exec-pillars * {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+
+  .exec-section-heading > a {
+    flex: 1 1 auto;
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .exec-company {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .exec-company time {
+    white-space: normal;
+    text-align: left;
+  }
+}
+
+@media (max-width: 640px) {
+  .exec-actions {
+    width: 100%;
+  }
+
+  .exec-actions .btn {
+    box-sizing: border-box;
+    width: 100%;
+    white-space: normal;
+  }
+
+  .exec-hero.exec-hero {
+    padding-right: 1rem;
+    padding-left: 1rem;
+  }
+}
