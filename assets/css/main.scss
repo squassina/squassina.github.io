@@ -1226,3 +1226,109 @@ footer[role="contentinfo"] {
     max-width: 100%;
   }
 }
+
+
+/* Final reflow fix: remove intrinsic grid sizing from the homepage at compact
+   CSS viewport widths (including desktop browsers at 200% zoom). */
+@media (max-width: 1024px) {
+  main.page-content {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    padding-right: 1rem;
+    padding-left: 1rem;
+  }
+
+  main.page-content .exec-hero,
+  main.page-content .exec-section,
+  main.page-content .exec-footer-cta {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  main.page-content .exec-hero {
+    padding: 1.25rem;
+    margin: 0 0 1.25rem;
+  }
+
+  main.page-content .exec-hero-content,
+  main.page-content .exec-hero-photo,
+  main.page-content .exec-section-heading,
+  main.page-content .exec-section-heading > div,
+  main.page-content .exec-pillars,
+  main.page-content .exec-impact-grid,
+  main.page-content .exec-projects,
+  main.page-content .exec-company {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  main.page-content .exec-hero-photo {
+    width: 112px;
+    height: 112px;
+    margin: 0 0 1.25rem;
+  }
+
+  main.page-content .exec-hero-photo img {
+    width: 112px;
+    height: 112px;
+  }
+
+  main.page-content .exec-hero-content > *,
+  main.page-content .exec-section *,
+  main.page-content .exec-footer-cta *,
+  main.page-content .exec-pillars > div,
+  main.page-content .exec-impact-story,
+  main.page-content .exec-projects > a {
+    box-sizing: border-box;
+    min-width: 0;
+    max-width: 100%;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+  }
+
+  main.page-content .exec-hero h1,
+  main.page-content .exec-section h2,
+  main.page-content .exec-section h3,
+  main.page-content p,
+  main.page-content a,
+  main.page-content strong,
+  main.page-content time {
+    max-width: 100%;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+
+  main.page-content .exec-pillars > div,
+  main.page-content .exec-impact-story,
+  main.page-content .exec-projects > a {
+    display: block;
+    width: 100%;
+    margin: 0 0 0.85rem;
+  }
+
+  main.page-content .exec-section-heading > a {
+    display: inline-block;
+    max-width: 100%;
+    white-space: normal !important;
+  }
+
+  main.page-content .exec-actions {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  main.page-content .exec-actions .btn {
+    max-width: 100%;
+    white-space: normal !important;
+  }
+}
