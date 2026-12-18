@@ -49,22 +49,6 @@ kramdown:
   input: GFM
   syntax_highlighter_opts:
     css_class: highlight
-theme: al_folio_core
-al_folio:
-  api_version: 1
-  style_engine: tailwind
-  tailwind:
-    version: 4.1.18
-    preflight: false
-    css_entry: assets/tailwind/app.css
-  features:
-    cv:
-      enabled: false
-    distill:
-      enabled: false
-  compat:
-    bootstrap:
-      enabled: false
 plugins:
   - jekyll-feed
   - jekyll-sitemap
