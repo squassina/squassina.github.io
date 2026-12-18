@@ -59,22 +59,22 @@ description: "Ricardo Squassina Lee — Senior Technology Strategist with experi
     <div class="exec-impact-story">
       <p class="exec-impact-kicker">AI ADOPTION · ENGINEERING</p>
       <h3>Scaling AI adoption and augmented engineering</h3>
-      <p>Shaped the value proposition and supported GitHub Copilot adoption and rollout across engineering organizations, reaching more than <strong>1,000 developers</strong>. In a separate effort, supported the value proposition, adoption, and rollout of Microsoft Fabric and Power BI for more than <strong>200 professionals</strong>.</p>
+      <p>Supported GitHub Copilot adoption and rollout across engineering organizations, reaching more than <strong>1,000 developers</strong>. In a separate effort, supported Microsoft Fabric and Power BI adoption for more than <strong>200 professionals</strong>.</p>
     </div>
     <div class="exec-impact-story">
       <p class="exec-impact-kicker">DATA · OPERATING GOVERNANCE</p>
       <h3>Executive reporting from manual cycles to real time</h3>
-      <p>Automated executive reporting through Azure DevOps and Power BI integration, reducing a reporting cycle from approximately <strong>21 days to real time</strong>.</p>
+      <p>Integrated Azure DevOps and Power BI to automate executive reporting, reducing the update cycle from approximately <strong>21 days to real time</strong>.</p>
     </div>
     <div class="exec-impact-story">
       <p class="exec-impact-kicker">ENTERPRISE AI · REGIONAL DELIVERY</p>
       <h3>Architecture and deployment of cognitive solutions</h3>
-      <p>Introduced and deployed IBM Watson solutions across Latin America, connecting cognitive architecture, enterprise consulting, and multidisciplinary technical delivery.</p>
+      <p>Deployed IBM Watson solutions across Latin America, combining cognitive architecture with multidisciplinary technical delivery.</p>
     </div>
     <div class="exec-impact-story">
       <p class="exec-impact-kicker">SECURITY · RISK · COMPLIANCE</p>
       <h3>Security governance backed by audit evidence</h3>
-      <p>Led security and compliance audits across North American and international environments, with no major findings within the audited scope.</p>
+      <p>Conducted security and compliance audits across international environments, with no major findings within the audited scope.</p>
     </div>
   </div>
 </section>
