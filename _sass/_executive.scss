@@ -421,11 +421,17 @@ textarea:focus-visible {
     letter-spacing: -0.055em;
   }
 
+  .exec-hero.exec-hero .exec-hero-photo::before {
+    inset: -0.65rem;
+    border-radius: 1.25rem;
+  }
+
   .exec-hero.exec-hero .exec-hero-photo img {
     display: block;
     width: 170px;
-    height: 170px;
+    height: 212px;
+    border-radius: 1rem;
     object-fit: cover;
-    object-position: 34% 80%;
+    object-position: 34% 76%;
   }
 }
