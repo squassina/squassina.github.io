@@ -18,7 +18,7 @@
     });
 
     navPanel.addEventListener('click', (event) => {
-      if (event.target.closest('a') && window.matchMedia('(max-width: 575.98px)').matches) {
+      if (event.target.closest('a') && window.matchMedia('(max-width: 991.98px)').matches) {
         navToggle.setAttribute('aria-expanded', 'false');
         navToggle.classList.add('collapsed');
         navPanel.classList.remove('is-open');
