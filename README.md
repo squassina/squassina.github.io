@@ -1,6 +1,6 @@
 # Ricardo Squassina Lee — Personal Website
 
-Personal portfolio and professional profile built with Jekyll. The current preview is migrating away from the al-folio runtime.
+Personal portfolio and professional profile built with Jekyll. The site uses Jekyll with site-owned layouts, includes, styling, and browser behavior.
 
 ## Local development
 
@@ -40,4 +40,4 @@ The contact form posts to a Cloudflare Worker whose URL comes from the `WORKER_E
 
 ## Theme
 
-The al-folio runtime is being removed in stages. Jekyll remains the static-site generator; layouts, navigation, metadata, styling, and browser behavior are being brought into this repository.
+The site is standalone Jekyll. Layouts, navigation, metadata, styling, and browser behavior are maintained in this repository; only the feed and sitemap plugins are used.
