@@ -70,7 +70,7 @@ The reference territory contains 645 municipalities, but this does not mean ever
 <a id="agent-flow"></a>
 ### Agent Flow — LLM Agent & Workflow Orchestration
 
-**[Source code on GitHub](https://github.com/squassina/agent-flow)** · [Lite demonstration](https://squassina.github.io/agent-flow/)
+**[Source code on GitHub](https://github.com/squassina/agent-flow)** · [Lite demonstration](https://ricardo.squassina.ia.br/agent-flow/)
 
 A platform to register LLM-based agents, chain them into multi-step workflows, execute flows, and track history and model usage. The Full edition is the primary implementation; the Lite edition is a static browser demonstration.
 
@@ -97,7 +97,7 @@ A platform to register LLM-based agents, chain them into multi-step workflows, e
 <a id="techjobscout-lite"></a>
 ### TechJobScout Lite — AI-Assisted Job Discovery & CV Matching
 
-**[Source code on GitHub](https://github.com/squassina/TechJobScout-lite)** · [Open application](https://squassina.github.io/TechJobScout-lite/)
+**[Source code on GitHub](https://github.com/squassina/TechJobScout-lite)** · [Open application](https://ricardo.squassina.ia.br/TechJobScout-lite/)
 
 A static application for job discovery, explainable matching between a resume and a job description, and interview preparation. The project has no application server, database, account system, or telemetry service.
 
@@ -121,19 +121,19 @@ A static application for job discovery, explainable matching between a resume an
 
 A client-side tool that compares a resume with a job description using LLMs, explains strengths and gaps, and generates tailored documents. Provider calls happen directly from the browser; a compatible local endpoint can also be used.
 
-- [Application](https://squassina.github.io/CV-JD-Match/)
+- [Application](https://ricardo.squassina.ia.br/CV-JD-Match/)
 
 ### [PromptGen](https://github.com/squassina/PromptGen)
 
 A web prompt builder that turns plain-language objectives into structured, editable instructions. It runs in the browser and keeps work local.
 
-- [Application](https://squassina.github.io/PromptGen/)
+- [Application](https://ricardo.squassina.ia.br/PromptGen/)
 
 ### [XadrezMestre](https://github.com/squassina/XadrezMestre)
 
 A React/TypeScript chess and training application with engine integration, move analysis, tactical exercises, and Portuguese/English UI.
 
-- [Application](https://squassina.github.io/XadrezMestre/)
+- [Application](https://ricardo.squassina.ia.br/XadrezMestre/)
 
 ### [Career Map](https://github.com/squassina/mapa-de-carreira)
 
