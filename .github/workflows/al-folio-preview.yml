@@ -39,7 +39,7 @@ jobs:
           gem install html-proofer -v "~> 5.0" --no-document
           htmlproofer ./_site --disable-external --allow-missing-href \
             --swap-urls '^https\\://ricardo.squassina.ia.br:' \
-            --ignore-urls '/squassina\\.github\\.io\\/(XadrezMestre|agent-flow|TechJobScout-lite|CV-JD-Match|PromptGen)\\//'
+            --ignore-urls '/ricardo\\.squassina\\.ia\\.br\\/(XadrezMestre|agent-flow|TechJobScout-lite|CV-JD-Match|PromptGen)\\//'
       - name: Validate canonical URLs and hreflang
         run: python3 scripts/validate_seo.py ./_site
       - name: Upload preview artifact
