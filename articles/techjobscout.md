@@ -136,6 +136,6 @@ Showing the arithmetic also changed how we judge the tool. A bare "100" would ha
 
 ---
 
-**Try it:** [TechJobScout-lite](https://squassina.github.io/TechJobScout-lite/) is a separate, smaller version that runs in the browser, with its [source on GitHub](https://github.com/squassina/TechJobScout-lite). The repository described here is not public at the time of writing.
+**Try it:** [TechJobScout-lite](https://ricardo.squassina.ia.br/TechJobScout-lite/) is a separate, smaller version that runs in the browser, with its [source on GitHub](https://github.com/squassina/TechJobScout-lite). The repository described here is not public at the time of writing.
 
 **Data:** postings were read from the public boards of GitLab, Grafana Labs and 1Password on 3 December 2026. The candidate is fictional. This project is not affiliated with those companies.
