@@ -12,6 +12,8 @@
 {% elsif og_image_source %}
   {% assign og_image_url = og_image_source | absolute_url %}
 {% endif %}
+{% assign canonical_path = page.url | remove_first: 'index.html' %}
+{% assign canonical_url = canonical_path | absolute_url %}
 
 <!-- Standard metadata -->
 <meta charset="utf-8">
@@ -23,13 +25,14 @@
 {% if keywords %}
   <meta name="keywords" content="{{ keywords | escape }}">
 {% endif %}
+<link rel="canonical" href="{{ canonical_url | escape }}">
 
 {% if page.lang %}
   {% include lang-urls.liquid %}
   {% unless page.en_only %}
-    <link rel="alternate" hreflang="pt-BR" href="{{ pt_url | absolute_url }}">
-    <link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
-    <link rel="alternate" hreflang="x-default" href="{{ pt_url | absolute_url }}">
+    <link rel="alternate" hreflang="pt-BR" href="{{ pt_url | absolute_url | escape }}">
+    <link rel="alternate" hreflang="en" href="{{ en_url | absolute_url | escape }}">
+    <link rel="alternate" hreflang="x-default" href="{{ pt_url | absolute_url | escape }}">
   {% endunless %}
 {% endif %}
 
@@ -38,19 +41,19 @@
   <meta property="og:site_name" content="{{ site.title | escape }}">
   <meta property="og:type" content="website">
   <meta property="og:title" content="{{ full_title | escape }}">
-  <meta property="og:url" content="{{ page.url | remove_first: 'index.html' | absolute_url }}">
+  <meta property="og:url" content="{{ canonical_url | escape }}">
   <meta property="og:description" content="{{ description | escape }}">
   {% if og_image_url %}
-    <meta property="og:image" content="{{ og_image_url }}">
+    <meta property="og:image" content="{{ og_image_url | escape }}">
   {% endif %}
   <meta property="og:locale" content="{% if page.lang == 'en' %}en_US{% else %}pt_BR{% endif %}">
 
   <!-- Twitter card -->
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ full_title | escape }}">
   <meta name="twitter:description" content="{{ description | escape }}">
   {% if og_image_url %}
-    <meta name="twitter:image" content="{{ og_image_url }}">
+    <meta name="twitter:image" content="{{ og_image_url | escape }}">
   {% endif %}
 {% endif %}
 
@@ -73,7 +76,7 @@
             "@type": "Person",
             "name": {{ author_name | jsonify }}
         },
-        "url": {{ page.url | absolute_url | jsonify }},
+        "url": {{ canonical_url | jsonify }},
         "@type": "WebSite",
         "description": {{ description | jsonify }},
         "headline": {{ page.title | default: site.title | jsonify }},

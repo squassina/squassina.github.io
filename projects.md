@@ -70,7 +70,7 @@ A malha territorial de referência contém os 645 municípios paulistas, mas iss
 <a id="agent-flow"></a>
 ### Agent Flow — LLM Agent & Workflow Orchestration
 
-**[Código-fonte no GitHub](https://github.com/squassina/agent-flow)** · [Demonstração Lite](https://squassina.github.io/agent-flow/)
+**[Código-fonte no GitHub](https://github.com/squassina/agent-flow)** · [Demonstração Lite](https://ricardo.squassina.ia.br/agent-flow/)
 
 Plataforma para registrar agentes baseados em LLM, encadeá-los em workflows multi-etapas, executar fluxos e acompanhar o histórico e o consumo de modelos. A versão Full é a implementação principal; a versão Lite é uma demonstração estática no navegador.
 
@@ -97,7 +97,7 @@ Plataforma para registrar agentes baseados em LLM, encadeá-los em workflows mul
 <a id="techjobscout-lite"></a>
 ### TechJobScout Lite — AI-Assisted Job Discovery & CV Matching
 
-**[Código-fonte no GitHub](https://github.com/squassina/TechJobScout-lite)** · [Abrir aplicação](https://squassina.github.io/TechJobScout-lite/)
+**[Código-fonte no GitHub](https://github.com/squassina/TechJobScout-lite)** · [Abrir aplicação](https://ricardo.squassina.ia.br/TechJobScout-lite/)
 
 Aplicação estática para descoberta de vagas, comparação explicável entre currículo e descrição de vaga e preparação para entrevistas. O projeto não opera backend, banco de dados, sistema de contas ou telemetria.
 
@@ -121,19 +121,19 @@ Aplicação estática para descoberta de vagas, comparação explicável entre c
 
 Ferramenta client-side para comparar currículo e descrição de vaga com apoio de LLM, apresentar pontos de aderência e lacunas e gerar documentos adaptados. A comunicação com o provedor de IA ocorre diretamente do navegador; também pode utilizar um endpoint local compatível.
 
-- [Aplicação](https://squassina.github.io/CV-JD-Match/)
+- [Aplicação](https://ricardo.squassina.ia.br/CV-JD-Match/)
 
 ### [PromptGen](https://github.com/squassina/PromptGen)
 
 Construtor web de prompts que transforma objetivos descritos em linguagem natural em instruções estruturadas e editáveis. Executa no navegador e mantém o trabalho localmente.
 
-- [Aplicação](https://squassina.github.io/PromptGen/)
+- [Aplicação](https://ricardo.squassina.ia.br/PromptGen/)
 
 ### [XadrezMestre](https://github.com/squassina/XadrezMestre)
 
 Aplicação React/TypeScript de xadrez e treinamento, com integração a engine, análise de movimentos, exercícios táticos e interface em português e inglês.
 
-- [Aplicação](https://squassina.github.io/XadrezMestre/)
+- [Aplicação](https://ricardo.squassina.ia.br/XadrezMestre/)
 
 ### [Mapa de Carreira](https://github.com/squassina/mapa-de-carreira)
 
