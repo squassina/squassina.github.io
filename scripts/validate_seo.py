@@ -71,7 +71,10 @@ def main() -> int:
 
     for path in html_files:
         parser = MetadataParser()
-        parser.feed(path.read_text(encoding="utf-8"))
+        page_content = path.read_text(encoding="utf-8")
+        if LEGACY_ORIGIN in page_content:
+            errors.append(f"{path.relative_to(root)}: contains legacy GitHub Pages origin")
+        parser.feed(page_content)
         pages[path] = parser
         relative = path.relative_to(root).as_posix()
         if len(parser.canonicals) != 1 or not parser.canonicals[0]:
