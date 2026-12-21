@@ -26,6 +26,7 @@ exclude:
   - AGENTS.md
   - docs/agents
   - skills-lock.json
+  - scripts
   - assets/img/projects/README.md
 markdown: kramdown
 highlighter: rouge
