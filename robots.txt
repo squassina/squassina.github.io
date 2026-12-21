@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://squassina.github.io/sitemap.xml
+Sitemap: https://ricardo.squassina.ia.br/sitemap.xml

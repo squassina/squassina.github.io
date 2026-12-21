@@ -135,6 +135,6 @@ Mostrar a aritmética mudou a forma de avaliar a ferramenta. Um simples "100" pa
 
 ---
 
-**Experimentar:** [TechJobScout-lite](https://squassina.github.io/TechJobScout-lite/) é uma versão separada e menor que roda no navegador, com [código-fonte no GitHub](https://github.com/squassina/TechJobScout-lite). O repositório descrito aqui não é público nesta data.
+**Experimentar:** [TechJobScout-lite](https://ricardo.squassina.ia.br/TechJobScout-lite/) é uma versão separada e menor que roda no navegador, com [código-fonte no GitHub](https://github.com/squassina/TechJobScout-lite). O repositório descrito aqui não é público nesta data.
 
 **Dados:** vagas foram lidas nos quadros públicos da GitLab, Grafana Labs e 1Password em 3 de dezembro de 2026. O candidato é fictício. Este projeto não tem vínculo com essas empresas.
