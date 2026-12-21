@@ -85,7 +85,7 @@ description: "Ricardo Squassina Lee — Senior Technology Strategist with experi
       <p class="exec-eyebrow">ARCHITECTURE IN PRACTICE</p>
       <h2 id="architecture-title">Technical decisions applied to real problems.</h2>
     </div>
-    <a href="/en/projects/">Explore all four case studies →</a>
+    <a href="/en/projects/">Explore the case studies →</a>
   </div>
   <div class="exec-projects">
     <a href="/en/projects/#openshield">
