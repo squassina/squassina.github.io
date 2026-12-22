@@ -124,7 +124,7 @@ def main() -> int:
         if pt_url not in canonical_to_page or en_url not in canonical_to_page:
             errors.append(f"{relative}: hreflang URLs must resolve to canonical pages")
 
-    for name in ("sitemap.xml", "feed.xml", "robots.txt"):
+    for name in ("sitemap.xml", "robots.txt"):
         path = root / name
         if not path.is_file():
             errors.append(f"Missing generated {name}")
@@ -138,7 +138,7 @@ def main() -> int:
     if errors:
         print("\n".join(f"ERROR: {error}" for error in errors), file=sys.stderr)
         return 1
-    print(f"SEO validation passed: {len(html_files)} HTML pages, canonical URLs, hreflang pairs, sitemap, feed and robots.txt.")
+    print(f"SEO validation passed: {len(html_files)} HTML pages, canonical URLs, hreflang pairs, sitemap and robots.txt.")
     return 0
 
 

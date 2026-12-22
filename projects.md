@@ -20,7 +20,7 @@ Uma seleção de sistemas funcionais e projetos autorais que demonstram decisõe
 O OpenShield reúne visibilidade de rede, privacidade DNS, correlação de incidentes e resposta controlada em uma única interface. Integra ferramentas existentes em vez de substituir firewall, resolvedor DNS, IDS ou SIEM. O desenho prioriza operação local, separação entre coleta e controle e ações reversíveis.
 
 <figure class="project-screenshot">
-  <img src="/assets/img/projects/openshield/policies-audit.png" alt="Tela real Policies and Audit do OpenShield, com nível L0 Observe e simulador de execução usando uma rede demonstrativa." loading="lazy">
+  <img src="/assets/img/articles/openshield/policies.png" alt="Tela real Policies and Audit do OpenShield, com nível L0 Observe e simulador de execução usando uma rede demonstrativa." loading="lazy">
   <figcaption>Captura real do painel Policies &amp; Audit. O teto de autonomia está em L0 (Observe) e a execução exibida é simulada, sem gateway ativo.</figcaption>
 </figure>
 
@@ -45,7 +45,7 @@ O caminho de integração OpenWrt foi verificado com OpenWrt 25.12.6 em máquina
 Projeto pessoal e não comercial: dashboard de integração de dados públicos para relacionar clima, desastres, danos declarados e exposição econômica nos municípios de São Paulo. Cada fato mantém referência à origem. O sistema identifica associações possíveis, sem inferir causalidade.
 
 <figure class="project-screenshot">
-  <img src="/assets/img/projects/mapatempo/evidence-chain.png" alt="Tela real da cadeia de evidências do MapaTempo, relacionando o desastre de São Sebastião a registros, danos, economia e dados meteorológicos." loading="lazy">
+  <img src="/assets/img/articles/mapatempo/evidence-chain.png" alt="Tela real da cadeia de evidências do MapaTempo, relacionando o desastre de São Sebastião a registros, danos, economia e dados meteorológicos." loading="lazy">
   <figcaption>Captura real da cadeia de evidências para São Sebastião. A interface explicita que compartilhar município e janela temporal não demonstra causalidade.</figcaption>
 </figure>
 
