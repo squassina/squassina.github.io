@@ -1,4 +1,6 @@
+---
+---
 User-agent: *
 Allow: /
 
-Sitemap: https://ricardo.squassina.ia.br/sitemap.xml
+Sitemap: {{ site.url }}/sitemap.xml

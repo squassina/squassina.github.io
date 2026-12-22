@@ -4,6 +4,9 @@ on:
   push:
     branches:
       - master
+  # Yearly rebuild so the footer copyright year follows the calendar.
+  schedule:
+    - cron: '0 6 1 1 *'
   workflow_dispatch:
 
 permissions:

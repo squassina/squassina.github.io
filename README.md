@@ -40,4 +40,4 @@ The contact form posts to a Cloudflare Worker whose URL comes from the `WORKER_E
 
 ## Theme
 
-The site is standalone Jekyll. Layouts, navigation, metadata, styling, and browser behavior are maintained in this repository; only the feed and sitemap plugins are used.
+The site is standalone Jekyll. Layouts, navigation, metadata, styling, and browser behavior are maintained in this repository; only the sitemap plugin is used.

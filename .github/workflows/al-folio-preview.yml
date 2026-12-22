@@ -1,11 +1,6 @@
 name: Build site preview
 
 on:
-  push:
-    branches:
-      - feat/al-folio-theme
-      - feat/executive-website-refresh
-      - redesign/premium-executive
   pull_request:
     branches:
       - master

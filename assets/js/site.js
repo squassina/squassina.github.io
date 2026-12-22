@@ -2,7 +2,6 @@
   'use strict';
 
   const root = document.documentElement;
-  const nav = document.getElementById('navbar');
   const navToggle = document.querySelector('[data-nav-toggle]');
   const navPanel = document.getElementById('navbarNav');
   const themeToggle = document.getElementById('light-toggle');
@@ -10,6 +9,14 @@
   const backToTop = document.getElementById('back-to-top');
 
   if (navToggle && navPanel) {
+    // Keep in sync with the compact navbar breakpoint in assets/css/main.scss.
+    const compactNav = window.matchMedia('(max-width: 575.98px)');
+    const closeNav = () => {
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.classList.add('collapsed');
+      navPanel.classList.remove('is-open');
+    };
+
     navToggle.addEventListener('click', () => {
       const expanded = navToggle.getAttribute('aria-expanded') === 'true';
       navToggle.setAttribute('aria-expanded', String(!expanded));
@@ -18,22 +25,12 @@
     });
 
     navPanel.addEventListener('click', (event) => {
-      if (event.target.closest('a') && window.matchMedia('(max-width: 575.98px)').matches) {
-        navToggle.setAttribute('aria-expanded', 'false');
-        navToggle.classList.add('collapsed');
-        navPanel.classList.remove('is-open');
-      }
+      if (event.target.closest('a') && compactNav.matches) closeNav();
     });
 
     document.addEventListener('keydown', (event) => {
-      if (
-        event.key === 'Escape' &&
-        navToggle.getAttribute('aria-expanded') === 'true' &&
-        window.matchMedia('(max-width: 575.98px)').matches
-      ) {
-        navToggle.setAttribute('aria-expanded', 'false');
-        navToggle.classList.add('collapsed');
-        navPanel.classList.remove('is-open');
+      if (event.key === 'Escape' && navToggle.getAttribute('aria-expanded') === 'true' && compactNav.matches) {
+        closeNav();
         navToggle.focus();
       }
     });
