@@ -15,7 +15,7 @@ Uma seleção de sistemas funcionais e projetos autorais que demonstram decisõe
 <a id="openshield"></a>
 ### OpenShield — Network Security & Privacy Platform
 
-**[Código-fonte no GitHub](https://github.com/squassina/OpenShield)** · Aplicação auto-hospedada para redes residenciais e pequenos escritórios.
+**[Código-fonte no GitHub](https://github.com/squassina/OpenShield)** · [Artigo técnico](/articles/openshield/) · Aplicação auto-hospedada para redes residenciais e pequenos escritórios.
 
 O OpenShield reúne visibilidade de rede, privacidade DNS, correlação de incidentes e resposta controlada em uma única interface. Integra ferramentas existentes em vez de substituir firewall, resolvedor DNS, IDS ou SIEM. O desenho prioriza operação local, separação entre coleta e controle e ações reversíveis.
 
@@ -67,6 +67,46 @@ A malha territorial de referência contém os 645 municípios paulistas, mas iss
 - Atlas Digital de Desastres: a página institucional permite reprodução total ou parcial dos dados desde que a fonte seja citada.
 - Open-Meteo: dados sob CC BY 4.0, com atribuição. O plano gratuito da API é para uso não comercial. O MapaTempo permanece um projeto pessoal e não comercial; qualquer incorporação em produto pago, serviço para clientes, operação comercial, site com publicidade ou promoção comercial exige nova avaliação e um plano ou permissão adequada.
 
+<a id="post-ai-tpm-toolbox"></a>
+### Post-AI TPM Toolbox — AI-Assisted Project Delivery
+
+**[Código-fonte no GitHub](https://github.com/squassina/post-ai-tpm-toolbox)**
+
+Guia e starter kit para Technical Project Managers que entregam projetos a clientes com uma equipe pequena e IA. O princípio é: a IA prepara rascunhos e as pessoas decidem. O processo combina ideias do Shape Up, do engineering playbook da Microsoft e do Manifesto Ágil.
+
+**Decisões de processo**
+
+- Início com Game Plan e Spike; depois, ciclos de três semanas com Shape, Bet, Build Sprint e Refresh.
+- Cada fase define entradas, responsável, critério de conclusão e quem aceita o resultado.
+- Comandos para o Claude Code geram os rascunhos; os modelos de documento também podem ser preenchidos sem IA.
+- Os comandos só prosseguem quando o projeto registra que o contrato com o cliente permite o uso de IA.
+- As configurações iniciais bloqueiam a leitura de arquivos comuns de credenciais e pedem confirmação antes de enviar ou compartilhar conteúdo pelas ferramentas listadas.
+
+**Limites**
+
+O ciclo de três semanas é uma proposta, não um resultado medido. As configurações reduzem riscos, mas não isolam os dados: segredos devem ficar fora da pasta do projeto.
+
+<a id="techjobscout-lite"></a>
+### TechJobScout Lite — AI-Assisted Job Discovery & CV Matching
+
+**[Código-fonte no GitHub](https://github.com/squassina/TechJobScout-lite)** · [Abrir aplicação](https://ricardo.squassina.ia.br/TechJobScout-lite/) · [Artigo técnico](/articles/techjobscout/)
+
+Aplicação estática para descoberta de vagas, comparação explicável entre currículo e descrição de vaga e preparação para entrevistas. O projeto não opera backend, banco de dados, sistema de contas ou telemetria.
+
+<figure class="project-screenshot">
+  <img src="/assets/img/projects/techjobscout-lite/candidate-profile.png" alt="Tela real da etapa Candidate do TechJobScout Lite, com importação de currículo e perfil profissional estruturado." loading="lazy">
+  <figcaption>Captura da etapa Candidate da aplicação publicada. A etapa Candidate importa o currículo e organiza as informações profissionais em um perfil estruturado, que serve de base para a comparação com vagas.</figcaption>
+</figure>
+
+**Decisões de arquitetura**
+
+- HTML, CSS e JavaScript executados no navegador; dados de sessão permanecem em memória.
+- Integração com APIs públicas de Greenhouse, Ashby, Lever, Workable, SmartRecruiters, Recruitee e Gupy.
+- Fit Score baseado em critérios explícitos, com componentes, evidências e cobertura da avaliação exibidos separadamente. Não é previsão de contratação.
+- Integração direta com provedores de IA. Currículo e conteúdo da vaga só são enviados após consentimento explícito para cada operação; o envio ocorre diretamente do navegador ao provedor escolhido.
+- API keys permanecem em memória por padrão; a persistência em LocalStorage exige opt-in e não é criptografada.
+- Preparação de histórias STAR e exportação de material para ferramentas de desenvolvimento assistido por IA.
+
 <a id="agent-flow"></a>
 ### Agent Flow — LLM Agent & Workflow Orchestration
 
@@ -94,28 +134,17 @@ Plataforma para registrar agentes baseados em LLM, encadeá-los em workflows mul
 - Relatórios de tokens, sem cálculo de custos em USD.
 - Não inclui ferramentas server-side, memória persistente por agente ou contexto compartilhado da versão Full.
 
-<a id="techjobscout-lite"></a>
-### TechJobScout Lite — AI-Assisted Job Discovery & CV Matching
-
-**[Código-fonte no GitHub](https://github.com/squassina/TechJobScout-lite)** · [Abrir aplicação](https://ricardo.squassina.ia.br/TechJobScout-lite/)
-
-Aplicação estática para descoberta de vagas, comparação explicável entre currículo e descrição de vaga e preparação para entrevistas. O projeto não opera backend, banco de dados, sistema de contas ou telemetria.
-
-<figure class="project-screenshot">
-  <img src="/assets/img/projects/techjobscout-lite/candidate-profile.png" alt="Tela real da etapa Candidate do TechJobScout Lite, com importação de currículo e perfil profissional estruturado." loading="lazy">
-  <figcaption>Captura da etapa Candidate da aplicação publicada. A etapa Candidate importa o currículo e organiza as informações profissionais em um perfil estruturado, que serve de base para a comparação com vagas.</figcaption>
-</figure>
-
-**Decisões de arquitetura**
-
-- HTML, CSS e JavaScript executados no navegador; dados de sessão permanecem em memória.
-- Integração com APIs públicas de Greenhouse, Ashby, Lever, Workable, SmartRecruiters, Recruitee e Gupy.
-- Fit Score baseado em critérios explícitos, com componentes, evidências e cobertura da avaliação exibidos separadamente. Não é previsão de contratação.
-- Integração direta com provedores de IA. Currículo e conteúdo da vaga só são enviados após consentimento explícito para cada operação; o envio ocorre diretamente do navegador ao provedor escolhido.
-- API keys permanecem em memória por padrão; a persistência em LocalStorage exige opt-in e não é criptografada.
-- Preparação de histórias STAR e exportação de material para ferramentas de desenvolvimento assistido por IA.
-
 ## Outros projetos selecionados
+
+### [zero-ETL](https://github.com/squassina/zero-ETL)
+
+Experimento que consulta PostgreSQL e ClickHouse como um único grafo no PuppyGraph, sem copiar os dados para um banco de grafos. Usa dados públicos britânicos de vendas de imóveis e de empresas, mantém a base de empresas como foi publicada e documenta as limitações encontradas. Inclui um LLM local para perguntas ao grafo.
+
+### [XadrezMestre](https://github.com/squassina/XadrezMestre)
+
+Aplicação React/TypeScript de xadrez e treinamento, com integração a engine, análise de movimentos, exercícios táticos e interface em português e inglês.
+
+- [Aplicação](https://ricardo.squassina.ia.br/XadrezMestre/)
 
 ### [CV-JD-Match](https://github.com/squassina/CV-JD-Match)
 
@@ -129,17 +158,8 @@ Construtor web de prompts que transforma objetivos descritos em linguagem natura
 
 - [Aplicação](https://ricardo.squassina.ia.br/PromptGen/)
 
-### [XadrezMestre](https://github.com/squassina/XadrezMestre)
-
-Aplicação React/TypeScript de xadrez e treinamento, com integração a engine, análise de movimentos, exercícios táticos e interface em português e inglês.
-
-- [Aplicação](https://ricardo.squassina.ia.br/XadrezMestre/)
-
 ### [Mapa de Carreira](https://github.com/squassina/mapa-de-carreira)
 
 Ferramenta exploratória de apoio à reflexão de carreira que combina referências RIASEC, âncoras de carreira de Schein e DISC. É um recurso de reflexão e tomada de decisão, não um instrumento psicométrico ou clínico validado.
 
-### [auto-model](https://github.com/squassina/auto-model)
-
-Ferramenta leve de roteamento de eventos GitHub para selecionar modelos conforme a tarefa e as capacidades necessárias. O foco é separar decisão de roteamento da execução do provedor.
-
+- [Aplicação](https://ricardo.squassina.ia.br/mapa-de-carreira/)

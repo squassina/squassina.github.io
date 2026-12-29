@@ -15,7 +15,7 @@ A selection of functional systems and independent projects that demonstrate arch
 <a id="openshield"></a>
 ### OpenShield — Network Security & Privacy Platform
 
-**[Source code on GitHub](https://github.com/squassina/OpenShield)** · Self-hosted application for residential networks and small offices.
+**[Source code on GitHub](https://github.com/squassina/OpenShield)** · [Technical article](/en/articles/openshield/) · Self-hosted application for residential networks and small offices.
 
 OpenShield brings network visibility, DNS privacy, incident correlation, and bounded response into one interface. It integrates with existing tools rather than replacing a firewall, DNS resolver, IDS, or SIEM. Its design emphasizes local operation, separation between collection and control, and reversible actions.
 
@@ -67,6 +67,46 @@ The reference territory contains 645 municipalities, but this does not mean ever
 - Digital Atlas of Disasters: its institutional page permits total or partial reproduction of platform data provided the source is cited.
 - Open-Meteo: data under CC BY 4.0, with attribution. The free API plan is for non-commercial use. MapaTempo remains a personal, non-commercial project; incorporation into a paid product, client service, commercial operation, ad-supported website, or commercial promotion requires a fresh assessment and an appropriate plan or permission.
 
+<a id="post-ai-tpm-toolbox"></a>
+### Post-AI TPM Toolbox — AI-Assisted Project Delivery
+
+**[Source code on GitHub](https://github.com/squassina/post-ai-tpm-toolbox)**
+
+A guide and starter kit for Technical Project Managers who deliver customer projects with a small team and AI. The principle is that AI drafts and people decide. The process combines ideas from Shape Up, Microsoft's engineering playbook, and the Agile Manifesto.
+
+**Process decisions**
+
+- Starts with a Game Plan and a Spike, followed by three-week cycles of Shape, Bet, Build Sprint, and Refresh.
+- Each phase defines its inputs, owner, completion criterion, and who accepts the result.
+- Claude Code commands produce the drafts; the document templates can also be filled in without AI.
+- The commands proceed only when the project records that the customer agreement allows AI.
+- The starter settings block reading common credential files and ask for confirmation before sending or sharing content through the listed tools.
+
+**Boundaries**
+
+The three-week cycle is a proposal, not a measured result. The settings reduce risk but do not isolate data: secrets must stay out of the project folder.
+
+<a id="techjobscout-lite"></a>
+### TechJobScout Lite — AI-Assisted Job Discovery & CV Matching
+
+**[Source code on GitHub](https://github.com/squassina/TechJobScout-lite)** · [Open application](https://ricardo.squassina.ia.br/TechJobScout-lite/) · [Technical article](/en/articles/techjobscout/)
+
+A static application for job discovery, explainable matching between a resume and a job description, and interview preparation. The project has no application server, database, account system, or telemetry service.
+
+<figure class="project-screenshot">
+  <img src="/assets/img/projects/techjobscout-lite/candidate-profile.png" alt="Real TechJobScout Lite Candidate step with CV import and a structured professional profile." loading="lazy">
+  <figcaption>Candidate-step capture from the deployed application. The Candidate step imports a resume and organizes its professional information into a structured profile used as the basis for job matching.</figcaption>
+</figure>
+
+**Architecture decisions**
+
+- HTML, CSS, and JavaScript running in the browser; session data stays in memory.
+- Integrates with public APIs from Greenhouse, Ashby, Lever, Workable, SmartRecruiters, Recruitee, and Gupy.
+- Evidence-based Fit Score with explicit criteria, components, and assessment coverage. It is not a hiring prediction.
+- Direct integration with AI providers. Resume and job content are sent only after explicit per-operation consent; requests go from the browser directly to the selected provider.
+- API keys stay in memory by default; LocalStorage persistence requires opt-in and is not encrypted.
+- STAR interview preparation and export of material for AI-assisted development tools.
+
 <a id="agent-flow"></a>
 ### Agent Flow — LLM Agent & Workflow Orchestration
 
@@ -94,28 +134,17 @@ A platform to register LLM-based agents, chain them into multi-step workflows, e
 - Token reports, without USD cost calculation.
 - No server-side tools, persistent per-agent memory, or shared context from the Full edition.
 
-<a id="techjobscout-lite"></a>
-### TechJobScout Lite — AI-Assisted Job Discovery & CV Matching
-
-**[Source code on GitHub](https://github.com/squassina/TechJobScout-lite)** · [Open application](https://ricardo.squassina.ia.br/TechJobScout-lite/)
-
-A static application for job discovery, explainable matching between a resume and a job description, and interview preparation. The project has no application server, database, account system, or telemetry service.
-
-<figure class="project-screenshot">
-  <img src="/assets/img/projects/techjobscout-lite/candidate-profile.png" alt="Real TechJobScout Lite Candidate step with CV import and a structured professional profile." loading="lazy">
-  <figcaption>Candidate-step capture from the deployed application. The Candidate step imports a resume and organizes its professional information into a structured profile used as the basis for job matching.</figcaption>
-</figure>
-
-**Architecture decisions**
-
-- HTML, CSS, and JavaScript running in the browser; session data stays in memory.
-- Integrates with public APIs from Greenhouse, Ashby, Lever, Workable, SmartRecruiters, Recruitee, and Gupy.
-- Evidence-based Fit Score with explicit criteria, components, and assessment coverage. It is not a hiring prediction.
-- Direct integration with AI providers. Resume and job content are sent only after explicit per-operation consent; requests go from the browser directly to the selected provider.
-- API keys stay in memory by default; LocalStorage persistence requires opt-in and is not encrypted.
-- STAR interview preparation and export of material for AI-assisted development tools.
-
 ## Other selected projects
+
+### [zero-ETL](https://github.com/squassina/zero-ETL)
+
+An experiment that queries PostgreSQL and ClickHouse as a single graph in PuppyGraph, without copying the data into a graph database. It uses public UK property-sales and company data, keeps the company dataset as published, and documents the limitations found. It includes a local LLM for asking questions of the graph.
+
+### [XadrezMestre](https://github.com/squassina/XadrezMestre)
+
+A React/TypeScript chess and training application with engine integration, move analysis, tactical exercises, and Portuguese/English UI.
+
+- [Application](https://ricardo.squassina.ia.br/XadrezMestre/)
 
 ### [CV-JD-Match](https://github.com/squassina/CV-JD-Match)
 
@@ -129,17 +158,8 @@ A web prompt builder that turns plain-language objectives into structured, edita
 
 - [Application](https://ricardo.squassina.ia.br/PromptGen/)
 
-### [XadrezMestre](https://github.com/squassina/XadrezMestre)
-
-A React/TypeScript chess and training application with engine integration, move analysis, tactical exercises, and Portuguese/English UI.
-
-- [Application](https://ricardo.squassina.ia.br/XadrezMestre/)
-
 ### [Career Map](https://github.com/squassina/mapa-de-carreira)
 
 An exploratory career-reflection tool combining RIASEC, Schein's career anchors, and DISC references. It is a reflection and decision-support aid, not a clinically or psychometrically validated instrument.
 
-### [auto-model](https://github.com/squassina/auto-model)
-
-A lightweight GitHub event-routing tool that selects models according to task requirements and required capabilities. Its focus is separating routing decisions from provider execution.
-
+- [Application](https://ricardo.squassina.ia.br/mapa-de-carreira/)
