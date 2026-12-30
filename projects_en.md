@@ -56,7 +56,7 @@ All roles run on one model, so their agreement is not independent confirmation. 
 <a id="openshield"></a>
 ### OpenShield — Network Security & Privacy Platform
 
-**Source code moving to a new repository** · [Technical article](/en/articles/openshield/) · Self-hosted application for residential networks and small offices.
+**[Source code on GitHub](https://github.com/squassina/OpenShield)** · [Open demo](https://ricardo.squassina.ia.br/OpenShield/) · [Technical article](/en/articles/openshield/) · Self-hosted application for residential networks and small offices.
 
 OpenShield brings network visibility, DNS privacy, incident correlation, and bounded response into one interface. It integrates with existing tools rather than replacing a firewall, DNS resolver, IDS, or SIEM. Its design emphasizes local operation, separation between collection and control, and reversible actions.
 
