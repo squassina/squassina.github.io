@@ -99,7 +99,7 @@ Por padrão, essas regras ficam na memória do roteador e desaparecem após rein
 
 O projeto começou em um scaffold do Google AI Studio e cresceu em passos pequenos: 38 commits entre 13 e 17 de novembro de 2026. A ordem mostra as prioridades. Notificações, idiomas e mapa de rede vieram primeiro. Depois vieram regras reais de firewall e, em seguida, login, funções e primeiros testes automatizados.
 
-Essa ordem deixou um documento útil. O [roteiro](https://github.com/squassina/OpenShield/blob/master/PLAN.md) lista fraquezas encontradas após a primeira integração real: ausência de testes, funções apenas simuladas, regras perdidas ao reiniciar o roteador e apenas o primeiro gateway recebendo bloqueio. O próximo commit resolveu os quatro itens, embora o arquivo ainda os liste como pendentes.
+Essa ordem deixou um documento útil. O roteiro lista fraquezas encontradas após a primeira integração real: ausência de testes, funções apenas simuladas, regras perdidas ao reiniciar o roteador e apenas o primeiro gateway recebendo bloqueio. O próximo commit resolveu os quatro itens, embora o arquivo ainda os liste como pendentes.
 
 A validação inclui testes automatizados e verificações de integração com OpenWrt 25.12.6 em máquina virtual descartável, Pi-hole FTL 6.9 e AdGuard Home em contêineres. Esses testes cobrem os ambientes indicados; não equivalem a uma certificação de roteadores físicos ou de tráfego em redes de produção.
 
@@ -125,6 +125,6 @@ Conectar ferramentas foi, em grande parte, trabalho paciente com suas APIs. A pa
 
 ---
 
-**Experimentar:** os passos de instalação estão no [README](https://github.com/squassina/OpenShield#readme), em português. Comece pela rede demonstrativa em Configurações. **Aprofundar:** [adaptador de firewall](https://github.com/squassina/OpenShield/blob/master/server/adapters/firewallAdapter.ts), [correlacionador](https://github.com/squassina/OpenShield/blob/master/server/correlator.ts) e [roteiro](https://github.com/squassina/OpenShield/blob/master/PLAN.md).
+**Código-fonte:** está em mudança para um novo repositório. O link volta para cá quando a mudança terminar.
 
 **Dados:** dispositivos, endereços e incidentes são dados demonstrativos. Este artigo reflete o repositório e os testes documentados, revisados em 13 de dezembro de 2026.

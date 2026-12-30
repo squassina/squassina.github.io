@@ -106,6 +106,18 @@ description: "Ricardo Squassina Lee — Senior Technology Strategist with experi
   </div>
 </section>
 
+<section class="exec-section exec-open-source" aria-labelledby="opensource-title">
+  <div class="exec-section-heading">
+    <div>
+      <p class="exec-eyebrow">OPEN SOURCE &amp; THINKING</p>
+      <h2 id="opensource-title">Engineering is also demonstrated through public collaboration.</h2>
+    </div>
+    <a href="/en/open-source/">Explore contributions →</a>
+  </div>
+  <p>17 pull requests merged in externally owned public repositories, spanning cloud tooling, software engineering, machine learning workflows, and infrastructure. Selected work and individual statuses are verifiable on GitHub.</p>
+  <p><a href="/en/articles/">Thinking &amp; Methods</a> — articles on architecture, data integration, network security, and delivery methods.</p>
+</section>
+
 <section class="exec-section exec-experience" aria-labelledby="career-snapshot-title">
   <div class="exec-section-heading">
     <div>
@@ -134,18 +146,6 @@ description: "Ricardo Squassina Lee — Senior Technology Strategist with experi
     <span>Systems administration, software development, and data architecture.</span>
     <time datetime="1998-08">Aug 1998–Aug 2004</time>
   </div>
-</section>
-
-<section class="exec-section exec-open-source" aria-labelledby="opensource-title">
-  <div class="exec-section-heading">
-    <div>
-      <p class="exec-eyebrow">OPEN SOURCE &amp; THINKING</p>
-      <h2 id="opensource-title">Engineering is also demonstrated through public collaboration.</h2>
-    </div>
-    <a href="/en/open-source/">Explore contributions →</a>
-  </div>
-  <p>17 pull requests merged in externally owned public repositories, spanning cloud tooling, software engineering, machine learning workflows, and infrastructure. Selected work and individual statuses are verifiable on GitHub.</p>
-  <p><a href="/en/articles/">Thinking &amp; Methods</a> — articles on architecture, data integration, network security, and delivery methods.</p>
 </section>
 
 <div class="exec-footer-cta">
