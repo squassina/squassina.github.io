@@ -47,7 +47,7 @@ A single AI conversation often agrees with the person asking. This Claude Code p
 - **Separate opinions.** In the blind council, each role runs without seeing the others, because the first opinion anchors the rest.
 - **Missing data stays missing.** A gap is marked and named. It is never filled with an invented number or counted as agreement.
 - **Human approval.** Every answer ends as pending, with options, stop rules and any dissent kept.
-- **Test cases.** Nine cases check, for example, that a wrong runway is corrected and that nobody signs for an absent partner.
+- **Test cases.** They check, for example, that a wrong runway is corrected and that nobody signs for an absent partner.
 
 **Boundaries**
 
@@ -137,8 +137,8 @@ A static application for job discovery, explainable matching between a resume an
 A platform to register LLM-based agents, chain them into multi-step workflows, execute flows, and track history and model usage. The Full edition is the primary implementation; the Lite edition is a static browser demonstration.
 
 <figure class="project-screenshot">
-  <img src="/assets/img/projects/agent-flow/agent-configuration.png" alt="Real Agent Flow Full agent configuration screen with Gemini's model list and provider authentication responses." loading="lazy">
-  <figcaption>Real Agent Flow Full screen. Gemini's model catalog returned 51 options in this session; OpenAI and Anthropic returned 401 (authentication rejected) in the captured environment. This demonstrates real provider endpoint requests and surfaced authentication failures, not a successful agent run.</figcaption>
+  <img src="/assets/img/projects/agent-flow/flows.png" alt="Real Agent Flow Full screen for creating a flow, with two example flows: one chains three agents and the other chains two." loading="lazy">
+  <figcaption>Real Agent Flow Full screen, in Portuguese, with example agents. Each flow sets the order of the agents and how much context each one receives. The screen shows the setup, not a run.</figcaption>
 </figure>
 
 **Full — primary implementation**
@@ -168,20 +168,4 @@ A React/TypeScript chess and training application with engine integration, move 
 
 - [Application](https://ricardo.squassina.ia.br/XadrezMestre/)
 
-### [CV-JD-Match](https://github.com/squassina/CV-JD-Match)
-
-A client-side tool that compares a resume with a job description using LLMs, explains strengths and gaps, and generates tailored documents. Provider calls happen directly from the browser; a compatible local endpoint can also be used.
-
-- [Application](https://ricardo.squassina.ia.br/CV-JD-Match/)
-
-### [PromptGen](https://github.com/squassina/PromptGen)
-
-A web prompt builder that turns plain-language objectives into structured, editable instructions. It runs in the browser and keeps work local.
-
-- [Application](https://ricardo.squassina.ia.br/PromptGen/)
-
-### [Career Map](https://github.com/squassina/mapa-de-carreira)
-
-An exploratory career-reflection tool combining RIASEC, Schein's career anchors, and DISC references. It is a reflection and decision-support aid, not a clinically or psychometrically validated instrument.
-
-- [Application](https://ricardo.squassina.ia.br/mapa-de-carreira/)
+The smaller tools are on [GitHub](https://github.com/squassina?tab=repositories).

@@ -106,6 +106,18 @@ description: "Ricardo Squassina Lee — Senior Technology Strategist, com experi
   </div>
 </section>
 
+<section class="exec-section exec-open-source" aria-labelledby="opensource-title">
+  <div class="exec-section-heading">
+    <div>
+      <p class="exec-eyebrow">OPEN SOURCE &amp; PENSAMENTO</p>
+      <h2 id="opensource-title">Engenharia também se demonstra em colaboração pública.</h2>
+    </div>
+    <a href="/open-source/">Ver contribuições →</a>
+  </div>
+  <p>17 pull requests integrados em repositórios públicos mantidos por terceiros, cobrindo tooling cloud, engenharia de software, workflows de machine learning e infraestrutura. A seleção e o status de cada contribuição são verificáveis no GitHub.</p>
+  <p><a href="/articles/">Ideias &amp; Métodos</a> — artigos sobre arquitetura, integração de dados, segurança de rede e métodos de entrega.</p>
+</section>
+
 <section class="exec-section exec-experience" aria-labelledby="career-snapshot-title">
   <div class="exec-section-heading">
     <div>
@@ -134,18 +146,6 @@ description: "Ricardo Squassina Lee — Senior Technology Strategist, com experi
     <span>Administração de sistemas, desenvolvimento de software e arquitetura de dados.</span>
     <time datetime="1998-08">Ago 1998–Ago 2004</time>
   </div>
-</section>
-
-<section class="exec-section exec-open-source" aria-labelledby="opensource-title">
-  <div class="exec-section-heading">
-    <div>
-      <p class="exec-eyebrow">OPEN SOURCE &amp; PENSAMENTO</p>
-      <h2 id="opensource-title">Engenharia também se demonstra em colaboração pública.</h2>
-    </div>
-    <a href="/open-source/">Ver contribuições →</a>
-  </div>
-  <p>17 pull requests integrados em repositórios públicos mantidos por terceiros, cobrindo tooling cloud, engenharia de software, workflows de machine learning e infraestrutura. A seleção e o status de cada contribuição são verificáveis no GitHub.</p>
-  <p><a href="/articles/">Ideias &amp; Métodos</a> — artigos sobre arquitetura, integração de dados, segurança de rede e métodos de entrega.</p>
 </section>
 
 <div class="exec-footer-cta">

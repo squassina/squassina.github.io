@@ -47,7 +47,7 @@ Uma conversa com IA muitas vezes concorda com quem pergunta. Este plugin para o 
 - **Opiniões separadas.** No conselho às cegas, cada papel trabalha sem ver os outros, porque a primeira opinião influencia as demais.
 - **Dado ausente continua ausente.** A lacuna é marcada e nomeada. Nunca é preenchida com um número inventado nem conta como concordância.
 - **Aprovação humana.** Toda resposta termina como pendente, com opções, critérios de parada e as divergências preservadas.
-- **Casos de teste.** Nove casos verificam, por exemplo, se um runway errado é corrigido e se ninguém assina por um sócio ausente.
+- **Casos de teste.** Eles verificam, por exemplo, se um runway errado é corrigido e se ninguém assina por um sócio ausente.
 
 **Limites**
 
@@ -137,8 +137,8 @@ Aplicação estática para descoberta de vagas, comparação explicável entre c
 Plataforma para registrar agentes baseados em LLM, encadeá-los em workflows multi-etapas, executar fluxos e acompanhar o histórico e o consumo de modelos. A versão Full é a implementação principal; a versão Lite é uma demonstração estática no navegador.
 
 <figure class="project-screenshot">
-  <img src="/assets/img/projects/agent-flow/agent-configuration.png" alt="Tela real de configuração de agente do Agent Flow Full, com lista de modelos Gemini e respostas de autenticação dos provedores." loading="lazy">
-  <figcaption>Captura real do Agent Flow Full. A lista de modelos do Gemini retornou 51 opções na sessão; OpenAI e Anthropic responderam 401 (autenticação recusada) no ambiente da captura. Isso demonstra consultas aos endpoints reais e exposição dos erros de autenticação, não uma execução bem-sucedida de agentes.</figcaption>
+  <img src="/assets/img/projects/agent-flow/flows.png" alt="Tela real do Agent Flow Full para criar um fluxo, com dois fluxos de exemplo: um encadeia três agentes e o outro, dois." loading="lazy">
+  <figcaption>Tela real do Agent Flow Full, com agentes de exemplo. Cada fluxo define a ordem dos agentes e quanto contexto cada um recebe. A tela mostra a configuração, não uma execução.</figcaption>
 </figure>
 
 **Full — implementação principal**
@@ -168,20 +168,4 @@ Aplicação React/TypeScript de xadrez e treinamento, com integração a engine,
 
 - [Aplicação](https://ricardo.squassina.ia.br/XadrezMestre/)
 
-### [CV-JD-Match](https://github.com/squassina/CV-JD-Match)
-
-Ferramenta client-side para comparar currículo e descrição de vaga com apoio de LLM, apresentar pontos de aderência e lacunas e gerar documentos adaptados. A comunicação com o provedor de IA ocorre diretamente do navegador; também pode utilizar um endpoint local compatível.
-
-- [Aplicação](https://ricardo.squassina.ia.br/CV-JD-Match/)
-
-### [PromptGen](https://github.com/squassina/PromptGen)
-
-Construtor web de prompts que transforma objetivos descritos em linguagem natural em instruções estruturadas e editáveis. Executa no navegador e mantém o trabalho localmente.
-
-- [Aplicação](https://ricardo.squassina.ia.br/PromptGen/)
-
-### [Mapa de Carreira](https://github.com/squassina/mapa-de-carreira)
-
-Ferramenta exploratória de apoio à reflexão de carreira que combina referências RIASEC, âncoras de carreira de Schein e DISC. É um recurso de reflexão e tomada de decisão, não um instrumento psicométrico ou clínico validado.
-
-- [Aplicação](https://ricardo.squassina.ia.br/mapa-de-carreira/)
+As ferramentas menores estão no [GitHub](https://github.com/squassina?tab=repositories).
