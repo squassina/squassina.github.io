@@ -100,7 +100,7 @@ By default these rules live in the router's memory, so a restart clears them. At
 
 The project started from a Google AI Studio scaffold and grew in small steps: 38 commits between 13 and 17 November 2026. The order shows the priorities. Notifications, languages and the network map came first. Real firewall rules came next, and then login, roles and the first automated tests.
 
-That order left a useful document. The [roadmap](https://github.com/squassina/OpenShield/blob/master/PLAN.md) lists the weaknesses found after the first real firewall integration: no tests, roles that were only simulated, rules lost when the router restarts, and only the first gateway receiving a block. The next commit addressed all four, although the file still lists them as pending.
+That order left a useful document. The roadmap lists the weaknesses found after the first real firewall integration: no tests, roles that were only simulated, rules lost when the router restarts, and only the first gateway receiving a block. The next commit addressed all four, although the file still lists them as pending.
 
 Validation includes automated tests and integration checks with OpenWrt 25.12.6 in a disposable virtual machine, Pi-hole FTL 6.9, and AdGuard Home containers. These tests cover the stated environments; they are not a certification of physical routers or traffic enforcement in production networks.
 

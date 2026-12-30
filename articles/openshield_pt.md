@@ -99,7 +99,7 @@ Por padrão, essas regras ficam na memória do roteador e desaparecem após rein
 
 O projeto começou em um scaffold do Google AI Studio e cresceu em passos pequenos: 38 commits entre 13 e 17 de novembro de 2026. A ordem mostra as prioridades. Notificações, idiomas e mapa de rede vieram primeiro. Depois vieram regras reais de firewall e, em seguida, login, funções e primeiros testes automatizados.
 
-Essa ordem deixou um documento útil. O [roteiro](https://github.com/squassina/OpenShield/blob/master/PLAN.md) lista fraquezas encontradas após a primeira integração real: ausência de testes, funções apenas simuladas, regras perdidas ao reiniciar o roteador e apenas o primeiro gateway recebendo bloqueio. O próximo commit resolveu os quatro itens, embora o arquivo ainda os liste como pendentes.
+Essa ordem deixou um documento útil. O roteiro lista fraquezas encontradas após a primeira integração real: ausência de testes, funções apenas simuladas, regras perdidas ao reiniciar o roteador e apenas o primeiro gateway recebendo bloqueio. O próximo commit resolveu os quatro itens, embora o arquivo ainda os liste como pendentes.
 
 A validação inclui testes automatizados e verificações de integração com OpenWrt 25.12.6 em máquina virtual descartável, Pi-hole FTL 6.9 e AdGuard Home em contêineres. Esses testes cobrem os ambientes indicados; não equivalem a uma certificação de roteadores físicos ou de tráfego em redes de produção.
 
