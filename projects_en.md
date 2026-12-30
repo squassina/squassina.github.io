@@ -35,6 +35,24 @@ AI makes drafts cheap. Deciding what is worth building, and agreeing on it with 
 
 The three-week cycle is a proposal, not a measured result. The case study covers the toolbox itself, with no customer and no time measurement. The settings reduce risk but do not isolate data: secrets must stay out of the project folder.
 
+<a id="executive-decision-os"></a>
+### Executive Decision OS — Structured Challenge for Business Decisions
+
+**[Source code on GitHub](https://github.com/squassina/executive-decision-os)** · [Complete example](https://github.com/squassina/executive-decision-os/blob/master/docs/example-decision.md)
+
+A single AI conversation often agrees with the person asking. This Claude Code plugin makes it argue first: it checks the numbers, asks the affected executive roles, tests their claims with a Counter-Agent, and compares the plan with a smaller step. The decision stays with the person.
+
+**Design decisions**
+
+- **Separate opinions.** In the blind council, each role runs without seeing the others, because the first opinion anchors the rest.
+- **Missing data stays missing.** A gap is marked and named. It is never filled with an invented number or counted as agreement.
+- **Human approval.** Every answer ends as pending, with options, stop rules and any dissent kept.
+- **Test cases.** Nine cases check, for example, that a wrong runway is corrected and that nobody signs for an absent partner.
+
+**Boundaries**
+
+All roles run on one model, so their agreement is not independent confirmation. The plugin gives analysis, not legal, tax or financial advice, and it approves and executes nothing. Results of the test cases are not published yet.
+
 <a id="openshield"></a>
 ### OpenShield — Network Security & Privacy Platform
 
