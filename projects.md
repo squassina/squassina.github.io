@@ -35,6 +35,24 @@ A IA tornou os rascunhos baratos. Decidir o que vale a pena construir, e chegar 
 
 O ciclo de três semanas é uma proposta, não um resultado medido. O estudo de caso trata do próprio toolbox, sem cliente e sem medição de tempo. As configurações reduzem riscos, mas não isolam os dados: segredos devem ficar fora da pasta do projeto.
 
+<a id="executive-decision-os"></a>
+### Executive Decision OS — Contraditório Estruturado para Decisões de Negócio
+
+**[Código-fonte no GitHub](https://github.com/squassina/executive-decision-os)** · [Exemplo completo (em inglês)](https://github.com/squassina/executive-decision-os/blob/master/docs/example-decision.md)
+
+Uma conversa com IA muitas vezes concorda com quem pergunta. Este plugin para o Claude Code faz a IA discordar primeiro: confere os números, consulta os papéis executivos afetados, testa as afirmações com um Counter-Agent e compara o plano com um passo menor. A decisão continua sendo da pessoa.
+
+**Decisões de design**
+
+- **Opiniões separadas.** No conselho às cegas, cada papel trabalha sem ver os outros, porque a primeira opinião influencia as demais.
+- **Dado ausente continua ausente.** A lacuna é marcada e nomeada. Nunca é preenchida com um número inventado nem conta como concordância.
+- **Aprovação humana.** Toda resposta termina como pendente, com opções, critérios de parada e as divergências preservadas.
+- **Casos de teste.** Nove casos verificam, por exemplo, se um runway errado é corrigido e se ninguém assina por um sócio ausente.
+
+**Limites**
+
+Todos os papéis usam o mesmo modelo, portanto a concordância entre eles não é confirmação independente. O plugin oferece análise, não aconselhamento jurídico, tributário ou financeiro, e não aprova nem executa nada. Os resultados dos casos de teste ainda não foram publicados.
+
 <a id="openshield"></a>
 ### OpenShield — Network Security & Privacy Platform
 
