@@ -88,20 +88,20 @@ description: "Ricardo Squassina Lee — Senior Technology Strategist, com experi
     <a href="/projects/">Explorar os estudos de caso →</a>
   </div>
   <div class="exec-projects">
+    <a href="/projects/#post-ai-tpm-toolbox">
+      <span class="exec-project-kicker">01 · ENTREGA COM IA</span>
+      <strong>Post-AI TPM Toolbox</strong>
+      <span>A IA prepara rascunhos e as pessoas decidem: um método para conduzir projetos de clientes, com um estudo de caso do que falhou e do que mudou.</span>
+    </a>
     <a href="/projects/#openshield">
-      <span class="exec-project-kicker">01 · SEGURANÇA E PRIVACIDADE</span>
+      <span class="exec-project-kicker">02 · SEGURANÇA E PRIVACIDADE</span>
       <strong>OpenShield</strong>
       <span>Visibilidade de rede, privacidade DNS e resposta controlada. Integração com OpenWrt e serviços de segurança, com políticas determinísticas e reversíveis.</span>
     </a>
     <a href="/projects/#mapatempo">
-      <span class="exec-project-kicker">02 · DADOS E INTELIGÊNCIA GEOESPACIAL</span>
+      <span class="exec-project-kicker">03 · DADOS E INTELIGÊNCIA GEOESPACIAL</span>
       <strong>MapaTempo</strong>
       <span>Integração de dados públicos, proveniência e análise geoespacial em PostgreSQL/PostGIS e PuppyGraph, com consultas em linguagem natural.</span>
-    </a>
-    <a href="/projects/#agent-flow">
-      <span class="exec-project-kicker">03 · IA E ORQUESTRAÇÃO</span>
-      <strong>Agent Flow</strong>
-      <span>Orquestração de agentes e workflows multi-etapas, com execução rastreável, memória persistente e integração multi-provedor.</span>
     </a>
   </div>
 </section>

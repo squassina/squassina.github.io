@@ -12,6 +12,29 @@ A selection of functional systems and independent projects that demonstrate arch
 
 ## Case studies
 
+<a id="post-ai-tpm-toolbox"></a>
+### Post-AI TPM Toolbox — AI-Assisted Project Delivery
+
+**[Source code on GitHub](https://github.com/squassina/post-ai-tpm-toolbox)** · [Case study](https://github.com/squassina/post-ai-tpm-toolbox/blob/main/docs/case-study.md)
+
+AI makes drafts cheap. Deciding what is worth building, and agreeing on it with the customer, is still work for people. This guide and starter kit help Technical Project Managers run customer projects on that split: AI drafts, people decide. The process combines ideas from Shape Up, Microsoft's engineering playbook, and the Agile Manifesto.
+
+**What happened when the toolbox was built by its own rule**
+
+- **The first draft was too big.** The kit ran in a container that needed a 2 GB build and a second sign-in before the first document. The container was removed, and the documentation says what protection was lost.
+- **A promise was not true.** The kit said AI asks before it publishes. A test with real connections showed that the rules covered one of the 19 GitHub tools that write. They were rewritten and tested again.
+- **The checks did not check.** Deleting a safety rule did not make them fail. They now require the main rules.
+
+**Process decisions**
+
+- Starts with a Game Plan and a Spike, followed by three-week cycles of Shape, Bet, Build Sprint, and Refresh.
+- Each phase defines its inputs, owner, completion criterion, and who accepts the result.
+- Claude Code commands produce the drafts and proceed only when the project records that the customer agreement allows AI. The templates can also be filled in without AI.
+
+**Boundaries**
+
+The three-week cycle is a proposal, not a measured result. The case study covers the toolbox itself, with no customer and no time measurement. The settings reduce risk but do not isolate data: secrets must stay out of the project folder.
+
 <a id="openshield"></a>
 ### OpenShield — Network Security & Privacy Platform
 
@@ -66,25 +89,6 @@ The reference territory contains 645 municipalities, but this does not mean ever
 - IBGE/SIDRA and INMET: publicly accessible data; the reviewed documents do not identify a general named license attached to the tables and datasets used. The project retains source attribution and provenance references.
 - Digital Atlas of Disasters: its institutional page permits total or partial reproduction of platform data provided the source is cited.
 - Open-Meteo: data under CC BY 4.0, with attribution. The free API plan is for non-commercial use. MapaTempo remains a personal, non-commercial project; incorporation into a paid product, client service, commercial operation, ad-supported website, or commercial promotion requires a fresh assessment and an appropriate plan or permission.
-
-<a id="post-ai-tpm-toolbox"></a>
-### Post-AI TPM Toolbox — AI-Assisted Project Delivery
-
-**[Source code on GitHub](https://github.com/squassina/post-ai-tpm-toolbox)**
-
-A guide and starter kit for Technical Project Managers who deliver customer projects with a small team and AI. The principle is that AI drafts and people decide. The process combines ideas from Shape Up, Microsoft's engineering playbook, and the Agile Manifesto.
-
-**Process decisions**
-
-- Starts with a Game Plan and a Spike, followed by three-week cycles of Shape, Bet, Build Sprint, and Refresh.
-- Each phase defines its inputs, owner, completion criterion, and who accepts the result.
-- Claude Code commands produce the drafts; the document templates can also be filled in without AI.
-- The commands proceed only when the project records that the customer agreement allows AI.
-- The starter settings block reading common credential files and ask for confirmation before sending or sharing content through the listed tools.
-
-**Boundaries**
-
-The three-week cycle is a proposal, not a measured result. The settings reduce risk but do not isolate data: secrets must stay out of the project folder.
 
 <a id="techjobscout-lite"></a>
 ### TechJobScout Lite — AI-Assisted Job Discovery & CV Matching

@@ -12,6 +12,29 @@ Uma seleção de sistemas funcionais e projetos autorais que demonstram decisõe
 
 ## Estudos de caso
 
+<a id="post-ai-tpm-toolbox"></a>
+### Post-AI TPM Toolbox — AI-Assisted Project Delivery
+
+**[Código-fonte no GitHub](https://github.com/squassina/post-ai-tpm-toolbox)** · [Estudo de caso (em inglês)](https://github.com/squassina/post-ai-tpm-toolbox/blob/main/docs/case-study.md)
+
+A IA tornou os rascunhos baratos. Decidir o que vale a pena construir, e chegar a um acordo com o cliente, continua sendo trabalho de pessoas. Este guia e starter kit ajuda Technical Project Managers a conduzir projetos com essa divisão: a IA prepara rascunhos e as pessoas decidem. O processo combina ideias do Shape Up, do engineering playbook da Microsoft e do Manifesto Ágil.
+
+**O que aconteceu ao construir o toolbox com a própria regra**
+
+- **O primeiro rascunho era grande demais.** O kit rodava em um contêiner que exigia um build de 2 GB e um segundo login antes do primeiro documento. O contêiner foi removido, e a documentação informa qual proteção se perdeu.
+- **Uma promessa não era verdadeira.** O kit dizia que a IA pede confirmação antes de publicar. Um teste com conexões reais mostrou que as regras cobriam uma das 19 ferramentas do GitHub que gravam dados. Elas foram reescritas e testadas de novo.
+- **As verificações não verificavam.** Apagar uma regra de segurança não as fazia falhar. Agora elas exigem as regras principais.
+
+**Decisões de processo**
+
+- Início com Game Plan e Spike; depois, ciclos de três semanas com Shape, Bet, Build Sprint e Refresh.
+- Cada fase define entradas, responsável, critério de conclusão e quem aceita o resultado.
+- Comandos para o Claude Code geram os rascunhos e só prosseguem quando o projeto registra que o contrato com o cliente permite o uso de IA. Os modelos também podem ser preenchidos sem IA.
+
+**Limites**
+
+O ciclo de três semanas é uma proposta, não um resultado medido. O estudo de caso trata do próprio toolbox, sem cliente e sem medição de tempo. As configurações reduzem riscos, mas não isolam os dados: segredos devem ficar fora da pasta do projeto.
+
 <a id="openshield"></a>
 ### OpenShield — Network Security & Privacy Platform
 
@@ -66,25 +89,6 @@ A malha territorial de referência contém os 645 municípios paulistas, mas iss
 - IBGE/SIDRA e INMET: dados de acesso público; os documentos consultados não identificam uma licença nominal geral anexada às tabelas e bases utilizadas. O projeto mantém atribuição à fonte e referência de origem.
 - Atlas Digital de Desastres: a página institucional permite reprodução total ou parcial dos dados desde que a fonte seja citada.
 - Open-Meteo: dados sob CC BY 4.0, com atribuição. O plano gratuito da API é para uso não comercial. O MapaTempo permanece um projeto pessoal e não comercial; qualquer incorporação em produto pago, serviço para clientes, operação comercial, site com publicidade ou promoção comercial exige nova avaliação e um plano ou permissão adequada.
-
-<a id="post-ai-tpm-toolbox"></a>
-### Post-AI TPM Toolbox — AI-Assisted Project Delivery
-
-**[Código-fonte no GitHub](https://github.com/squassina/post-ai-tpm-toolbox)**
-
-Guia e starter kit para Technical Project Managers que entregam projetos a clientes com uma equipe pequena e IA. O princípio é: a IA prepara rascunhos e as pessoas decidem. O processo combina ideias do Shape Up, do engineering playbook da Microsoft e do Manifesto Ágil.
-
-**Decisões de processo**
-
-- Início com Game Plan e Spike; depois, ciclos de três semanas com Shape, Bet, Build Sprint e Refresh.
-- Cada fase define entradas, responsável, critério de conclusão e quem aceita o resultado.
-- Comandos para o Claude Code geram os rascunhos; os modelos de documento também podem ser preenchidos sem IA.
-- Os comandos só prosseguem quando o projeto registra que o contrato com o cliente permite o uso de IA.
-- As configurações iniciais bloqueiam a leitura de arquivos comuns de credenciais e pedem confirmação antes de enviar ou compartilhar conteúdo pelas ferramentas listadas.
-
-**Limites**
-
-O ciclo de três semanas é uma proposta, não um resultado medido. As configurações reduzem riscos, mas não isolam os dados: segredos devem ficar fora da pasta do projeto.
 
 <a id="techjobscout-lite"></a>
 ### TechJobScout Lite — AI-Assisted Job Discovery & CV Matching
