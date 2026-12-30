@@ -126,6 +126,6 @@ Connecting the tools was mostly patient work with their APIs. The harder part wa
 
 ---
 
-**Try it:** installation steps are in the [README](https://github.com/squassina/OpenShield#readme), in Portuguese. Start with the demo network in Settings. **Go deeper:** [firewall adapter](https://github.com/squassina/OpenShield/blob/master/server/adapters/firewallAdapter.ts), [correlator](https://github.com/squassina/OpenShield/blob/master/server/correlator.ts) and [roadmap](https://github.com/squassina/OpenShield/blob/master/PLAN.md).
+**Try it:** open the [live demo](https://squassina.github.io/OpenShield/), which is read-only and uses fictional data. To install it, follow the [README](https://github.com/squassina/OpenShield#readme) and start with the demo network in Settings. **Go deeper:** [firewall adapter](https://github.com/squassina/OpenShield/blob/master/server/adapters/firewallAdapter.ts), [correlator](https://github.com/squassina/OpenShield/blob/master/server/correlator.ts) and [roadmap](https://github.com/squassina/OpenShield/blob/master/PLAN.md).
 
 **Data:** the devices, addresses and incidents shown are demo data. This article reflects the repository and documented tests reviewed on 13 December 2026.

@@ -56,7 +56,7 @@ Todos os papéis usam o mesmo modelo, portanto a concordância entre eles não �
 <a id="openshield"></a>
 ### OpenShield — Network Security & Privacy Platform
 
-**[Código-fonte no GitHub](https://github.com/squassina/OpenShield)** · [Artigo técnico](/articles/openshield/) · Aplicação auto-hospedada para redes residenciais e pequenos escritórios.
+**[Código-fonte no GitHub](https://github.com/squassina/OpenShield)** · [Abrir demonstração](https://squassina.github.io/OpenShield/) · [Artigo técnico](/articles/openshield/) · Aplicação auto-hospedada para redes residenciais e pequenos escritórios.
 
 O OpenShield reúne visibilidade de rede, privacidade DNS, correlação de incidentes e resposta controlada em uma única interface. Integra ferramentas existentes em vez de substituir firewall, resolvedor DNS, IDS ou SIEM. O desenho prioriza operação local, separação entre coleta e controle e ações reversíveis.
 
